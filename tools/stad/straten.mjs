@@ -1,0 +1,20 @@
+// Viewpoints in the middle of real streets, for looking over a part of the city: prints arguments for kijk.mjs.
+//   node tools/stad/straten.mjs "<neighbourhood or street>" | tx,ty | x,z,r   [--n=8] [--soort=residential,living_street,...] [--h=1.8]
+//   e.g. node tools/stad/kijk.mjs --bak --blad=wijk $(node tools/stad/straten.mjs Lokeren --n=6)
+import fs from 'node:fs';
+import path from 'node:path';
+import { STAD, RD0 } from './tegels.mjs';
+const a = process.argv.slice(2), opt = (k, d) => a.find((v) => v.startsWith(`--${k}=`))?.slice(k.length + 3) ?? d, q = a.find((v) => !v.startsWith('--')), n = +opt('n', 8), soort = new Set(opt('soort', 'residential,living_street,unclassified,tertiary,pedestrian').split(','));
+if (!q) { console.log(fs.readFileSync(new URL(import.meta.url), 'utf8').split('\n').slice(0, 3).join('\n').replace(/^\/\/ ?/gm, '')); process.exit(); }
+const world = (lat, lon) => { const f = .36 * (lat - 52.1551744), l = .36 * (lon - 5.38720621); return [155000 + 190094.945 * l - 11832.228 * f * l - 114.221 * f * f * l - 32.391 * l ** 3 - .705 * f - RD0.x, RD0.y - (463000 + 309056.544 * f + 3638.893 * l * l + 73.077 * f * f - 157.984 * f * l * l + 59.788 * f ** 3)]; };
+const ways = JSON.parse(fs.readFileSync(path.join(STAD, 'osm/ways.json'), 'utf8')).elements.filter((e) => e.tags?.name && soort.has(e.tags.highway) && e.geometry?.length > 1 && !e.tags.tunnel);
+let inside; const num = q.split(',').map(Number);
+if (num.length === 2 && num.every(Number.isInteger) && Math.abs(num[0]) < 20) inside = (x, z) => Math.floor((x + 512) / 1024) === num[0] && Math.floor((512 - z) / 1024) === num[1];
+else if (num.length === 3 && num.every(Number.isFinite)) inside = (x, z) => Math.hypot(x - num[0], z - num[1]) < num[2];
+else { const m = fs.readdirSync(path.join(STAD, 'bgt')).concat(fs.readdirSync(STAD)), f = ['gemeente/buurten.json', 'gemeente/buurten.geojson'].map((v) => path.join(STAD, v)).find((v) => fs.existsSync(v)), G = f ? JSON.parse(fs.readFileSync(f, 'utf8')).features.find((e) => Object.values(e.properties ?? {}).some((v) => String(v).toLowerCase() === q.toLowerCase())) : null; void m;
+  if (G) { const P = (G.geometry.type === 'Polygon' ? [G.geometry.coordinates] : G.geometry.coordinates).map((p) => p[0].map((c) => c[0] > 1000 ? [c[0] - RD0.x, RD0.y - c[1]] : world(c[1], c[0]))); inside = (x, z) => P.some((r) => { let c = false; for (let i = 0, j = r.length - 1; i < r.length; j = i++) if ((r[i][1] > z) !== (r[j][1] > z) && x < (r[j][0] - r[i][0]) * (z - r[i][1]) / (r[j][1] - r[i][1]) + r[i][0]) c = !c; return c; }); }
+  else { const s = q.toLowerCase(); inside = null; for (let i = ways.length - 1; i >= 0; i--) if (ways[i].tags.name.toLowerCase() !== s) ways.splice(i, 1); } }
+const seen = new Map(); for (const w of ways) { const p = w.geometry.map((g) => world(g.lat, g.lon)); let L = 0; for (let i = 1; i < p.length; i++) L += Math.hypot(p[i][0] - p[i - 1][0], p[i][1] - p[i - 1][1]); let t = L * .4, i = 1; for (; i < p.length - 1; i++) { const d = Math.hypot(p[i][0] - p[i - 1][0], p[i][1] - p[i - 1][1]); if (t < d) break; t -= d; }
+  const A = p[i - 1], B = p[i], d = Math.hypot(B[0] - A[0], B[1] - A[1]) || 1, x = A[0] + (B[0] - A[0]) * Math.min(1, t / d), z = A[1] + (B[1] - A[1]) * Math.min(1, t / d); if (L < 25 || (inside && !inside(x, z))) continue; const o = { name: w.tags.name, L, x, z, u: [(B[0] - A[0]) / d, (B[1] - A[1]) / d] }; if (!(seen.get(o.name)?.L > L)) seen.set(o.name, o); }
+const l = [...seen.values()].sort((p, r) => r.L - p.L), pick = []; while (pick.length < Math.min(n, l.length)) { let best = null, bs = -1; for (const o of l) { if (pick.includes(o)) continue; const s = Math.min(400, ...pick.map((r) => Math.hypot(r.x - o.x, r.z - o.z))) + Math.min(200, o.L) * .5; if (s > bs) { bs = s; best = o; } } pick.push(best); }
+for (const o of pick) { const s = .32, dx = o.u[0] - o.u[1] * s, dz = o.u[1] + o.u[0] * s; console.log(`${o.name.replace(/[^\w]+/g, '-')}=${o.x.toFixed(0)},${o.z.toFixed(0)}>${(o.x + dx * 40).toFixed(0)},${(o.z + dz * 40).toFixed(0)},${opt('h', 1.8)},4`); }

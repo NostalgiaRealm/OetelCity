@@ -1,0 +1,23 @@
+{
+ "naam": "De Edelstenenbuurt",
+ "bronnen": ["wall colours and pattern of the fronts: 8 cm aerial photos 2021-2026 (PDOK, CC-BY), where walls that lean into view are compared with all walls in the same light","type and materials per neighbourhood: municipal design policy of 2011, read only"],
+ "regels": [
+  {"waar":{"buurt":["De Edelstenenbuurt"],"type":["rij","hoek","tweekap","vrijstaand","boven-beneden"],"jaar":[1965,1980]},"stijl":{"kozijn":["#f0eee7","#f0eee7","#ece6d6","#f0eee7","#4b5158"],"deur":["#2e3a45","#2f4a3e","#6b2b28","#40444a","#f0eee7","#7d5433","#27406b","#8a3a2c"],"draai":null,"muur":{"soort":"baksteen","kleur":["#b79f87","#af977e"]},"muur2":[{"soort":"paneel","kleur":["#e4dfd3","#d8d1c3"],"plek":["borstwering"]}],"ramen":"breed","dakrand":"wit","garage":["#5f6b70","#f0eee7","#7d5a41"],"schoorsteen":true,"voortuin":"heg"}},
+  {"waar":{"buurt":["De Edelstenenbuurt"],"type":["rij","hoek","boven-beneden"],"lagen":[2,2],"dak":"schuin","jaar":[1965,1980]},"stijl":{"begane":["deur","raam-smal","raam-breed"],"boven":["raam","raam-breed"],"dak":{"soort":"pan"},"luifel":"deur","spiegel":true}},
+  {"waar":{"straat":["Zirkoon"],"lagen":[3,3]},"stijl":{"muur":{"soort":"baksteen","kleur":["#7f7166","#776a5f"]},"muur2":[{"soort":"paneel","kleur":["#e8e4d9"],"plek":["borstwering","tussen"]}],"begane":["garage","deur"],"boven":["strook"],"extra":["penant"]}},
+  {"waar":{"buurt":["De Edelstenenbuurt"],"type":["garage","schuur","bijgebouw"]},"stijl":{"muur":{"soort":"baksteen","kleur":["#b79f87","#af977e"]},"muur2":[],"dakrand":"wit","garage":["#5f6b70","#f0eee7","#7d5a41"]}},
+  {"waar":{"straat":["Robijn","Smaragd"]},"stijl":{"muur":{"soort":"baksteen","kleur":["#aa9281","#a58c7a"]}}},
+  {"waar":{"straat":["Jade","Salvador Allendelaan"]},"stijl":{"muur":{"soort":"baksteen","kleur":["#ad988a","#a79283"]}}},
+  {"waar":{"straat":["Saffier"],"jaar":[1971,1971],"type":["vrijstaand"]},"stijl":{"muur":{"soort":"baksteen","kleur":["#d1b199","#ccaa92"]}}},
+  {"waar":{"straat":["Saffier"],"jaar":[1973,1973]},"stijl":{"muur":{"soort":"baksteen","kleur":["#d1b199","#ccaa92"]}}},
+  {"waar":{"straat":["Jan Palachstraat"]},"stijl":{"muur":{"soort":"baksteen","kleur":["#d3b8a4","#cdb19c"]}}},
+  {"waar":{"straat":["Diamant","Opaal","Topaas"]},"stijl":{"muur":{"soort":"baksteen","kleur":["#c1ad9f","#bba697"]}}},
+  {"waar":{"straat":["Saffier"],"jaar":[1971,1971],"type":["rij"]},"stijl":{"muur":{"soort":"baksteen","kleur":["#c1ad9f","#bba697"]}}},
+  {"waar":{"straat":["Zirkoon"]},"stijl":{"muur":{"soort":"baksteen","kleur":["#cb977f","#c59077"]}}},
+  {"waar":{"straat":["Steve Bikostraat"]},"stijl":{"muur":{"soort":"baksteen","kleur":["#9b836e","#967c67"]}}},
+  {"waar":{"buurt":["De Edelstenenbuurt"],"straat":["Het Wielsem"]},"stijl":{"muur":{"soort":"baksteen","kleur":["#cfc3b6","#cabbae"]}}},
+  {"waar":{"straat":["Albert Luthulilaan"]},"stijl":{"muur":{"soort":"baksteen","kleur":["#7b7468","#776d61"]}}},
+  {"waar":{"straat":["Hambakenweg"]},"stijl":{"muur":{"soort":"baksteen","kleur":["#575450","#524e49"]}}},
+  {"waar":{"straat":["Salvador Allendelaan"],"jaar":[1995,2025]},"stijl":{"muur":{"soort":"baksteen","kleur":["#d0bf9f","#c7b594"]},"kozijn":["#4b5158","#f0eee7"],"dakrand":"donker"}}
+ ]
+}

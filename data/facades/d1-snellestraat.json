@@ -1,0 +1,12 @@
+{
+ "0796100000239547": {"wall": "plaster", "col": "#f0f0ed", "bays": 3, "floors": 4, "hs": [1.1, 1.0, 1.0, 0.8], "win": "sash", "orn": ["balcony"], "top": "cornice", "gf": "house", "door": 1, "dcol": "#2a2c2c", "note": "set back behind a gate"},
+ "0796100000239208": {"wall": "brick", "col": "#95604a", "trim": "#e4dccb", "bays": 5, "floors": 4, "hs": [1.3, 1.0, 1.0, 0.9], "win": "t", "head": "seg", "top": "cornice", "gf": "shop", "gcol": "#3c3a38", "note": "tall corner house"},
+ "0796100000245230": {"wall": "brick", "col": "#8c5442", "trim": "#e6d8b4", "bays": 2, "floors": 2, "hs": [1.3, 1.0], "win": "t", "orn": ["bands"], "top": "cornice", "gf": "gate", "gcol": "#e6d8a8", "door": 1, "dcol": "#2c3034"},
+ "0796100000219737": {"wall": "brick", "col": "#70574a", "trim": "#e2cc7e", "frame": "#d8c272", "bays": 2, "floors": 2, "hs": [1.2, 1.0], "win": "sash", "top": "cornice", "gf": "shopold", "gcol": "#d8c272"},
+ "0796100000259273": {"wall": "brick", "col": "#845646", "trim": "#e8e2d2", "bays": 2, "floors": 3, "hs": [1.2, 1.1, 0.8], "win": "one", "orn": ["lintel"], "top": "cornice", "gf": "shop", "gcol": "#e6e2d4"},
+ "0796100000209336": {"wall": "plaster", "col": "#efeeea", "bays": 2, "floors": 2, "hs": [1.2, 1.0], "win": "t", "top": "cornice", "gf": "shopold", "gcol": "#4a7475"},
+ "0796100000217236": {"wall": "brick", "col": "#5f473c", "trim": "#e4ddcc", "bays": 3, "floors": 3, "hs": [1.2, 1.1, 0.9], "win": "t", "top": "cornice", "gf": "shopold", "gcol": "#2c2c2a", "note": "zw"},
+ "0796100000269114": {"wall": "brick", "col": "#6a4c40", "trim": "#e4ddcc", "bays": 3, "floors": 3, "hs": [1.2, 1.1, 0.9], "win": "t", "top": "cornice", "gf": "shopold", "gcol": "#33403a", "note": "zw"},
+ "0796100000205625": {"wall": "plaster", "col": "#ebe5d4", "bays": 2, "floors": 3, "hs": [1.3, 1.0, 0.9], "win": "t", "top": "cornice", "gf": "shopold", "gcol": "#a8622e", "note": "carved wooden shop front"},
+ "0796100000274808": {"wall": "brick", "col": "#77524a", "trim": "#e2dcca", "bays": 2, "floors": 3, "hs": [1.2, 1.1, 0.8], "win": "t", "orn": ["lintel"], "top": "cornice", "gf": "shop", "gcol": "#ddd6c0"}
+}

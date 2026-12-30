@@ -1,0 +1,1777 @@
+{
+ "naam": "Kruiskamp by D3",
+ "bronnen": [
+  "Municipal design policy document 2011 (text on the building period of each neighbourhood)",
+  "aerial photos 2026 (roofs, eaves, plan)",
+  "register of buildings (year, type, width)",
+  "Dashcam pictures 2017-2025 along Admiraliteitslaan and Kruiskampsingel (flats)",
+  "Wikimedia Commons (Amsterdamstraat, Beatrixpark)"
+ ],
+ "regels": [
+  {
+   "waar": {
+    "buurt": [
+     "De Kruiskamp"
+    ],
+    "type": [
+     "rij",
+     "hoek",
+     "tweekap",
+     "boven-beneden"
+    ],
+    "jaar": [
+     1960,
+     1979
+    ]
+   },
+   "stijl": {
+    "muur": {
+     "soort": "baksteen",
+     "kleur": [
+      "#7f6152",
+      "#86695a",
+      "#927058"
+     ]
+    },
+    "kozijn": [
+     "#f0ede3",
+     "#ece8da"
+    ],
+    "deur": [
+     "#24463a",
+     "#7a2424",
+     "#22355a",
+     "#2b2d30",
+     "#5a3c28",
+     "#a03a2a",
+     "#3a6186",
+     "#e6e2d6"
+    ],
+    "ramen": "breed",
+    "dakrand": "wit",
+    "luifel": "deur",
+    "begane": [
+     "deur",
+     "raam-breed"
+    ],
+    "boven": [
+     "raam-breed",
+     "raam"
+    ],
+    "achter": [
+     "achterdeur",
+     "schuifpui"
+    ],
+    "achterboven": [
+     "raam-breed",
+     "raam"
+    ]
+   }
+  },
+  {
+   "waar": {
+    "straat": [
+     "Abraham Hopmanstraat",
+     "Albert Plesmansingel",
+     "Anthony Fokkerstraat",
+     "Evert van Dijkstraat",
+     "Generaal Snijdersstraat",
+     "Geysendorfferstraat",
+     "Henri Bakkerstraat",
+     "Hondongstraat",
+     "Icarusstraat",
+     "Jan Olieslagersstraat",
+     "Parmentierstraat",
+     "Smirnoffstraat",
+     "Zeppelinstraat",
+     "van der Hoopstraat",
+     "Prof. Rutgersstraat",
+     "Generaal Rosslaan"
+    ],
+    "type": [
+     "rij",
+     "hoek",
+     "tweekap",
+     "boven-beneden"
+    ],
+    "jaar": [
+     1960,
+     1979
+    ]
+   },
+   "stijl": {
+    "muur": {
+     "soort": "baksteen",
+     "kleur": [
+      "#93604a",
+      "#8a5844",
+      "#9b6a52"
+     ]
+    },
+    "kozijn": [
+     "#f0ede3",
+     "#ece8da"
+    ],
+    "ramen": "breed",
+    "begane": [
+     "deur",
+     "raam-smal",
+     "raam-breed"
+    ],
+    "boven": [
+     "raam-breed",
+     "raam"
+    ],
+    "luifel": "deur",
+    "dakrand": "wit",
+    "schoorsteen": true,
+    "extra": [
+     "rollaag"
+    ]
+   }
+  },
+  {
+   "waar": {
+    "straat": [
+     "Abraham Hopmanstraat",
+     "Albert Plesmansingel",
+     "Anthony Fokkerstraat",
+     "Evert van Dijkstraat",
+     "Generaal Snijdersstraat",
+     "Geysendorfferstraat",
+     "Parmentierstraat",
+     "Smirnoffstraat"
+    ],
+    "type": [
+     "rij",
+     "hoek",
+     "tweekap",
+     "boven-beneden"
+    ],
+    "jaar": [
+     1960,
+     1979
+    ]
+   },
+   "stijl": {
+    "muur": {
+     "soort": "baksteen",
+     "kleur": [
+      "#93604a",
+      "#9b6a52"
+     ]
+    },
+    "muur2": {
+     "soort": "pleister",
+     "kleur": [
+      "#e6dfcf"
+     ],
+     "plek": "borstwering"
+    },
+    "kozijn": [
+     "#f0ede3",
+     "#ece8da"
+    ],
+    "ramen": "breed",
+    "begane": [
+     "deur",
+     "raam-breed"
+    ],
+    "boven": [
+     "raam-breed",
+     "raam"
+    ],
+    "luifel": "deur",
+    "dakrand": "wit"
+   }
+  },
+  {
+   "waar": {
+    "straat": [
+     "Coba Pulskensstraat",
+     "Frans Molstraat",
+     "Titus Brandsmastraat",
+     "Pater Bleijsstraat",
+     "Kardinaal de Jongsingel",
+     "Rudolf Van Baarlestraat",
+     "Wil Andriessenstraat",
+     "Wilhelmus Kervelstraat",
+     "Dokter Van Hoeckelstraat",
+     "Wethouder Van Soestbergenstraat",
+     "Jan Wildschutstraat",
+     "Jan de Rooystraat",
+     "Tjerk de Vriesstraat"
+    ],
+    "type": [
+     "rij",
+     "hoek",
+     "tweekap",
+     "boven-beneden"
+    ],
+    "jaar": [
+     1960,
+     1979
+    ]
+   },
+   "stijl": {
+    "muur": {
+     "soort": "baksteen",
+     "kleur": [
+      "#a58d6e",
+      "#ad977a",
+      "#9c8265"
+     ]
+    },
+    "kozijn": [
+     "#f0ede3",
+     "#ece8da"
+    ],
+    "ramen": "breed",
+    "begane": [
+     "deur",
+     "raam-breed"
+    ],
+    "boven": [
+     "raam-breed",
+     "raam-breed"
+    ],
+    "luifel": "deur",
+    "dakrand": "wit"
+   }
+  },
+  {
+   "waar": {
+    "straat": [
+     "Frans Molstraat",
+     "Pater Bleijsstraat",
+     "Rudolf Van Baarlestraat",
+     "Wilhelmus Kervelstraat",
+     "Wethouder Van Soestbergenstraat",
+     "Jan de Rooystraat"
+    ],
+    "type": [
+     "rij",
+     "hoek",
+     "tweekap",
+     "boven-beneden"
+    ],
+    "jaar": [
+     1960,
+     1979
+    ]
+   },
+   "stijl": {
+    "muur": {
+     "soort": "baksteen",
+     "kleur": [
+      "#a58d6e",
+      "#ad977a"
+     ]
+    },
+    "muur2": {
+     "soort": "paneel",
+     "kleur": [
+      "#d9d4c4",
+      "#8b9aa0",
+      "#c8b48a"
+     ],
+     "plek": "borstwering"
+    },
+    "kozijn": [
+     "#f0ede3",
+     "#ece8da"
+    ],
+    "ramen": "breed",
+    "begane": [
+     "deur",
+     "raam-breed"
+    ],
+    "boven": [
+     "strook"
+    ],
+    "luifel": "deur",
+    "dakrand": "wit"
+   }
+  },
+  {
+   "waar": {
+    "straat": [
+     "Aert van Nesstraat",
+     "Evertsenstraat",
+     "Isaac Sweersstraat",
+     "Jacob van Wassenaerstraat",
+     "Jan van Brakelstraat",
+     "Jan van Galenstraat",
+     "Johan van Kinsbergenstraat",
+     "Karel Doormanstraat",
+     "Maarten Trompstraat",
+     "Michiel de Ruyterstraat",
+     "Witte de Withstraat",
+     "Egbert Kortenaerstraat",
+     "Adriaan Banckertsingel",
+     "Mariniersstraat",
+     "Koopvaardijstraat",
+     "Pieter Florisstraat"
+    ],
+    "type": [
+     "rij",
+     "hoek",
+     "tweekap",
+     "boven-beneden"
+    ],
+    "jaar": [
+     1960,
+     1979
+    ]
+   },
+   "stijl": {
+    "muur": {
+     "soort": "baksteen",
+     "kleur": [
+      "#6d5344",
+      "#75594a",
+      "#644a3e"
+     ]
+    },
+    "kozijn": [
+     "#f0ede3",
+     "#ece8da"
+    ],
+    "ramen": "breed",
+    "begane": [
+     "deur",
+     "raam-breed"
+    ],
+    "boven": [
+     "raam-breed",
+     "raam"
+    ],
+    "extra": [
+     "betonband"
+    ],
+    "luifel": "deur",
+    "dakrand": "wit"
+   }
+  },
+  {
+   "waar": {
+    "straat": [
+     "Aert van Nesstraat",
+     "Jacob van Wassenaerstraat",
+     "Johan van Kinsbergenstraat",
+     "Michiel de Ruyterstraat",
+     "Adriaan Banckertsingel",
+     "Pieter Florisstraat"
+    ],
+    "type": [
+     "rij",
+     "hoek",
+     "tweekap",
+     "boven-beneden"
+    ],
+    "jaar": [
+     1960,
+     1979
+    ]
+   },
+   "stijl": {
+    "muur": {
+     "soort": "baksteen",
+     "kleur": [
+      "#6d5344",
+      "#75594a"
+     ]
+    },
+    "muur2": {
+     "soort": "paneel",
+     "kleur": [
+      "#a39a8c",
+      "#b3aa9a"
+     ],
+     "plek": "borstwering"
+    },
+    "kozijn": [
+     "#f0ede3",
+     "#ece8da"
+    ],
+    "ramen": "breed",
+    "begane": [
+     "deur",
+     "raam-breed"
+    ],
+    "boven": [
+     "strook"
+    ],
+    "luifel": "deur",
+    "dakrand": "wit"
+   }
+  },
+  {
+   "waar": {
+    "straat": [
+     "Antwerpenstraat",
+     "Arlonstraat",
+     "Brussellaan"
+    ],
+    "type": [
+     "rij",
+     "hoek",
+     "tweekap",
+     "boven-beneden"
+    ],
+    "jaar": [
+     1960,
+     1979
+    ]
+   },
+   "stijl": {
+    "muur": {
+     "soort": "baksteen",
+     "kleur": [
+      "#a08468",
+      "#997c62"
+     ]
+    },
+    "muur2": {
+     "soort": "paneel",
+     "kleur": [
+      "#e3ded0",
+      "#d8d2c2"
+     ],
+     "plek": "borstwering"
+    },
+    "kozijn": [
+     "#f0ede3",
+     "#ece8da"
+    ],
+    "ramen": "breed",
+    "begane": [
+     "deur",
+     "raam-breed"
+    ],
+    "boven": [
+     "strook"
+    ],
+    "extra": [
+     "penant"
+    ],
+    "luifel": "deur",
+    "dakrand": "wit"
+   }
+  },
+  {
+   "waar": {
+    "straat": [
+     "Doornikstraat",
+     "Echternachstraat",
+     "Gentstraat"
+    ],
+    "type": [
+     "rij",
+     "hoek",
+     "tweekap",
+     "boven-beneden"
+    ],
+    "jaar": [
+     1960,
+     1979
+    ]
+   },
+   "stijl": {
+    "muur": {
+     "soort": "baksteen",
+     "kleur": [
+      "#94785f",
+      "#8a6e58"
+     ]
+    },
+    "muur2": {
+     "soort": "paneel",
+     "kleur": [
+      "#7d93a0",
+      "#8ba0aa"
+     ],
+     "plek": "borstwering"
+    },
+    "kozijn": [
+     "#f0ede3",
+     "#ece8da"
+    ],
+    "ramen": "breed",
+    "begane": [
+     "deur",
+     "raam-breed"
+    ],
+    "boven": [
+     "strook"
+    ],
+    "extra": [
+     "penant"
+    ],
+    "luifel": "doorlopend",
+    "dakrand": "wit"
+   }
+  },
+  {
+   "waar": {
+    "straat": [
+     "Hasseltstraat",
+     "Ieperstraat",
+     "Kortenbergstraat"
+    ],
+    "type": [
+     "rij",
+     "hoek",
+     "tweekap",
+     "boven-beneden"
+    ],
+    "jaar": [
+     1960,
+     1979
+    ]
+   },
+   "stijl": {
+    "muur": {
+     "soort": "baksteen",
+     "kleur": [
+      "#a08468",
+      "#997c62"
+     ]
+    },
+    "muur2": {
+     "soort": "paneel",
+     "kleur": [
+      "#c7a765",
+      "#d0b67c"
+     ],
+     "plek": "borstwering"
+    },
+    "kozijn": [
+     "#f0ede3",
+     "#ece8da"
+    ],
+    "ramen": "breed",
+    "begane": [
+     "deur",
+     "raam-breed"
+    ],
+    "boven": [
+     "strook"
+    ],
+    "extra": [
+     "penant"
+    ],
+    "luifel": "deur",
+    "dakrand": "wit"
+   }
+  },
+  {
+   "waar": {
+    "straat": [
+     "Leuvenstraat",
+     "Luikstraat",
+     "Luxemburgsingel"
+    ],
+    "type": [
+     "rij",
+     "hoek",
+     "tweekap",
+     "boven-beneden"
+    ],
+    "jaar": [
+     1960,
+     1979
+    ]
+   },
+   "stijl": {
+    "muur": {
+     "soort": "baksteen",
+     "kleur": [
+      "#94785f",
+      "#8a6e58"
+     ]
+    },
+    "muur2": {
+     "soort": "paneel",
+     "kleur": [
+      "#6f8577",
+      "#7d9283"
+     ],
+     "plek": "borstwering"
+    },
+    "kozijn": [
+     "#f0ede3",
+     "#ece8da"
+    ],
+    "ramen": "breed",
+    "begane": [
+     "deur",
+     "raam-breed"
+    ],
+    "boven": [
+     "strook"
+    ],
+    "extra": [
+     "penant"
+    ],
+    "luifel": "doorlopend",
+    "dakrand": "wit"
+   }
+  },
+  {
+   "waar": {
+    "straat": [
+     "Mechelenstraat",
+     "Namenstraat",
+     "Viandenstraat"
+    ],
+    "type": [
+     "rij",
+     "hoek",
+     "tweekap",
+     "boven-beneden"
+    ],
+    "jaar": [
+     1960,
+     1979
+    ]
+   },
+   "stijl": {
+    "muur": {
+     "soort": "baksteen",
+     "kleur": [
+      "#a08468",
+      "#997c62"
+     ]
+    },
+    "muur2": {
+     "soort": "paneel",
+     "kleur": [
+      "#e3ded0",
+      "#a8604a"
+     ],
+     "plek": "borstwering"
+    },
+    "kozijn": [
+     "#f0ede3",
+     "#ece8da"
+    ],
+    "ramen": "breed",
+    "begane": [
+     "deur",
+     "raam-breed"
+    ],
+    "boven": [
+     "strook"
+    ],
+    "extra": [
+     "penant"
+    ],
+    "luifel": "deur",
+    "dakrand": "wit"
+   }
+  },
+  {
+   "waar": {
+    "straat": [
+     "Leuvenstraat",
+     "Kortenbergstraat",
+     "Arlonstraat",
+     "Mechelenstraat",
+     "Namenstraat"
+    ],
+    "type": [
+     "tweekap"
+    ]
+   },
+   "stijl": {
+    "muur": {
+     "soort": "baksteen",
+     "kleur": [
+      "#8a6e58",
+      "#a08468"
+     ]
+    },
+    "muur2": {
+     "soort": "schroot",
+     "kleur": [
+      "#e8e3d6",
+      "#6b5140"
+     ],
+     "plek": "topgevel"
+    },
+    "kozijn": [
+     "#f0ede3",
+     "#ece8da"
+    ],
+    "ramen": "groot",
+    "begane": [
+     "deur",
+     "raam-breed"
+    ],
+    "boven": [
+     "raam-breed",
+     "raam"
+    ],
+    "luifel": "deur",
+    "garage": [
+     "#e9e6dc",
+     "#6b5a4a"
+    ]
+   }
+  },
+  {
+   "waar": {
+    "straat": [
+     "'s-Gravenhagestraat",
+     "Amsterdamstraat",
+     "Arnhemstraat"
+    ],
+    "type": [
+     "rij",
+     "hoek",
+     "tweekap",
+     "boven-beneden"
+    ],
+    "jaar": [
+     1960,
+     1979
+    ]
+   },
+   "stijl": {
+    "muur": {
+     "soort": "baksteen",
+     "kleur": [
+      "#b3a083",
+      "#aa9576"
+     ]
+    },
+    "kozijn": [
+     "#f0ede3",
+     "#ece8da"
+    ],
+    "ramen": "breed",
+    "begane": [
+     "deur",
+     "raam-breed"
+    ],
+    "boven": [
+     "raam-breed",
+     "raam"
+    ],
+    "luifel": "deur",
+    "dakrand": "wit",
+    "extra": [
+     "betonband"
+    ]
+   }
+  },
+  {
+   "waar": {
+    "straat": [
+     "Assenstraat",
+     "Bergen op Zoomstraat",
+     "Bredastraat"
+    ],
+    "type": [
+     "rij",
+     "hoek",
+     "tweekap",
+     "boven-beneden"
+    ],
+    "jaar": [
+     1960,
+     1979
+    ]
+   },
+   "stijl": {
+    "muur": {
+     "soort": "baksteen",
+     "kleur": [
+      "#8c6650",
+      "#936e58"
+     ]
+    },
+    "kozijn": [
+     "#f0ede3",
+     "#ece8da"
+    ],
+    "ramen": "breed",
+    "begane": [
+     "deur",
+     "raam-breed"
+    ],
+    "boven": [
+     "strook"
+    ],
+    "luifel": "deur",
+    "dakrand": "wit",
+    "muur2": {
+     "soort": "paneel",
+     "kleur": [
+      "#e3ded0"
+     ],
+     "plek": "borstwering"
+    }
+   }
+  },
+  {
+   "waar": {
+    "straat": [
+     "Eindhovenlaan",
+     "Haarlemstraat",
+     "Helmondstraat"
+    ],
+    "type": [
+     "rij",
+     "hoek",
+     "tweekap",
+     "boven-beneden"
+    ],
+    "jaar": [
+     1960,
+     1979
+    ]
+   },
+   "stijl": {
+    "muur": {
+     "soort": "baksteen",
+     "kleur": [
+      "#b3a083",
+      "#bca98c"
+     ]
+    },
+    "kozijn": [
+     "#f0ede3",
+     "#ece8da"
+    ],
+    "ramen": "breed",
+    "begane": [
+     "deur",
+     "raam-breed"
+    ],
+    "boven": [
+     "strook"
+    ],
+    "luifel": "deur",
+    "dakrand": "wit",
+    "muur2": {
+     "soort": "paneel",
+     "kleur": [
+      "#5f7480",
+      "#6d8088"
+     ],
+     "plek": "borstwering"
+    }
+   }
+  },
+  {
+   "waar": {
+    "straat": [
+     "Middelburglaan",
+     "Roosendaalstraat",
+     "Tilburglaan"
+    ],
+    "type": [
+     "rij",
+     "hoek",
+     "tweekap",
+     "boven-beneden"
+    ],
+    "jaar": [
+     1960,
+     1979
+    ]
+   },
+   "stijl": {
+    "muur": {
+     "soort": "baksteen",
+     "kleur": [
+      "#7b5a49",
+      "#846353"
+     ]
+    },
+    "kozijn": [
+     "#f0ede3",
+     "#ece8da"
+    ],
+    "ramen": "breed",
+    "begane": [
+     "deur",
+     "raam-breed"
+    ],
+    "boven": [
+     "raam-breed",
+     "raam"
+    ],
+    "luifel": "deur",
+    "dakrand": "wit",
+    "extra": [
+     "betonband"
+    ]
+   }
+  },
+  {
+   "waar": {
+    "straat": [
+     "Utrechtstraat",
+     "Zwollestraat",
+     "Beatrixpark"
+    ],
+    "type": [
+     "rij",
+     "hoek",
+     "tweekap",
+     "boven-beneden"
+    ],
+    "jaar": [
+     1960,
+     1979
+    ]
+   },
+   "stijl": {
+    "muur": {
+     "soort": "baksteen",
+     "kleur": [
+      "#a58868",
+      "#9c7f62"
+     ]
+    },
+    "kozijn": [
+     "#f0ede3",
+     "#ece8da"
+    ],
+    "ramen": "breed",
+    "begane": [
+     "deur",
+     "raam-breed"
+    ],
+    "boven": [
+     "strook"
+    ],
+    "luifel": "deur",
+    "dakrand": "wit",
+    "muur2": {
+     "soort": "paneel",
+     "kleur": [
+      "#d8cfb8",
+      "#8d5a45"
+     ],
+     "plek": "borstwering"
+    }
+   }
+  },
+  {
+   "waar": {
+    "straat": [
+     "Jan van Speijkstraat",
+     "Karel Doormanstraat",
+     "Maarten Trompstraat",
+     "Philip van Almondestraat",
+     "Willem Crulstraat",
+     "Churchilllaan"
+    ],
+    "type": [
+     "rij",
+     "hoek",
+     "tweekap",
+     "boven-beneden"
+    ],
+    "jaar": [
+     1980,
+     1990
+    ]
+   },
+   "stijl": {
+    "muur": {
+     "soort": "baksteen",
+     "kleur": [
+      "#b4a184",
+      "#a99578"
+     ]
+    },
+    "kozijn": [
+     "#6b4a36",
+     "#7a5640"
+    ],
+    "deur": [
+     "#6b4a36",
+     "#3a4a40"
+    ],
+    "ramen": "groot",
+    "begane": [
+     "deur",
+     "berging",
+     "raam"
+    ],
+    "boven": [
+     "raam",
+     "raam-breed"
+    ],
+    "dakrand": "hout",
+    "luifel": "afdak"
+   }
+  },
+  {
+   "waar": {
+    "buurt": [
+     "De Kruiskamp"
+    ],
+    "type": [
+     "rij",
+     "hoek",
+     "tweekap"
+    ],
+    "jaar": [
+     1995,
+     2004
+    ]
+   },
+   "stijl": {
+    "muur": {
+     "soort": "baksteen",
+     "kleur": [
+      "#b0664a",
+      "#a75f46"
+     ]
+    },
+    "muur2": {
+     "soort": "paneel",
+     "kleur": [
+      "#d9d6cc",
+      "#9aa3a6"
+     ],
+     "plek": "top"
+    },
+    "kozijn": [
+     "#e8ebea"
+    ],
+    "ramen": "groot",
+    "begane": [
+     "deur",
+     "raam-breed"
+    ],
+    "boven": [
+     "raam-frans",
+     "raam"
+    ],
+    "dakrand": "zink"
+   }
+  },
+  {
+   "waar": {
+    "buurt": [
+     "De Kruiskamp"
+    ],
+    "type": [
+     "rij",
+     "hoek",
+     "tweekap",
+     "vrijstaand"
+    ],
+    "jaar": [
+     2010,
+     2030
+    ]
+   },
+   "stijl": {
+    "muur": {
+     "soort": "baksteen",
+     "kleur": [
+      "#9a5b45",
+      "#7d5344",
+      "#b79a78"
+     ]
+    },
+    "kozijn": [
+     "#4a4d50",
+     "#e9e6dc"
+    ],
+    "deur": [
+     "#4a4d50",
+     "#5b6a4a",
+     "#7a2424"
+    ],
+    "ramen": "groot",
+    "begane": [
+     "deur",
+     "raam-breed"
+    ],
+    "boven": [
+     "raam-frans",
+     "raam-hoog"
+    ],
+    "extra": [
+     "rollaag",
+     "neggekant"
+    ],
+    "luifel": "deur",
+    "dakrand": "zink",
+    "balkon": {
+     "soort": "frans",
+     "hek": "spijlen",
+     "kleur": "#3a3d40",
+     "plek": "voor"
+    }
+   }
+  },
+  {
+   "waar": {
+    "buurt": [
+     "De Kruiskamp"
+    ],
+    "type": [
+     "rij"
+    ],
+    "lagen": [
+     3,
+     3
+    ],
+    "jaar": [
+     1968,
+     1973
+    ],
+    "dak": "plat"
+   },
+   "stijl": {
+    "muur": {
+     "soort": "baksteen",
+     "kleur": [
+      "#7b5c4b",
+      "#84664f"
+     ]
+    },
+    "muur2": {
+     "soort": "paneel",
+     "kleur": [
+      "#e6e2d6",
+      "#cfc8b6"
+     ],
+     "plek": "borstwering"
+    },
+    "kozijn": [
+     "#f0ede3",
+     "#ece8da"
+    ],
+    "ramen": "breed",
+    "begane": [
+     "deur",
+     "garage"
+    ],
+    "boven": [
+     "strook"
+    ],
+    "extra": [
+     "penant"
+    ],
+    "dakrand": "wit",
+    "garage": [
+     "#e9e6dc",
+     "#6b5a4a",
+     "#7d8a8f"
+    ]
+   }
+  },
+  {
+   "waar": {
+    "straat": [
+     "Commissaris De Quaylaan",
+     "Commissaris Van Voorst tot Voorstlaan",
+     "Commissaris van Rijckevorselsingel",
+     "Commissaris Bosch van Drakesteinlaan",
+     "Commissaris van der Hartenlaan",
+     "Churchilllaan"
+    ],
+    "type": [
+     "tweekap",
+     "vrijstaand"
+    ],
+    "jaar": [
+     1965,
+     1990
+    ]
+   },
+   "stijl": {
+    "muur": {
+     "soort": "baksteen",
+     "kleur": [
+      "#8a5d48",
+      "#6f5344",
+      "#a89072"
+     ]
+    },
+    "muur2": {
+     "soort": "schroot",
+     "kleur": [
+      "#ece8dd",
+      "#5b4334"
+     ],
+     "plek": "topgevel"
+    },
+    "kozijn": [
+     "#f0ede3",
+     "#ece8da"
+    ],
+    "deur": [
+     "#5a3c28",
+     "#24463a",
+     "#22355a"
+    ],
+    "ramen": "groot",
+    "begane": [
+     "deur",
+     "raam-breed"
+    ],
+    "boven": [
+     "raam-breed",
+     "raam"
+    ],
+    "garage": [
+     "#e9e6dc",
+     "#6b4a36"
+    ],
+    "luifel": "afdak",
+    "voortuin": "groen"
+   }
+  },
+  {
+   "waar": {
+    "straat": [
+     "Bussemakerlaan",
+     "Dammenlaan",
+     "Helfrichlaan",
+     "Leeuwardenlaan",
+     "Van Straelenlaan",
+     "Van Well Groeneveldlaan"
+    ],
+    "type": [
+     "vrijstaand"
+    ]
+   },
+   "stijl": {
+    "muur": {
+     "soort": "pleister",
+     "kleur": [
+      "#eeeae0",
+      "#e9e4d8"
+     ]
+    },
+    "muur2": {
+     "soort": "hout",
+     "kleur": [
+      "#5b4334",
+      "#ece8dd"
+     ],
+     "plek": "tussen"
+    },
+    "kozijn": [
+     "#4a3a30",
+     "#f0ede3"
+    ],
+    "deur": [
+     "#5a3c28",
+     "#2b2d30"
+    ],
+    "ramen": "groot",
+    "begane": [
+     "raam-hoog",
+     "deur",
+     "raam-breed"
+    ],
+    "dakrand": "wit",
+    "overstek": 0.6,
+    "voortuin": "groen"
+   }
+  },
+  {
+   "waar": {
+    "straat": [
+     "Schout bij Nachtlaan"
+    ],
+    "type": [
+     "vrijstaand"
+    ]
+   },
+   "stijl": {
+    "muur": {
+     "soort": "baksteen",
+     "kleur": [
+      "#b9a78c",
+      "#c0b095"
+     ]
+    },
+    "kozijn": [
+     "#e9e6dc"
+    ],
+    "deur": [
+     "#3a6186",
+     "#6b4a36"
+    ],
+    "ramen": "groot",
+    "begane": [
+     "deur",
+     "raam-breed"
+    ],
+    "dakrand": "wit"
+   }
+  },
+  {
+   "waar": {
+    "pand": [
+     "0796100000211085",
+     "0796100000230708",
+     "0796100000219454",
+     "0796100000260477",
+     "0796100000209615"
+    ]
+   },
+   "stijl": {
+    "muur": {
+     "soort": "baksteen",
+     "kleur": [
+      "#5f4a40"
+     ]
+    },
+    "muur2": {
+     "soort": "paneel",
+     "kleur": [
+      "#eeebe2"
+     ],
+     "plek": "borstwering"
+    },
+    "kozijn": [
+     "#f0ede3"
+    ],
+    "ramen": "breed",
+    "begane": [
+     "berging",
+     "entree",
+     "berging",
+     "berging"
+    ],
+    "boven": [
+     "balkondeur",
+     "raam-breed"
+    ],
+    "balkon": {
+     "soort": "doorlopend",
+     "hek": "paneel",
+     "kleur": "#eeebe2",
+     "plek": "beide"
+    },
+    "dakrand": "wit"
+   }
+  },
+  {
+   "waar": {
+    "pand": [
+     "0796100000210334"
+    ]
+   },
+   "stijl": {
+    "muur": {
+     "soort": "baksteen",
+     "kleur": [
+      "#a48a71",
+      "#a48a71"
+     ]
+    },
+    "muur2": {
+     "soort": "paneel",
+     "kleur": [
+      "#e3ddcf"
+     ],
+     "plek": "tussen"
+    },
+    "kozijn": [
+     "#ece8dd"
+    ],
+    "ramen": "vierkant",
+    "begane": [
+     "entree",
+     "raam",
+     "raam"
+    ],
+    "boven": [
+     "raam",
+     "raam-klein"
+    ],
+    "balkon": {
+     "soort": "balkon",
+     "hek": "paneel",
+     "kleur": "#eeebe2",
+     "plek": "beide"
+    },
+    "extra": [
+     "betonband"
+    ],
+    "dakrand": "wit"
+   }
+  },
+  {
+   "waar": {
+    "pand": [
+     "0796100000434090",
+     "0796100000434089",
+     "0796100001000806"
+    ]
+   },
+   "stijl": {
+    "muur": {
+     "soort": "baksteen",
+     "kleur": [
+      "#75594a"
+     ]
+    },
+    "muur2": {
+     "soort": "paneel",
+     "kleur": [
+      "#dcd6c6"
+     ],
+     "plek": "borstwering"
+    },
+    "kozijn": [
+     "#4a4d50"
+    ],
+    "ramen": "groot",
+    "begane": [
+     "entree",
+     "winkel",
+     "raam-breed"
+    ],
+    "boven": [
+     "raam-frans",
+     "raam-breed"
+    ],
+    "balkon": {
+     "soort": "loggia",
+     "hek": "glas",
+     "kleur": "#cfd6d6",
+     "plek": "beide"
+    },
+    "dakrand": "zink"
+   }
+  },
+  {
+   "waar": {
+    "pand": [
+     "0796100000432881"
+    ]
+   },
+   "stijl": {
+    "muur": {
+     "soort": "baksteen",
+     "kleur": [
+      "#7a5c4b"
+     ]
+    },
+    "muur2": {
+     "soort": "paneel",
+     "kleur": [
+      "#e6e1d3"
+     ],
+     "plek": "borstwering"
+    },
+    "kozijn": [
+     "#4a4d50"
+    ],
+    "ramen": "breed",
+    "begane": [
+     "entree",
+     "winkel",
+     "raam-breed"
+    ],
+    "boven": [
+     "strook"
+    ],
+    "balkon": {
+     "soort": "doorlopend",
+     "hek": "paneel",
+     "kleur": "#e6e1d3",
+     "plek": "beide"
+    },
+    "dakrand": "wit"
+   }
+  },
+  {
+   "waar": {
+    "pand": [
+     "0796100000214083"
+    ]
+   },
+   "stijl": {
+    "muur": {
+     "soort": "baksteen",
+     "kleur": [
+      "#9a7c62"
+     ]
+    },
+    "muur2": {
+     "soort": "paneel",
+     "kleur": [
+      "#d9d2c0"
+     ],
+     "plek": "borstwering"
+    },
+    "kozijn": [
+     "#ece8dd"
+    ],
+    "ramen": "breed",
+    "begane": [
+     "berging",
+     "entree",
+     "berging"
+    ],
+    "boven": [
+     "balkondeur",
+     "raam-breed"
+    ],
+    "balkon": {
+     "soort": "doorlopend",
+     "hek": "paneel",
+     "kleur": "#d9d2c0",
+     "plek": "beide"
+    },
+    "dakrand": "wit"
+   }
+  },
+  {
+   "waar": {
+    "pand": [
+     "0796100000214082"
+    ]
+   },
+   "stijl": {
+    "muur": {
+     "soort": "baksteen",
+     "kleur": [
+      "#b5694a"
+     ]
+    },
+    "kozijn": [
+     "#ece8dd"
+    ],
+    "ramen": "groot",
+    "begane": [
+     "entree",
+     "raam-breed",
+     "winkel"
+    ],
+    "boven": [
+     "raam-breed",
+     "raam-breed"
+    ],
+    "extra": [
+     "zonwering"
+    ],
+    "balkon": {
+     "soort": "balkon",
+     "hek": "spijlen",
+     "kleur": "#ece8dd",
+     "plek": "voor"
+    },
+    "dakrand": "wit"
+   }
+  },
+  {
+   "waar": {
+    "pand": [
+     "0796100000227392",
+     "0796100000237343"
+    ]
+   },
+   "stijl": {
+    "muur": {
+     "soort": "baksteen",
+     "kleur": [
+      "#a9674c"
+     ]
+    },
+    "muur2": {
+     "soort": "pleister",
+     "kleur": [
+      "#ece6d8"
+     ],
+     "plek": "hoog"
+    },
+    "kozijn": [
+     "#ece8dd"
+    ],
+    "ramen": "groot",
+    "boven": [
+     "raam-frans",
+     "raam"
+    ],
+    "balkon": {
+     "soort": "balkon",
+     "hek": "spijlen",
+     "kleur": "#3f6b7a",
+     "plek": "voor"
+    },
+    "dakrand": "zink"
+   }
+  },
+  {
+   "waar": {
+    "pand": [
+     "0796100001015424"
+    ]
+   },
+   "stijl": {
+    "muur": {
+     "soort": "baksteen",
+     "kleur": [
+      "#b0a08a"
+     ]
+    },
+    "muur2": {
+     "soort": "paneel",
+     "kleur": [
+      "#c9c2b2"
+     ],
+     "plek": "borstwering"
+    },
+    "kozijn": [
+     "#6b4a36"
+    ],
+    "ramen": "breed",
+    "balkon": {
+     "soort": "galerij",
+     "hek": "beton",
+     "kleur": "#c4bfb2",
+     "plek": "achter"
+    },
+    "dakrand": "wit"
+   }
+  },
+  {
+   "waar": {
+    "pand": [
+     "0796100000435866",
+     "0796100000435865"
+    ]
+   },
+   "stijl": {
+    "muur": {
+     "soort": "baksteen",
+     "kleur": [
+      "#a87a58",
+      "#b4875f"
+     ]
+    },
+    "muur2": {
+     "soort": "paneel",
+     "kleur": [
+      "#7d9c4a",
+      "#d9a23a",
+      "#3f7f97"
+     ],
+     "plek": "tussen"
+    },
+    "kozijn": [
+     "#4a4d50"
+    ],
+    "ramen": "groot",
+    "begane": [
+     "raam-breed",
+     "raam-breed",
+     "entree"
+    ],
+    "boven": [
+     "raam-breed",
+     "raam-hoog"
+    ],
+    "dakrand": "zink"
+   }
+  },
+  {
+   "waar": {
+    "pand": [
+     "0796100000264265"
+    ]
+   },
+   "stijl": {
+    "muur": {
+     "soort": "baksteen",
+     "kleur": [
+      "#8a6552"
+     ]
+    },
+    "kozijn": [
+     "#ece8dd"
+    ],
+    "ramen": "staand",
+    "begane": [
+     "raam-hoog",
+     "raam-hoog",
+     "entree"
+    ],
+    "dakrand": "wit",
+    "overstek": 0.4
+   }
+  },
+  {
+   "waar": {
+    "pand": [
+     "0796100000205036"
+    ]
+   },
+   "stijl": {
+    "muur": {
+     "soort": "baksteen",
+     "kleur": [
+      "#a88665"
+     ]
+    },
+    "muur2": {
+     "soort": "hout",
+     "kleur": [
+      "#6b5140"
+     ],
+     "plek": "tussen"
+    },
+    "kozijn": [
+     "#4a4d50"
+    ],
+    "ramen": "staand",
+    "begane": [
+     "entree",
+     "raam-hoog",
+     "raam-hoog"
+    ],
+    "dakrand": "zink"
+   }
+  },
+  {
+   "waar": {
+    "pand": [
+     "0796100000263387"
+    ]
+   },
+   "stijl": {
+    "muur": {
+     "soort": "baksteen",
+     "kleur": [
+      "#a1866a"
+     ]
+    },
+    "dak": {
+     "soort": "lei",
+     "kleur": [
+      "#565c62"
+     ]
+    },
+    "kozijn": [
+     "#6b4a36"
+    ],
+    "ramen": "staand",
+    "begane": [
+     "raam-hoog",
+     "entree",
+     "raam-hoog"
+    ],
+    "dakrand": "hout"
+   }
+  }
+ ]
+}

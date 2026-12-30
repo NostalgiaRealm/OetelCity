@@ -1,0 +1,15 @@
+{
+ "naam": "De Hofstad, Binnenstad oost en noord",
+ "bronnen": ["aerial 2026, year and type from the registers; no street photos found: brick colours are the usual ones of these years, not seen"],
+ "regels": [
+  {"waar": {"buurt": ["De Hofstad"], "jaar": [1970, 1983]}, "stijl": {"muur": {"soort": "baksteen", "kleur": ["#84604c", "#7a5645", "#8f6a53"]}, "kozijn": ["#efe9dc", "#efe9dc", "#54402f"], "deur": ["#6d4a2c", "#2f4a3c", "#7a2f28", "#2d3f58"], "extra": ["rollaag"], "voortuin": "tegels"}},
+  {"waar": {"buurt": ["De Hofstad"], "straat": ["Hofstad", "Kleine Hofstad", "Oude Hofstad", "Verlengde Krommeweg"], "jaar": [1970, 1983], "type": ["huis"]}, "kans": 0.5, "stijl": {"muur2": {"soort": "hout", "kleur": ["#4b3a2e", "#e6e1d4"], "plek": "topgevel"}, "luifel": "deur"}},
+  {"waar": {"buurt": ["De Hofstad"], "jaar": [1984, 2012]}, "stijl": {"muur": {"soort": "baksteen", "kleur": ["#a9775c", "#9a5f4a", "#c0a27c"]}, "kozijn": ["#eceade", "#55606a"], "dakrand": "wit"}},
+  {"waar": {"buurt": ["De Hofstad", "Binnenstad oost", "Binnenstad noord"], "jaar": [1919, 1944], "type": ["huis", "boven-beneden"]}, "stijl": {"muur": {"soort": "baksteen", "kleur": ["#7d4b3c", "#87523f", "#6f4438"]}, "kozijn": ["#efeadd"], "ramen": "glasinlood", "extra": ["rollaag"], "schoorsteen": true}},
+  {"waar": {"buurt": ["De Hofstad"], "jaar": [1890, 1918]}, "stijl": {"muur": {"soort": "baksteen", "kleur": ["#8c5444", "#94604a", "#a56b50"]}, "kozijn": ["#f0ede3"], "ramen": "schuif", "extra": ["spekband", "boog"], "dakrand": "wit"}},
+  {"waar": {"buurt": ["De Hofstad"], "jaar": [1890, 1918]}, "kans": 0.25, "stijl": {"muur": {"soort": "pleister", "kleur": ["#e8e3d6", "#ddd3bc", "#d3d5d0"]}, "extra": []}},
+  {"waar": {"buurt": ["Binnenstad noord", "Binnenstad oost"], "jaar": [1970, 1992]}, "stijl": {"muur": {"soort": "baksteen", "kleur": ["#8a5f4b", "#7f5644", "#9b7258"]}, "kozijn": ["#efe9dc"], "extra": ["rollaag"]}},
+  {"waar": {"buurt": ["Binnenstad noord", "Binnenstad oost"], "jaar": [1993, 2025]}, "stijl": {"muur": {"soort": "baksteen", "kleur": ["#a06a53", "#8f5746", "#b8946f", "#6a4a40"]}, "kozijn": ["#eceade", "#4b5054"]}},
+  {"waar": {"pand": ["0796100000209585", "0796100000237358", "0796100000248172", "0796100000239218", "0796100000267137", "0796100000209738"]}, "stijl": {"achter": ["achterdeur", "raam"], "achterboven": ["raam"], "travee": 7.6, "extra": [], "balkon": {"soort": "balkon", "hek": "paneel", "plek": "voor"}}, "nota": "crowded 128 m square: plain backs, wider bays"}
+ ]
+}

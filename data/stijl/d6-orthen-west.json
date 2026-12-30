@@ -1,0 +1,17 @@
+{
+ "naam": "Orthen West",
+ "bronnen": ["wall colours and pattern of the fronts: 8 cm aerial photos 2021-2026 (PDOK, CC-BY), where walls that lean into view are compared with all walls in the same light","type and materials per neighbourhood: municipal design policy of 2011, read only","street histories and photographs: encyclopedia of the city, only looked at"],
+ "regels": [
+  {"waar":{"buurt":["Orthen West"],"type":["rij","hoek","tweekap","vrijstaand","boven-beneden"],"jaar":[1945,1964]},"stijl":{"kozijn":["#ece6d6","#f0eee7"],"deur":["#2e3a45","#2f4a3e","#6b2b28","#40444a","#f0eee7","#7d5433","#27406b","#8a3a2c"],"draai":null,"muur":{"soort":"baksteen","kleur":["#8c6350","#845b49"]},"muur2":[],"ramen":"klep","dak":{"soort":"pan"},"dakrand":"wit","overstek":0.3,"schoorsteen":true,"extra":["rollaag"],"voortuin":"heg"}},
+  {"waar":{"buurt":["Orthen West"],"type":["rij","hoek","tweekap","vrijstaand","boven-beneden"],"jaar":[2014,2024]},"stijl":{"kozijn":["#f0eee7","#4b5158"],"deur":["#2e3a45","#2f4a3e","#6b2b28","#40444a","#f0eee7","#7d5433","#27406b","#8a3a2c"],"draai":null,"muur":{"soort":"baksteen","kleur":["#8a5545","#a57f66","#6b5b52"]},"ramen":"staand","dakrand":"wit","overstek":0.3,"schoorsteen":true,"extra":["rollaag"],"voortuin":"heg"}},
+  {"waar":{"buurt":["Orthen West"],"type":["garage","schuur","bijgebouw"]},"stijl":{"muur":{"soort":"baksteen","kleur":["#8c6350","#845b49"]},"muur2":[],"dakrand":"wit"}},
+  {"waar":{"buurt":["Orthen West"],"straat":["Orthen"]},"stijl":{"muur":{"soort":"baksteen","kleur":["#9d8779","#978071"]}}},
+  {"waar":{"straat":["Hertog Godfriedstraat","St. Willibrordusstraat"]},"stijl":{"muur":{"soort":"baksteen","kleur":["#b88d7b","#b28674"]}}},
+  {"waar":{"straat":["Adelheidstraat","Conraadstraat","Orthensedonk"]},"stijl":{"muur":{"soort":"baksteen","kleur":["#d6a087","#d09980"]}}},
+  {"waar":{"straat":["Adelheidplein","St. Salvatorstraat","van Wandelenstraat"]},"stijl":{"muur":{"soort":"baksteen","kleur":["#c28870","#bc8168"]}}},
+  {"waar":{"straat":["Edmondstraat"]},"stijl":{"muur":{"soort":"baksteen","kleur":["#917867","#8c7160"]}}},
+  {"waar":{"straat":["Margarethalaan","Pater Werenfriedstraat"]},"stijl":{"muur":{"soort":"baksteen","kleur":["#a1795e","#9b7257"]}}},
+  {"waar":{"pand":["0796100000441649"]},"stijl":{"muur":{"soort":"baksteen","kleur":["#d3c19c","#cbb892"]},"muur2":[],"kozijn":["#4b5158"],"balkon":{"soort":"balkon","hek":"spijlen","kleur":"#5a5f62","plek":"voor"},"dakrand":"donker"}},
+  {"waar":{"pand":["0796100000250770"]},"stijl":{"muur":{"soort":"baksteen","kleur":["#8d5a48"]}}}
+ ]
+}

@@ -1,0 +1,20 @@
+{
+  "naam": "Bedrijvenpark De Brand",
+  "bronnen": ["8 cm aerial photo 2026 (PDOK, CC-BY): colours of roofs, roof edges and the walls that can be seen in it; the pattern of the halls that cannot be seen is typical for 1996-2003 and not taken from photos"],
+  "regels": [
+    {"waar":{"pand":["0845100000012127"]},"stijl":{"muur":{"soort":"baksteen","kleur":["#ebe8de"]},"muur2":[{"soort":"pleister","kleur":["#3c4043"],"plek":["plint"]}],"kozijn":["#f0eee6"],"deur":["#34393c"],"dakrand":"wit"}},
+    {"waar":{"buurt":["Bedrijvenpark De Brand"],"type":["hal","winkel","sport"]},"stijl":{"muur":{"soort":"metaal","kleur":["#c9cccb","#aeb3b5","#dcdcd6","#5b6a78","#8f989d"]},"muur2":[{"soort":"baksteen","kleur":["#9a7a62","#8a5746","#b0a18d"],"plek":["kantoor"]}],"kozijn":["#4b5158","#e6e4dc","#2f4a6b"],"garage":["#d7d8d3","#5f6b70","#2f4a6b","#8d9193"],"dakrand":"zink"}},
+    {"waar":{"buurt":["Bedrijvenpark De Brand"],"type":["hal"],"jaar":[1996,2003],"lagen":[2,3]},"kans":0.45,"stijl":{"muur":{"soort":"sandwich","kleur":["#e3e3dd","#b9c0c4","#4d5a66","#d2d4d0"]},"muur2":[{"soort":"baksteen","kleur":["#a8876a","#7a6a5e"],"plek":["kantoor"]}],"dakrand":"donker"}},
+    {"waar":{"buurt":["Bedrijvenpark De Brand"],"type":["kantoor","school"]},"stijl":{"muur":{"soort":"baksteen","kleur":["#b08a6a","#8f5b48","#a59a8a"]},"muur2":[],"kozijn":["#4b5158","#e6e4dc"],"ramen":"strook","dakrand":"zink","extra":["penant"]}},
+    {"waar":{"pand":["0796100000274438","0796100001038037"]},"stijl":{"muur":{"soort":"sandwich","kleur":["#dfe1de"]},"muur2":[{"soort":"beton","kleur":["#8b8f90"],"plek":["plint"]},{"soort":"glas","kleur":["#55656f"],"plek":["kantoor"]}],"kozijn":["#4b5158"],"garage":["#8d9193"],"ramen":"strook","dakrand":"wit"}},
+    {"waar":{"pand":["0796100001033253"]},"stijl":{"muur":{"soort":"paneel","kleur":["#dedbd2"]},"muur2":[{"soort":"paneel","kleur":["#a5825f"],"plek":["tussen"]}],"kozijn":["#3a4046"],"ramen":"strook","dakrand":"wit","extra":["penant"]}},
+    {"waar":{"pand":["0796100001032619"]},"stijl":{"muur":{"soort":"natuursteen","kleur":["#cfc3ae"]},"muur2":[],"kozijn":["#3a4046"],"ramen":"staand","dakrand":"#cfc3ae"}},
+    {"waar":{"pand":["0796100000280177"]},"stijl":{"muur":{"soort":"metaal","kleur":["#c3c5c2"]},"muur2":[{"soort":"zink","kleur":["#b3b7b8"],"plek":["borstwering"]}],"kozijn":["#6c757b"],"ramen":"strook","dakrand":"zink","extra":["betonband"]}},
+    {"waar":{"pand":["0796100001030298"]},"stijl":{"muur":{"soort":"sandwich","kleur":["#e9e9e4"]},"muur2":[],"kozijn":["#2f3438"],"ramen":"staand","dakrand":"wit","garage":["#8d9193"]}},
+    {"waar":{"pand":["0796100000219367"]},"stijl":{"muur":{"soort":"baksteen","kleur":["#c0936f"],"voeg":"licht"},"muur2":[{"soort":"glas","kleur":["#3f5560"],"plek":["hoog"]}],"kozijn":["#4b5158"],"ramen":"strook","dakrand":"donker"}},
+    {"waar":{"pand":["0796100000234545"]},"stijl":{"muur":{"soort":"metaal","kleur":["#c4c8c8"]},"muur2":[{"soort":"beton","kleur":["#9a9c99"],"plek":["plint"]}],"kozijn":["#4b5158"],"garage":["#d7d8d3"],"dakrand":"wit"}},
+    {"waar":{"pand":["0796100000259269"]},"stijl":{"muur":{"soort":"metaal","kleur":["#a9b0b3"]},"muur2":[{"soort":"beton","kleur":["#9a9c99"],"plek":["plint"]}],"garage":["#5f6b70"],"dakrand":"donker"}},
+    {"waar":{"pand":["0796100000214973"]},"stijl":{"muur":{"soort":"metaal","kleur":["#dcdcd6"]},"muur2":[{"soort":"beton","kleur":["#9a9c99"],"plek":["plint"]}],"garage":["#2f4a6b"],"dakrand":"zink"}},
+    {"waar":{"pand":["0796100000249476"]},"stijl":{"muur":{"soort":"metaal","kleur":["#c3c8c9"]},"muur2":[{"soort":"beton","kleur":["#9a9c99"],"plek":["plint"]}],"kozijn":["#4b5158"],"garage":["#5f6b70"],"ramen":"strook","dakrand":"wit"}}
+  ]
+}

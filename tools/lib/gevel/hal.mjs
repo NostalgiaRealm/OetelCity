@@ -1,0 +1,75 @@
+// Business halls: cladding over a plinth, an office part at the front, overhead doors where a lorry can really get at them, docks at distribution centres, rows of units, showrooms with glass,
+// old brick factories, garages, fire stations. Seen on photos: De Rietvelden (feed factory, Heineken side), Titaniumlaan, Nettorama; aerial photos of all business parks.
+// Measured: volumes, heights, roof lights, air units, free yard in front of every door. Invented per building (fixed by its number): colours, the exact place of doors and windows.
+import { L } from '../../../src/world/format.js';
+import { rng, hash } from '../geo.mjs';
+import { lim, maal, muurLaag } from './kit.mjs';
+import { STEEN, uit, loot, K } from './catalogus.mjs';
+import { dakranden } from './dak.mjs';
+import { ruimte, reeks, voet, kop, adresplek, ingang, roldeur, loopdeur, bord, opGroot, verGroot } from './groot.mjs';
+
+export const PLAAT = { wit: K('#dcded9', '#d4d7d3', '#e2e2dc'), lg: K('#bfc5c6', '#b3babb', '#c8cccb'), zilver: K('#a3aaad', '#989fa3'), creme: K('#d3cab2', '#c9bea2', '#dad2bd'), bruin: K('#6f5f51', '#7d6d5c'), dg: K('#5f676b', '#50575b'), zwart: K('#3a3e41', '#43474a'), blauw: K('#5f7b98', '#546f8c'), groen: K('#56745f', '#4a6655') };
+const ACCENT = K('#38557c', '#8f3f38', '#3a6650', '#3c4a5c', '#d9dcd8', '#8a8f92', '#e4e5e0', '#55606a'), DEUR = K('#c3c8c9', '#aeb4b6', '#dcdedb', '#5f676b', '#48688f', '#3c4043', '#a8463c', '#4d6f5c');
+
+export default {
+  soorten: ['hal'],
+  basis(b) {
+    const g = b.g, j = b.year, r = rng((g.cx?.seed ?? g.blok.seed) ^ 0x3c11), sub = g.sub ?? 'hal', t = j < 1956 ? 0 : j < 1976 ? 1 : j < 1990 ? 2 : j < 2005 ? 3 : 4, groot = t >= 2 && (sub === 'distributie' || b.area > 2600), steen = (...l) => ({ soort: 'baksteen', kleur: uit(r, l) }), pl = (s, ...l) => ({ soort: s, kleur: PLAAT[uit(r, l)] });
+    const muur = sub === 'fabriek' || t === 0 ? steen(STEEN.roodbruin, STEEN.rood, STEEN.bruin) : t === 1 ? loot(r, [[5, steen(STEEN.bruin, STEEN.geel, STEEN.roodbruin, STEEN.grijs)], [2, { soort: 'grindbeton', kleur: K('#a8a294', '#b3ada0') }], [3, pl('damwand', 'wit', 'lg', 'creme')]]) : t === 2 ? loot(r, [[5, pl('damwand', 'creme', 'wit', 'lg', 'bruin', 'wit')], [sub === 'units' || b.area < 900 ? 5 : groot ? .4 : 2, steen(STEEN.bruin, STEEN.roodbruin, STEEN.zand, STEEN.grijs)], [1, { soort: 'grindbeton', kleur: K('#aca698') }]]) : t === 3 ? loot(r, [[4, pl('damwand', 'lg', 'wit', 'zilver')], [3, pl('sandwich', 'lg', 'zilver', 'wit', 'lg', 'zilver', 'blauw')], [sub === 'units' ? 4 : groot ? 0 : 1, steen(STEEN.rood, STEEN.geel, STEEN.zand)]]) : loot(r, [[5, pl('sandwich', 'zilver', 'dg', 'wit', 'zwart', 'lg')], [2, pl('damwand', 'dg', 'lg', 'zwart')], [groot ? 0 : 1, steen(STEEN.antraciet, STEEN.zand)]]);
+    const kantoor = t <= 1 ? loot(r, [[5, steen(STEEN.bruin, STEEN.geel, STEEN.roodbruin)], [2, { soort: 'pleister', kleur: K('#dcd9cd', '#d3d0c5') }]]) : t === 2 ? loot(r, [[5, steen(STEEN.bruin, STEEN.roodbruin, STEEN.zand)], [2, { soort: 'grindbeton', kleur: K('#b7b1a3') }], [1, pl('damwand', 'bruin', 'dg')]]) : t === 3 ? loot(r, [[4, steen(STEEN.rood, STEEN.geel, STEEN.antraciet)], [3, pl('sandwich', 'zilver', 'zilver', 'blauw', 'dg')]]) : loot(r, [[4, pl('sandwich', 'zwart', 'dg')], [2, steen(STEEN.antraciet, STEEN.wit)], [1, { soort: 'pleister', kleur: K('#e3e2dc') }]]);
+    return { muur, muur2: [{ ...kantoor, plek: ['kantoor'] }], kozijn: t >= 4 ? K('#33373a') : t <= 1 ? K('#dfddd2', '#7f8a88', '#4c5a54') : K('#d9dbd6', '#8f9698', '#5a6a80'), draai: null, deur: DEUR, garage: loot(r, [[3, DEUR.slice(0, 3)], [2, [uit(r, DEUR)]], [t >= 4 ? 3 : 0, K('#3c4043', '#5f676b')]]), dakrand: t >= 2 && r() < .45 ? '#' + uit(r, ACCENT).map((v) => v.toString(16).padStart(2, '0')).join('') : t >= 4 ? 'donker' : t <= 1 ? 'beton' : 'zink', overstek: .05, schoorsteen: false, extra: r() < .4 && t >= 2 && t < 4 ? ['band'] : [], ramen: 'strook', dak: { soort: t <= 2 ? 'golfplaat' : 'metaal' }, balkon: { soort: 'geen' }, luifel: 'deur', plint: r() < .5 ? .5 : 1.1, era: t };
+  },
+  gevel(b, G) {
+    const g = G.g, s = G.s, c = G.c, sub = g.sub ?? 'hal', t = s.era ?? 2, gr0 = b.ground, r = rng(hash(b.id) ^ 0x77), i2 = (s.muur2 ?? []).findIndex((m) => m?.plek?.includes('kantoor')), kk = i2 < 0 ? { la: muurLaag(s.muur), col: c.muur } : { la: muurLaag(s.muur2[i2]), col: c.muur2[i2] }, hoog = g.nok; let shops = null, hoofd = null;
+    const F = G.voor.filter((w) => w.onGround && w.W > 2.5), diep = F.length ? Math.max(...F.map((w) => w.D)) : 0, H = (w) => w.z1 - gr0;
+    for (const kant of ['voor', 'rechts', 'achter', 'links']) for (const w of G[kant]) if (w.onGround && w.W > 1.5) { const l = G.meld(w, { base: gr0, eave: w.z1, blind: kant !== 'voor' && !w.street }); if (l && !shops) { shops = l; hoofd = w; } }
+    if (G.nep) return;
+    // ---- the office: a lower part at the front of the 3D model, or else a piece of the widest front wall
+    const lager = (w) => w.onGround && H(w) < hoog - 1.7 && H(w) < 9 && H(w) > 2.6, voorin = (w) => { const [x, y] = w.P(w.W / 2); return x * g.voor[0] + y * g.voor[1] > diep - 16; };
+    const laag = sub === 'loods' || sub === 'fabriek' ? [] : G.alle.filter((w) => lager(w) && voorin(w) && w.kant !== 'achter'), wijd = [...F].sort((p, q) => q.W - p.W)[0]; hoofd ??= adresplek(G, F)?.[0] ?? wijd; const plek = adresplek(G, F);
+    if (laag.some((w) => w.kant === 'voor' && w.W > 5)) for (const w of laag) w.deel = [0, w.W, true];
+    else if (wijd && !['loods', 'units', 'showroom', 'brandweer'].includes(sub) && wijd.W > 9 && b.area > 260) { const U = lim(wijd.W * (.28 + r() * .16), 7, sub === 'distributie' ? 42 : 28), om = plek && plek[0] === wijd ? plek[1] > wijd.W / 2 : r() < .5; wijd.deel = om ? [wijd.W - U, wijd.W, U > wijd.W - 3] : [0, U, U > wijd.W - 3]; }
+    let entree = false; const zij = sub === 'showroom' || sub === 'garage';
+    for (const kant of ['voor', 'rechts', 'achter', 'links']) for (const w of G[kant]) {
+      const voor = kant === 'voor'; if (!w.onGround || w.W < 2.2) { if (!w.onGround && w.foot > gr0 + 3 && w.z1 - w.foot > 1.7 && w.W > 9 && kop(w) > w.foot + 1.5 && t <= 2) reeks(w, .6, w.W - .6, Math.max(w.foot, w.cut) + .5, Math.min(kop(w) - .3, Math.max(w.foot, w.cut) + 2), .03, L.K_RAAM, c.kozijn, 2.4); continue; } // a step in the roof: high strip of windows
+      const gr = voet(G, w), top = kop(w), h = top - gr, D = w.deel; if (h < 2.1) continue; if (D) { kantoordeel(G, w, D[0], D[1], gr, h, kk, D[2], t, () => { const e = !entree && voor; if (e) entree = true; return e; }, plek && plek[0] === w ? plek[1] : null); }
+      const vrij = D ? [[0, D[0]], [D[1], w.W]] : [[0, w.W]]; for (const [a, e] of vrij) { if (e - a < 2.4) continue;
+        if (sub === 'units' && (voor || w.street || ruimte(G, w, (a + e) / 2) > 7)) units(G, w, a, e, gr, h, r); else if (zij && (voor || (w.street && w.W > 8)) && b.area > 200) glasfront(G, w, a, e, gr, h, sub, r, voor && !entree && (entree = true)); else if (sub === 'brandweer' && voor) kazerne(G, w, a, e, gr, h); else halwand(G, w, a, e, gr, h, t, sub, r, voor); }
+      if (h > 3.4 && w.W > 14) for (let u = 6; u < w.W; u += Math.max(18, w.W / 3)) w.vlak(u, u + .11, gr, top - .1, .07, L.PLAIN, maal(c.muur, .82)); // downpipes
+    }
+    if (!entree && plek) loopdeur(G, plek[0], lim(plek[1], 1, plek[0].W - 1), voet(G, plek[0]), c.deur);
+    if (shops && hoofd) shops.slice(0, 5).forEach((p, i) => { const n = Math.min(5, shops.length), top = kop(hoofd) - voet(G, hoofd), D = hoofd.deel, a = D ? D[0] : 0, e = D ? D[1] : hoofd.W; bord(G, hoofd, p, a + (i + .5) * (e - a) / n, voet(G, hoofd), Math.max(3.1, Math.min(top - .15, sub === 'showroom' ? 5.6 : 7.2)), Math.min(6.8, (e - a) / n)); });
+    const la = muurLaag(s.muur), pz = gr0 + (s.plint ?? .5), band = (s.extra ?? []).includes('band'), pc = la === L.STEEN ? [128, 122, 114] : s.plint > .8 ? c.muur2[i2] && /baksteen/.test(s.muur2[i2]?.soort) ? c.muur2[i2] : [140, 134, 124] : [134, 130, 122], pl = s.plint > .8 && la !== L.STEEN && c.muur2[i2] && /baksteen/.test(s.muur2[i2]?.soort) ? L.STEEN : L.CONCRETE;
+    G.muren((w) => { if (w?.deel?.[2]) return [kk]; if (!w || !w.onGround) return [{ la, col: c.muur }]; const o = la === L.STEEN ? [] : [{ z: pz, la: pl, col: pc }]; if (band && kop(w) > w.z1 - .3 && w.z1 > gr0 + 4) o.push({ z: w.z1 - 1, la, col: c.muur }, { la, col: c.rand }); else o.push({ la, col: c.muur }); return o; }); dakranden(G);
+  },
+  opdak: (b, k, ctx) => opGroot(b, k, ctx),
+  ver: (b, k, o) => { const s = b.g.s, la = muurLaag(s.muur) === L.STEEN ? L.BRICK : L.DAMWAND; verGroot(b, k, o, (f, W, h) => f > .7 && h < 9 && b.g.sub !== 'loods' ? { la: L.V_KANTOOR, b: 4.8, h: 3.3 } : W > 14 ? { la: L.V_HAL, b: 24 } : null, la); },
+};
+
+/** Office part: windows in bands, an entrance with canopy. vol: the whole wall is office. */
+export function kantoordeel(G, w, a, e, gr, h, kk, vol, t, metIngang, plek) {
+  const c = G.c, n = lim(Math.round((Math.min(h, 10.8) - .3) / 3.3), 1, 3), sh = Math.min(3.5, (Math.min(h, 10.8) - .25) / n), zt = gr + n * sh + .1, d = vol ? 0 : .06; if (!vol) { w.stof(a + .02, e - .02, gr - .4, Math.min(zt, gr + h - .05), d, kk.la, kk.col); if (zt < gr + h - .4) w.balk(a, e, zt, zt + .2, 0, .14, L.PLAIN, c.rand); }
+  const doe = metIngang(), B = e - a, m = doe ? lim(plek ?? a + (G.seed & 1 ? .22 : .5) * B, a + 2.2, e - 2.2) : null, br = Math.min(4.2, B * .4), los = (t === 2 || t === 3) && (G.seed & 2); for (let f = 0; f < n; f++) {
+    const z = gr + f * sh, z0 = z + (f ? .95 : .9), z1 = Math.min(z + 2.55, z + sh - .35), V = !f && doe ? [[a + .5, m - br / 2 - .4], [m + br / 2 + .4, e - .5]] : [[a + .5, e - .5]]; for (const [p, q] of V) { if (q - p < 1.2) continue; if (los) { const k = Math.max(1, Math.round((q - p) / 2.9)), bv = (q - p) / k; for (let i = 0; i < k; i++) w.vlak(p + i * bv + .35, p + (i + 1) * bv - .35, z0, z1, d + .03, L.K_RAAM, c.kozijn, { sch: .96 }); } else reeks(w, p, q, z0, z1, d + .03, L.K_RAAM, c.kozijn, 2.4); } }
+  if (doe) ingang(G, w, m, gr, { br, d: d + .03, rand: c.rand });
+}
+/** A bay of doors, windows and strips on a plain hall wall. */
+function halwand(G, w, a, e, gr, h, t, sub, r, voor) {
+  const c = G.c, B = e - a, steen = muurLaag(G.s.muur) === L.STEEN, plek = [], dok = sub === 'distributie' && h > 6.5; if (dok) { let k = 0; for (let u = a + 3; u < e - 2.6 && k < 34; u += 4.8) if (ruimte(G, w, u) > 17) { plek.push(u); k++; w.vlak(u - 1.85, u + 1.85, gr - .05, gr + 4.5, .06, L.DOCK, [255, 255, 255], { sch: .95 }); } if (plek.length) { if (h > 9) for (const [p, q] of [[a + 1, e - 1]]) reeks(w, p, q, gr + h - 2.1, gr + h - 1.3, .03, L.K_RAAM, c.kozijn, 5); return; } }
+  if (steen && (t <= 1 || sub === 'fabriek')) { // brick factory: piers with tall steel windows between them
+    const n = Math.max(1, Math.round(B / 5.4)), q = B / n, z1 = Math.min(gr + h - .7, gr + (h > 6.5 ? 5 : 3.3)), z0 = Math.max(gr + 1.25, z1 - 2.5); for (let i = 0; i < n; i++) { const m = a + (i + .5) * q, d = B > 5 && (i * 7 + (G.seed & 7)) % 5 === 2 && ruimte(G, w, m) > 5 && h > 3.3; if (d) { roldeur(G, w, m, gr, Math.min(3.8, q - 1), Math.min(3.9, h - .7), c.garage); plek.push(m); } else if (z1 - z0 > .9 && (voor || (i + (G.seed >>> 3)) % 4)) w.vlak(m - q / 2 + .7, m + q / 2 - .7, z0, z1, .03, t === 0 ? L.R_ROEDEN : L.K_RAAM, c.kozijn, { uv: t === 0 ? [[0, 0], [2, 0], [2, 1.5], [0, 1.5]] : [[0, 0], [2, 0], [2, 1], [0, 1]], sch: .95 }); }
+    if (h > 4.2 && t === 0) for (let i = 0; i <= n; i++) { const m = lim(a + i * q, a + .3, e - .3); w.balk(m - .28, m + .28, gr - .3, gr + h - .35, 0, .13, L.STEEN, c.muur, { boven: false, onder: false, zij: false }); } return; }
+  const pas = sub === 'loods' ? 11 : 15, n = Math.max(1, Math.round(B / pas)), bd = Math.min(sub === 'loods' ? 4.4 : 4, B / n - 1), hd = Math.min(h > 6 ? 4.3 : 3.6, h - .55); for (let i = 0; i < n && bd > 2.2; i++) { const m = a + (i + .5) * B / n, k = (i * 5 + (G.seed >>> 2)) % 7; if (hd > 2.4 && (k < 4 || (n === 1 && !voor)) && ruimte(G, w, m) > 6) { roldeur(G, w, m, gr, bd, hd, c.garage); if (B / n > 8) loopdeur(G, w, m + bd / 2 + 1.5, gr, c.deur); } else if (k > 4 && h > 3 && B / n > 5) reeks(w, m - 1.8, m + 1.8, gr + 1, gr + Math.min(2.35, h - .5), .03, L.K_RAAM, c.kozijn, 2.4); }
+  if (h > 5.6 && B > 14 && (G.seed & 12)) { if (steen || t <= 2) { const q = Math.max(1, Math.round(B / 6)); for (let i = 0; i < q; i++) reeks(w, a + i * B / q + .45, a + (i + 1) * B / q - .45, gr + h - 1.75, gr + h - .75, .03, L.K_RAAM, c.kozijn, 2.4); } else w.stof(a + .8, e - .8, gr + h - 2, gr + h - 1.1, .025, L.DAMWAND, [206, 216, 216]); } // strip of daylight under the eaves
+}
+/** Rows of small firms: overhead door, front door and window per unit, windows above when there is a second storey. */
+function units(G, w, a, e, gr, h, r) {
+  const c = G.c, B = e - a, n = Math.max(1, Math.round(B / 7.4)), q = B / n, hd = Math.min(3.7, h - .6); for (let i = 0; i < n; i++) { const om = i & 1 ? -1 : 1, m = a + (i + .5) * q, col = c.garage; if (hd > 2.3 && q > 5) roldeur(G, w, m + om * q * .18, gr, Math.min(3.3, q * .46), hd, col); const p = m - om * q * .22; loopdeur(G, w, p - om * .5, gr, c.deur); if (q > 5.6) w.vlak(p - om * 1.45 - .5, p - om * 1.45 + .5, gr + .85, gr + 2.2, .03, L.K_RAAM2, c.kozijn, { sch: .95 }); for (let z = 3.5; z + 2.3 < h; z += 3.2) reeks(w, m - q / 2 + .7, m + q / 2 - .7, gr + z + .75, gr + z + 2.2, .03, L.K_RAAM, c.kozijn, 2.4); if (i) w.vlak(a + i * q - .05, a + i * q + .05, gr, gr + h - .3, .02, L.PLAIN, maal(c.muur, .72)); } void r;
+}
+/** Showroom or garage: glass along the street under a coloured fascia. */
+function glasfront(G, w, a, e, gr, h, sub, r, entree) {
+  const c = G.c, B = e - a, hg = Math.min(h - .75, sub === 'garage' ? 3 : 4.3), deel = sub === 'garage' ? .5 : w.kant === 'voor' ? 1 : .6; if (hg < 1.9) return; const U = Math.max(4, B * deel), g0 = w.kant === 'links' ? e - U : a, g1 = Math.min(e, g0 + U); reeks(w, g0 + .35, g1 - .35, gr + .12, gr + hg, .03, L.K_PUI, c.kozijn, 5); w.stof(g0 + .1, g1 - .1, gr + hg, Math.min(gr + hg + 1.15, gr + h - .1), .09, L.PLAIN, c.rand); if (h > hg + 4) reeks(w, g0 + .6, g1 - .6, gr + hg + 2, gr + hg + 3.5, .03, L.K_RAAM, c.kozijn, 2.4);
+  if (entree) ingang(G, w, g0 + (g1 - g0) * (.3 + .4 * ((G.seed >>> 2) & 1)), gr, { br: 3.6, h: Math.min(3, hg - .1), d: .08, rand: c.rand }); const x0 = g1 < e - 3 ? g1 : a, x1 = g1 < e - 3 ? e : g0; if (x1 - x0 > 4) { const n = Math.max(1, Math.floor((x1 - x0) / 5.2)), q = (x1 - x0) / n; for (let i = 0; i < n; i++) if (ruimte(G, w, x0 + (i + .5) * q) > 5) roldeur(G, w, x0 + (i + .5) * q, gr, Math.min(3.8, q - .9), Math.min(3.9, h - .6), c.garage); } void r;
+}
+/** Fire station: a row of big red doors with glass. */
+function kazerne(G, w, a, e, gr, h) { const n = Math.max(1, Math.round((e - a) / 5.2)), q = (e - a) / n, hd = Math.min(4.3, h - .6); for (let i = 0; i < n; i++) if (ruimte(G, w, a + (i + .5) * q) > 6) roldeur(G, w, a + (i + .5) * q, gr, Math.min(4, q - .8), hd, [166, 44, 38]); if (h > 7) reeks(w, a + .8, e - .8, gr + 5.3, gr + 6.8, .03, L.K_RAAM, G.c.kozijn, 2.4); }

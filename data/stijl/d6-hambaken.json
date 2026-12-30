@@ -1,0 +1,18 @@
+{
+ "naam": "De Hambaken",
+ "bronnen": ["wall colours and pattern of the fronts: 8 cm aerial photos 2021-2026 (PDOK, CC-BY), where walls that lean into view are compared with all walls in the same light","type and materials per neighbourhood: municipal design policy of 2011, read only","sales photos of house agents, only looked at"],
+ "regels": [
+  {"waar":{"buurt":["De Hambaken"],"type":["rij","hoek","tweekap","vrijstaand","boven-beneden"],"jaar":[1965,1980]},"stijl":{"kozijn":["#f0eee7","#f0eee7","#ece6d6","#f0eee7","#4b5158"],"deur":["#2e3a45","#2f4a3e","#6b2b28","#40444a","#f0eee7","#7d5433","#27406b","#8a3a2c"],"draai":null,"muur":{"soort":"baksteen","kleur":["#7d6a5c","#756356"]},"muur2":[{"soort":"paneel","kleur":["#e9e5da","#f0ede4","#ded8ca"],"plek":["borstwering","tussen"]}],"ramen":"strook","extra":["penant"],"dakrand":"wit","overstek":0.35,"garage":["#4a3a30","#5f6b70","#6b2b28","#33424a"],"schoorsteen":false,"voortuin":"gras"}},
+  {"waar":{"buurt":["De Hambaken"],"type":["rij","hoek","boven-beneden"],"lagen":[3,4],"jaar":[1965,1980]},"stijl":{"begane":["berging","deur"],"boven":["strook"],"luifel":"doorlopend","spiegel":true}},
+  {"waar":{"buurt":["De Hambaken"],"type":["rij","hoek","boven-beneden"],"lagen":[1,2],"jaar":[1965,1980]},"stijl":{"muur":{"soort":"baksteen","kleur":["#a08d7a","#988571"]},"begane":["berging","deur","raam-breed"],"boven":["raam-breed","raam"]}},
+  {"waar":{"buurt":["De Hambaken"],"type":["garage","schuur","bijgebouw"]},"stijl":{"muur":{"soort":"baksteen","kleur":["#7d6a5c","#756356"]},"muur2":[],"dakrand":"wit","garage":["#4a3a30","#5f6b70","#6b2b28","#33424a"]}},
+  {"waar":{"straat":["Eerste Hambaken","Hambakendreef"]},"stijl":{"muur":{"soort":"baksteen","kleur":["#876e5e","#826857"]}}},
+  {"waar":{"straat":["Tweede Hambaken","Vierde Hambaken"]},"stijl":{"muur":{"soort":"baksteen","kleur":["#b09687","#aa8f7f"]}}},
+  {"waar":{"straat":["Derde Hambaken"]},"stijl":{"muur":{"soort":"baksteen","kleur":["#9e8270","#997b69"]}}},
+  {"waar":{"buurt":["De Hambaken"],"straat":["Klokkenlaan"]},"stijl":{"muur":{"soort":"baksteen","kleur":["#9e8270","#997b69"]}}},
+  {"waar":{"straat":["Beiaard"]},"stijl":{"muur":{"soort":"baksteen","kleur":["#b49c82","#af957b"]}}},
+  {"waar":{"straat":["Tweede Hambaken","Derde Hambaken","Vierde Hambaken"],"type":["rij","hoek","boven-beneden"]},"stijl":{"muur":{"soort":"baksteen","kleur":["#6f6055","#695a50","#766659"]},"muur2":[{"soort":"paneel","kleur":["#ece9e0","#e6e2d7","#4c4f52","#ece9e0"],"plek":["boven"]},{"soort":"hout","kleur":["#cbbfa8"],"plek":["top"]},{"soort":"baksteen","kleur":["#6f6055","#695a50"],"plek":["kopgevel"]}],"kozijn":["#f0eee7","#f0eee7","#4b5158"],"dakrand":"hout","voortuin":"hek"}},
+  {"waar":{"straat":["Eerste Hambaken","Hambakendreef"],"type":["rij","hoek","boven-beneden"]},"stijl":{"muur":{"soort":"baksteen","kleur":["#a56f5a","#9d6853"]},"muur2":[{"soort":"paneel","kleur":["#4f606b","#e4e1d8","#5a6670"],"plek":["boven"]},{"soort":"baksteen","kleur":["#a56f5a","#9d6853"],"plek":["kopgevel"]}],"kozijn":["#f0eee7","#ece6d6"],"dakrand":"wit","voortuin":"heg"}},
+  {"waar":{"straat":["Beiaard"]},"stijl":{"muur":{"soort":"baksteen","kleur":["#cdbb9c","#c4b192"]},"kozijn":["#4b5158"],"balkon":{"soort":"balkon","hek":"spijlen","kleur":"#4b5158","plek":"beide"},"dakrand":"donker"}}
+ ]
+}

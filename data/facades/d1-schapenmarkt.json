@@ -1,0 +1,13 @@
+{
+ "0796100000235644": {"wall": "stripes", "col": "#744c3e", "trim": "#d8ccb4", "bays": 2, "floors": 3, "hs": [1.3, 1.1, 1.0], "win": "t", "ww": 0.75, "orn": ["bands"], "top": "cornice", "gf": "shop", "gcol": "#d8cbb0"},
+ "0796100000217928": {"wall": "plaster", "col": "#ddd9cc", "bays": 5, "floors": 4, "hs": [1.3, 1.1, 1.0, 0.8], "win": "t", "orn": ["quoins"], "top": "cornice", "gf": "shop", "gcol": "#3f3c38", "note": "zw"},
+ "0796100000433085": {"wall": "plaster", "col": "#ece5d1", "bays": 2, "floors": 3, "hs": [1.5, 1.0, 0.8], "win": "t", "orn": ["surround", "quoins"], "top": "cornice", "gf": "shop", "gcol": "#e8e2d0"},
+ "0796100000239093": {"wall": "plaster", "col": "#eae4d2", "bays": 3, "floors": 3, "hs": [1.4, 1.1, 0.9], "win": "t", "head": "seg", "orn": ["ped", "surround", "balcony"], "top": "cornice", "gf": "shop", "gcol": "#2a2c30"},
+ "0796100000229245": {"wall": "plaster", "col": "#eae4d2", "bays": 3, "floors": 3, "hs": [1.4, 1.1, 0.9], "win": "t", "head": "seg", "orn": ["ped", "surround", "balcony"], "top": "cornice", "gf": "shop", "gcol": "#2a2c30"},
+ "0796100000219176": {"wall": "plaster", "col": "#e6e5e0", "bays": 2, "floors": 3, "hs": [1.3, 1.0, 0.9], "win": "one", "ww": 0.7, "top": "parapet", "gf": "shop", "gcol": "#3fae8e"},
+ "0796100000267226": {"wall": "brick", "col": "#825c4a", "trim": "#e4dccb", "bays": 3, "floors": 3, "hs": [1.2, 1.0, 0.8], "win": "lead", "orn": ["bands"], "top": "point", "gwin": [1], "gf": "shop", "gcol": "#45403a", "note": "zw; shop building of 1924"},
+ "0796100000258703": {"wall": "plaster", "col": "#e1e1dc", "bays": 2, "floors": 3, "hs": [1.3, 1.0, 0.8], "win": "t", "head": "seg", "orn": ["surround", "brackets"], "top": "cornice", "gf": "shop", "gcol": "#3c3d40"},
+ "0796100000208113": {"wall": "plaster", "col": "#e6ddc6", "bays": 2, "floors": 3, "hs": [1.5, 1.0, 0.9], "win": "t", "orn": ["surround"], "top": "cornice", "dormers": 1, "gf": "shop", "gcol": "#2b2d30"},
+ "0796100000229450": {"wall": "plaster", "col": "#e6ddc6", "bays": 2, "floors": 3, "hs": [1.5, 1.0, 0.9], "win": "t", "orn": ["surround"], "top": "cornice", "dormers": 1, "gf": "shop", "gcol": "#2b2d30"},
+ "0796100000239337": {"wall": "plaster", "col": "#e6e3d8", "bays": 2, "floors": 4, "hs": [1.3, 1.1, 1.0, 0.8], "win": "t", "head": "seg", "orn": ["surround"], "top": "cornice", "gf": "shopold", "gcol": "#34322e", "note": "zw; corner house"}
+}

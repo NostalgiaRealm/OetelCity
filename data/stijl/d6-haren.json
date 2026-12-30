@@ -1,0 +1,16 @@
+{
+ "naam": "De Haren",
+ "bronnen": ["wall colours and pattern of the fronts: 8 cm aerial photos 2021-2026 (PDOK, CC-BY), where walls that lean into view are compared with all walls in the same light","type and materials per neighbourhood: municipal design policy of 2011, read only"],
+ "regels": [
+  {"waar":{"buurt":["De Haren"],"type":["rij","hoek","tweekap","vrijstaand","boven-beneden"],"jaar":[1970,1982]},"stijl":{"kozijn":["#f0eee7","#5b4334","#f0eee7","#ece6d6"],"deur":["#2e3a45","#2f4a3e","#6b2b28","#40444a","#f0eee7","#7d5433","#27406b","#8a3a2c"],"draai":null,"muur":{"soort":"baksteen","kleur":["#8e7462","#866d5b","#957a66"]},"muur2":[{"soort":"schroot","kleur":["#5b4334","#ece8dd","#6e5a4a"],"plek":["topgevel"]}],"ramen":"breed","dakrand":"wit","overstek":0.4,"garage":["#5b4334","#4a3a30","#f0eee7","#2f4a3e"],"dak":{"soort":"pan"},"dakkapel":{"voor":0.15,"achter":0.4,"kleur":"#f0eee7"},"schoorsteen":true,"voortuin":"heg"}},
+  {"waar":{"buurt":["De Haren"],"type":["rij","hoek","boven-beneden"],"jaar":[1970,1982]},"stijl":{"begane":["berging","deur","keukenraam"],"boven":["raam","raam-breed"],"luifel":"afdak","spiegel":true}},
+  {"waar":{"buurt":["De Haren"],"type":["garage","schuur","bijgebouw"]},"stijl":{"muur":{"soort":"baksteen","kleur":["#8e7462","#866d5b","#957a66"]},"muur2":[],"dakrand":"wit","garage":["#5b4334","#4a3a30","#f0eee7","#2f4a3e"]}},
+  {"waar":{"straat":["Derde Haren","Eerste Haren","Vierde Haren"]},"stijl":{"muur":{"soort":"baksteen","kleur":["#8d745d","#876d56"]}}},
+  {"waar":{"straat":["Tweede Haren"],"jaar":[1974,1974]},"stijl":{"muur":{"soort":"baksteen","kleur":["#8d745d","#876d56"]}}},
+  {"waar":{"buurt":["De Haren"],"straat":["Ploossche Hof"]},"stijl":{"muur":{"soort":"baksteen","kleur":["#8d745d","#876d56"]}}},
+  {"waar":{"straat":["Vijfde Haren","Zesde Haren"]},"stijl":{"muur":{"soort":"baksteen","kleur":["#846e61","#7f675a"]}}},
+  {"waar":{"straat":["Tweede Haren"],"jaar":[1975,1975]},"stijl":{"muur":{"soort":"baksteen","kleur":["#5e5447","#594e40"]}}},
+  {"waar":{"buurt":["De Haren"],"straat":["Bruistensingel"]},"stijl":{"muur":{"soort":"baksteen","kleur":["#b69d8c","#b09684"]}}},
+  {"waar":{"buurt":["De Haren"],"straat":["Ploossche Hof"]},"stijl":{"dak":{"soort":"pan"}}}
+ ]
+}

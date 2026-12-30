@@ -1,0 +1,6 @@
+{
+ "0796100000215354": {"wall": "plaster", "col": "#d9d5c9", "bays": 5, "floors": 2, "hs": [1.1, 1.0], "win": "sash", "top": "cornice", "gf": "house", "door": 0, "dcol": "#2e2b28", "note": "zw"},
+ "0796100000244862": {"wall": "plaster", "col": "#e8dfc8", "trim": "#e6dabd", "frame": "#5a2e26", "bays": 2, "floors": 2, "hs": [1.4, 1.0], "win": "t", "top": "cornice", "gf": "shopold", "gcol": "#e4d6ba"},
+ "0796100000206929": {"wall": "brick", "col": "#7e4e3c", "trim": "#e4dece", "bays": 2, "floors": 2, "hs": [1.2, 1.0], "win": "t", "top": "cornice", "gf": "shopold", "gcol": "#3b2f28", "note": "zw; old pub front"},
+ "0796100000267225": {"wall": "brick", "col": "#7e4e3c", "trim": "#e4dece", "bays": 3, "floors": 3, "hs": [1.3, 1.0, 0.9], "win": "t", "top": "cornice", "gf": "shop", "gcol": "#2a3446", "note": "shop front of about 1930 with leaded glass"}
+}

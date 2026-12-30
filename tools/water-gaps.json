@@ -1,0 +1,11 @@
+[
+ {"note": "BGT polygon narrower than 1.6 m, widened", "width": 3.3, "line": [[-174, -51], [-168.5, -64], [-160, -87]]},
+ {"note": "BGT polygons narrower than 1.6 m, widened", "width": 3.3, "line": [[-184, -311], [-179, -309.3], [-172, -307], [-166, -302.5], [-153.3, -289], [-134, -273.5]]},
+ {"note": "no BGT water; OSM tunnel ways, about 24 m", "width": 3.2, "line": [[-93.5, -306.5], [-82, -296.5], [-66, -310]]},
+ {"note": "no BGT water; OSM tunnel ways, about 10 m", "width": 3.0, "line": [[-55, -324], [-45, -333]]},
+ {"note": "BGT polygon narrower than 1.6 m, widened", "width": 3.2, "line": [[-47, -331], [-30, -349], [-9, -374]]},
+ {"note": "BGT polygon narrower than 1.6 m, widened", "width": 3.0, "line": [[34.5, -350], [35, -345], [55, -329], [78, -311]]},
+ {"note": "BGT polygon narrower than 1.6 m, widened", "width": 2.8, "line": [[234, -434.5], [247, -441.5], [264, -450.5]]},
+ {"width": 6.6, "line": [[82.1, -316.5], [78.3, -312.8], [76.3, -312.3], [67.9, -318.8]], "note": "vault with a sharp bend, room for the 7.8 m tour boat"},
+ {"width": 5.9, "line": [[-76.2, -301.4], [-81.7, -296.8], [-89.7, -302.5]], "note": "vault with a sharp bend, room for the 7.8 m tour boat"}
+]

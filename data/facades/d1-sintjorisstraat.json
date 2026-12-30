@@ -1,0 +1,8 @@
+{
+ "0796100000278932": {"wall": "plaster", "col": "#eeeae0", "bays": 3, "floors": 2, "hs": [1.2, 1.1], "win": "sash", "orn": ["brackets"], "top": "parapet", "gf": "house", "door": 0, "dcol": "#2e3a34"},
+ "0796100000234913": {"wall": "plaster", "col": "#efede6", "bays": 3, "floors": 2, "hs": [1.2, 1.0], "win": "sash", "top": "cornice", "gf": "shopold", "gcol": "#2b2b29", "note": "zw"},
+ "0796100000244828": {"wall": "plaster", "col": "#f0eee7", "bays": 5, "floors": 2, "hs": [1.2, 1.1], "win": "sash", "top": "cornice", "gf": "house", "door": 2, "dcol": "#2b2b29", "note": "zw"},
+ "0796100000443024": {"wall": "brick", "col": "#5d483b", "trim": "#e9e6da", "bays": 9, "floors": 2, "hs": [1.2, 1.0], "win": "sash", "top": "cornice", "gf": "arch", "gcol": "#e8e4d6", "note": "new building of 2015 with white arched windows below"},
+ "0796100000206186": {"wall": "plaster", "col": "#ece6dc", "bays": 3, "floors": 3, "hs": [1.1, 1.1, 0.9], "win": "t", "head": "seg", "orn": ["balcony"], "top": "cornice", "dormers": 2, "gf": "house", "door": 1, "dcol": "#2c2c2a", "note": "corner house"},
+ "0796100000225302": {"wall": "plaster", "col": "#edeae3", "bays": 2, "floors": 2, "hs": [1.2, 1.0], "win": "t", "top": "cornice", "gf": "gate", "gcol": "#2f2f2c", "door": 0, "dcol": "#2f2f2c", "note": "zw"}
+}

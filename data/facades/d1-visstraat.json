@@ -1,0 +1,10 @@
+{
+ "0796100000275811": {"wall": "stone", "col": "#b9a88a", "trim": "#8f8068", "frame": "#3f5a4c", "bays": 3, "floors": 4, "hs": [1.4, 1.1, 1.1, 0.8], "win": "cross", "orn": ["balcony"], "top": "parapet", "gf": "shop", "gcol": "#4a5a50", "note": "corner building in the style of 1900, large green windows"},
+ "0796100000239043": {"wall": "plaster", "col": "#dcd9d1", "bays": 2, "floors": 4, "hs": [1.3, 1.0, 0.9, 0.7], "win": "t", "top": "cornice", "gf": "shop", "gcol": "#242626"},
+ "0796100000258672": {"wall": "plaster", "col": "#ecdfb4", "bays": 2, "floors": 4, "hs": [1.4, 1.0, 1.0, 0.8], "win": "t", "top": "cornice", "gf": "shop", "gcol": "#cfc09a"},
+ "0796100000206648": {"wall": "plaster", "col": "#e9dfc2", "bays": 3, "floors": 3, "hs": [1.4, 1.1, 0.9], "win": "t", "top": "cornice", "gf": "shop", "gcol": "#1f2222"},
+ "0796100000259408": {"wall": "brick", "col": "#684a3f", "trim": "#e2dccc", "bays": 7, "floors": 3, "hs": [1.2, 1.1, 0.9], "win": "t", "orn": ["bands"], "top": "cornice", "gf": "shop", "gcol": "#38342f", "note": "zw; long front"},
+ "0796100000228836": {"wall": "plaster", "col": "#f0eee8", "bays": 3, "floors": 4, "hs": [1.3, 1.1, 1.0, 0.8], "win": "t", "top": "cornice", "gf": "shop", "gcol": "#e6e4dc"},
+ "0796100000210245": {"wall": "plaster", "col": "#e2ddd0", "bays": 4, "floors": 4, "hs": [1.3, 1.0, 1.0, 0.8], "win": "t", "top": "cornice", "gf": "shop", "gcol": "#3c3c3a", "note": "zw; corner building"},
+ "0796100000258671": {"wall": "plaster", "col": "#dfe3e6", "bays": 3, "floors": 3, "hs": [1.4, 1.1, 1.0], "win": "t", "head": "seg", "top": "cornice", "gf": "shop", "gcol": "#20242a"}
+}

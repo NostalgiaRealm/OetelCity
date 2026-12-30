@@ -1,0 +1,27 @@
+{
+ "naam": "Maasdal",
+ "bronnen": ["wall colours: measured on the 8 cm aerial photos 2021-2026 (PDOK, CC-BY), where walls that lean into view are compared with all walls in the same light, and set right on 14 houses known from photographs","sales brochures of house agents, only looked at","Wikimedia Commons street photos: Statenkwartier, Durendael"],
+ "regels": [
+  {"waar":{"buurt":["Maasdal"],"type":["rij","hoek","tweekap","vrijstaand","boven-beneden"],"jaar":[1975,2002]},"stijl":{"kozijn":["#f0eee7","#f0eee7","#f0eee7","#ece6d6","#f0eee7","#4b5158"],"deur":["#2e3a45","#2f4a3e","#27406b","#6b2b28","#40444a","#f0eee7","#7d5433","#35383c"],"garage":["#f0eee7","#e4e1d8","#dcd8cc","#4b5158"],"dakrand":"wit","muur2":[],"draai":null,"dakkapel":{"voor":0.12,"achter":0.4,"kleur":"#f0eee7"},"schoorsteen":true,"voortuin":"heg"}},
+  {"waar":{"buurt":["Maasdal"],"type":["portiek","galerij","appartementen","toren"],"jaar":[1975,2002]},"stijl":{"kozijn":["#f0eee7"],"draai":null,"deur":["#35506e","#40444a","#f0eee7"],"dakrand":"wit"}},
+  {"waar":{"buurt":["Maasdal"],"straat":["Maaspoortweg"]},"stijl":{"muur":{"soort":"baksteen","kleur":["#bca296","#b79b8e"]}}},
+  {"waar":{"straat":["Statenkwartier"],"jaar":[1983,1983],"type":["appartementen"]},"stijl":{"muur":{"soort":"baksteen","kleur":["#bca296","#b79b8e"]}}},
+  {"waar":{"straat":["Durendael"],"jaar":[1981,1981]},"stijl":{"muur":{"soort":"baksteen","kleur":["#bca296","#b79b8e"]}}},
+  {"waar":{"straat":["Cartils","Doornburgstede","Harteveldstede","Hazenburgstede","Henkenshage","Kwartierenlaan","Loevestein","Natewischstede","Nederkwartier","Oudoverstede","Overkwartier","Tongelaer","Westerkwartier"]},"stijl":{"muur":{"soort":"baksteen","kleur":["#bb9581","#b58e79"]}}},
+  {"waar":{"straat":["Burchtenlaan"],"jaar":[1979,1980]},"stijl":{"muur":{"soort":"baksteen","kleur":["#bb9581","#b58e79"]}}},
+  {"waar":{"straat":["Statenkwartier"],"jaar":[1983,1983],"type":["vrijstaand","tweekap"]},"stijl":{"muur":{"soort":"baksteen","kleur":["#8a7a73","#85746c"]}}},
+  {"waar":{"straat":["Noorderkwartier"]},"stijl":{"muur":{"soort":"baksteen","kleur":["#cda896","#c7a18f"]}}},
+  {"waar":{"straat":["Bouvigne","Goedenrade","Goudesteinstede","Landhuizenlaan","Neercanne","Neubourg","Oudaanstede","Stapelen"]},"stijl":{"muur":{"soort":"baksteen","kleur":["#ab8c7d","#a58575"]}}},
+  {"waar":{"straat":["Durendael"],"jaar":[1977,1977]},"stijl":{"muur":{"soort":"baksteen","kleur":["#967f71","#91786a"]}}},
+  {"waar":{"straat":["Polsbroek"]},"stijl":{"muur":{"soort":"baksteen","kleur":["#957566","#8f6e5f"]}}},
+  {"waar":{"buurt":["Maasdal"],"straat":["Hengmeng"]},"stijl":{"muur":{"soort":"baksteen","kleur":["#c08d78","#ba8671"]}}},
+  {"waar":{"straat":["Zuiderkwartier"]},"stijl":{"muur":{"soort":"baksteen","kleur":["#7d6355","#785d4e"]}}},
+  {"waar":{"straat":["Nienoordstede","Weddestede"]},"stijl":{"muur":{"soort":"baksteen","kleur":["#c0a58b","#ba9e84"]}}},
+  {"waar":{"straat":["Geerke"]},"stijl":{"muur":{"soort":"baksteen","kleur":["#bbb1a3","#b6aa9b"]}}},
+  {"waar":{"straat":["Burchtenlaan"],"jaar":[1995,1995]},"stijl":{"muur":{"soort":"baksteen","kleur":["#bbb1a3","#b6aa9b"]}}},
+  {"waar":{"straat":["Gansenhoeff"]},"stijl":{"muur":{"soort":"baksteen","kleur":["#888173","#837a6c"]}}},
+  {"waar":{"pand":["0796100000271468","0796100000280572"]},"stijl":{"balkon":{"soort":"doorlopend","hek":"paneel","kleur":"#e9e7df","plek":"voor"}}},
+  {"waar":{"straat":["Neubourg"],"type":["tweekap","vrijstaand"]},"stijl":{"muur":{"soort":"baksteen","kleur":["#b78e76","#b2886f"]},"kozijn":["#ece6d6"],"deur":["#33353a","#3a3d40"],"garage":["#4a3a30","#33353a"],"begane":["deur","raam-breed"],"boven":["raam-smal","raam"],"spiegel":true,"luifel":"afdak","schoorsteen":"hoog","dakkapel":{"voor":0.4,"achter":0.4,"kleur":"#ece6d6"},"voortuin":"heg"}},
+  {"waar":{"straat":["Statenkwartier"]},"stijl":{"muur":{"soort":"baksteen","kleur":["#93675b","#8d6156"]},"muur2":[{"soort":"beton","kleur":["#e9e7e0"],"plek":["borstwering"]}],"kozijn":["#f0eee7"],"extra":["betonband"],"dakrand":"wit","balkon":{"soort":"balkon","hek":"steen","kleur":"#8d6156","plek":"beide"}}}
+ ]
+}

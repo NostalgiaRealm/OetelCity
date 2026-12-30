@@ -1,0 +1,5 @@
+{ "naam": "East edge of Rosmalen: holiday park Vinkeloord, houses along the Graafsebaan", "bronnen": ["aerial photo 2026 (roof colours)", "walls and frames of the holiday houses are estimated: no street photo found"],
+  "regels": [
+    {"waar": {"buurt": ["Vinkeloord"]}, "stijl": {"muur": {"soort": "hout", "kleur": ["#6a5545", "#59483a", "#7a6a58", "#56604f", "#d8d3c6"]}, "dak": {"soort": "pan", "kleur": ["#4b4947", "#56493f", "#4a4a4c", "#7d4f3c"]}, "kozijn": ["#f1f0ea", "#e6e0d0"], "draai": ["#3f5246", "#6b3a2f"], "ramen": "breed"}},
+    {"waar": {"buurt": ["Vinkeloord"], "jaar": [1984, 2030]}, "stijl": {"muur": {"soort": "hout", "kleur": ["#8b9287", "#a9a497", "#5d5348", "#747a7c", "#e2ded2"]}, "dak": {"soort": "pan", "kleur": ["#4b4c4e", "#5a5552"]}, "kozijn": ["#f1f0ea"], "draai": ["#4b5a5c"], "ramen": "breed"}}
+  ] }

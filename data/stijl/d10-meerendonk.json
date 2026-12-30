@@ -1,0 +1,7 @@
+{
+  "naam": "De Meerendonk, additions",
+  "bronnen": ["reported by the coordinator from a photo: brick up to the roof in the southern row of the Hélène Swarthstraat"],
+  "regels": [
+    {"waar":{"pand":["0796100000431390","0796100000431392","0796100000431395","0796100000431396","0796100000431399","0796100000431400","0796100000431403","0796100000431405"]},"stijl":{"muur":{"soort":"baksteen","kleur":["#7a4438"]},"muur2":[],"kozijn":["#efeee8"],"ramen":"frans","dakrand":"zink","draai":["#efeee8"]}}
+  ]
+}

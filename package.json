@@ -1,0 +1,35 @@
+{
+  "name": "oetelcity",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "OetelCity: is da wà. Unfinished open-world fun project: the city of 's-Hertogenbosch in the browser, built from open data",
+  "homepage": "https://www.nostalgiarealm.com/oetelcity/",
+  "repository": "github:NostalgiaRealm/OetelCity",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "data:fetch": "node tools/fetch.mjs",
+    "data:bake": "node --max-old-space-size=8192 tools/bake.mjs",
+    "bake:stad": "node tools/stad/stad.mjs",
+    "publiceer": "bash tools/web/publiceer.sh",
+    "bake:stad:droog": "node tools/stad/stad.mjs --droog",
+    "bake:stad:opruimen": "node tools/stad/stad.mjs --opruimen",
+    "kijk": "node tools/stad/kijk.mjs",
+    "test": "node --test \"test/*.test.mjs\"",
+    "shots": "node tools/shots.mjs",
+    "perf": "node tools/perf.mjs"
+  },
+  "dependencies": {
+    "three": "^0.188.0"
+  },
+  "devDependencies": {
+    "earcut": "^3.3.0",
+    "geotiff": "^3.0.5",
+    "playwright-core": "^1.66.1",
+    "polygon-clipping": "^0.15.7",
+    "sharp": "^0.35.6",
+    "vite": "^8.4.6"
+  }
+}

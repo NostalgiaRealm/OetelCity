@@ -1,0 +1,28 @@
+{
+ "naam": "Maasvallei",
+ "bronnen": ["wall colours: measured on the 8 cm aerial photos 2021-2026 (PDOK, CC-BY), where walls that lean into view are compared with all walls in the same light, and set right on 14 houses known from photographs","sales brochures of house agents, only looked at"],
+ "regels": [
+  {"waar":{"buurt":["Maasvallei"],"type":["rij","hoek","tweekap","vrijstaand","boven-beneden"],"jaar":[1975,2002]},"stijl":{"kozijn":["#f0eee7","#f0eee7","#f0eee7","#ece6d6","#f0eee7","#4b5158"],"deur":["#2e3a45","#2f4a3e","#27406b","#6b2b28","#40444a","#f0eee7","#7d5433","#35383c"],"garage":["#f0eee7","#e4e1d8","#dcd8cc","#4b5158"],"dakrand":"wit","muur2":[],"draai":null,"dakkapel":{"voor":0.12,"achter":0.4,"kleur":"#f0eee7"},"voortuin":"heg"}},
+  {"waar":{"buurt":["Maasvallei"],"type":["portiek","galerij","appartementen","toren"],"jaar":[1975,2002]},"stijl":{"kozijn":["#f0eee7"],"draai":null,"deur":["#35506e","#40444a","#f0eee7"],"dakrand":"wit"}},
+  {"waar":{"straat":["Anjervallei","Fregatlaan","Galeistraat","Klipperstraat","Pioenvallei","Prauwstraat","Trawlerstraat"]},"stijl":{"muur":{"soort":"baksteen","kleur":["#c1ac98","#bca590"]}}},
+  {"waar":{"buurt":["Maasvallei"],"straat":["Lugteren"],"jaar":[1991,1991],"type":["rij"]},"stijl":{"muur":{"soort":"baksteen","kleur":["#c1ac98","#bca590"]}}},
+  {"waar":{"buurt":["Maasvallei"],"straat":["Larenweg"]},"stijl":{"muur":{"soort":"baksteen","kleur":["#c1ac98","#bca590"]}}},
+  {"waar":{"straat":["Botterdreef","Driemasterstraat","Het Vlaggeschip","Jonkhof","Lupinevallei","Schoenerstraat"]},"stijl":{"muur":{"soort":"baksteen","kleur":["#9b9283","#968b7b"]}}},
+  {"waar":{"straat":["Vlethof"],"jaar":[1992,1993]},"stijl":{"muur":{"soort":"baksteen","kleur":["#9b9283","#968b7b"]}}},
+  {"waar":{"straat":["Goudsbloemvallei"],"jaar":[1998,2004]},"stijl":{"muur":{"soort":"baksteen","kleur":["#9b9283","#968b7b"]}}},
+  {"waar":{"straat":["Dahliavallei","Krokusvallei","Lotusvallei","Zwartbroekweg"]},"stijl":{"muur":{"soort":"baksteen","kleur":["#b69c87","#b1957f"]}}},
+  {"waar":{"straat":["Vlethof"],"jaar":[1996,1996]},"stijl":{"muur":{"soort":"baksteen","kleur":["#b69c87","#b1957f"]}}},
+  {"waar":{"straat":["Goulmy en Baarplein","Narcisvallei","Tjalkhof"]},"stijl":{"muur":{"soort":"baksteen","kleur":["#aea18f","#a99a88"]}}},
+  {"waar":{"straat":["Skiffdreef"]},"stijl":{"muur":{"soort":"baksteen","kleur":["#7e7161","#796a5a"]}}},
+  {"waar":{"straat":["Bremvallei","Irisvallei"]},"stijl":{"muur":{"soort":"baksteen","kleur":["#e2cbb3","#dcc4ab"]}}},
+  {"waar":{"straat":["Goudsbloemvallei"],"jaar":[1992,1993]},"stijl":{"muur":{"soort":"baksteen","kleur":["#e2cbb3","#dcc4ab"]}}},
+  {"waar":{"straat":["Chrysantvallei","Mimosavallei"]},"stijl":{"muur":{"soort":"baksteen","kleur":["#958372","#907c6b"]}}},
+  {"waar":{"straat":["Korvetstraat"]},"stijl":{"muur":{"soort":"baksteen","kleur":["#aba69d","#a69f95"]}}},
+  {"waar":{"buurt":["Maasvallei"],"straat":["Lugteren"],"jaar":[1991,1991],"type":["winkel"]},"stijl":{"muur":{"soort":"baksteen","kleur":["#92908a","#8d8983"]}}},
+  {"waar":{"buurt":["Maasvallei"],"straat":["Lugteren"],"jaar":[1993,1993]},"stijl":{"muur":{"soort":"baksteen","kleur":["#d5ccbe","#d0c5b6"]}}},
+  {"waar":{"straat":["Fregatlaan"]},"stijl":{"muur":{"soort":"baksteen","kleur":["#cbc2ac","#c6bca5"],"voeg":"licht"},"muur2":[{"soort":"baksteen","kleur":["#bfa28e"],"plek":["begane"]},{"soort":"baksteen","kleur":["#9a6150"],"plek":["plint"]}],"kozijn":["#f0eee7"],"ramen":"roeden","garage":["#f0eee7"],"deur":["#f0eee7","#40444a","#27406b"],"dakrand":"wit","voortuin":"heg"}},
+  {"waar":{"straat":["Trawlerstraat"]},"stijl":{"muur":{"soort":"baksteen","kleur":["#a99583","#a38e7b"]},"kozijn":["#f0eee7"],"ramen":"staand","garage":["#f0eee7"],"deur":["#33353a","#26344c"],"luifel":"deur","dakrand":"wit","voortuin":"heg"}},
+  {"waar":{"straat":["Narcisvallei"]},"stijl":{"muur":{"soort":"baksteen","kleur":["#c9beac","#c4b8a5"],"voeg":"licht"},"kozijn":["#26344c"],"draai":["#f0eee7"],"garage":["#f0eee7"],"deur":["#26344c","#f0eee7"],"schoorsteen":true,"voortuin":"heg"}},
+  {"waar":{"straat":["Het Vlaggeschip"]},"stijl":{"muur":{"soort":"baksteen","kleur":["#ccb88f","#c7b288"]},"kozijn":["#2c3442"],"deur":["#22262e","#26344c"],"garage":["#d8d2c2"],"luifel":"deur","dakrand":"wit","extra":["rollaag"],"voortuin":"heg"}}
+ ]
+}

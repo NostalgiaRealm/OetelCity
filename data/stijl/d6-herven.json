@@ -1,0 +1,32 @@
+{
+ "naam": "De Herven",
+ "bronnen": ["wall colours and pattern of the fronts: 8 cm aerial photos 2021-2026 (PDOK, CC-BY), where walls that lean into view are compared with all walls in the same light","type and materials per neighbourhood: municipal design policy of 2011, read only"],
+ "regels": [
+  {"waar":{"buurt":["De Herven"],"type":["rij","hoek","tweekap","vrijstaand","boven-beneden"],"jaar":[1965,1985]},"stijl":{"kozijn":["#5b4334","#f0eee7","#ece6d6","#f0eee7"],"deur":["#2e3a45","#2f4a3e","#6b2b28","#40444a","#f0eee7","#7d5433","#27406b","#8a3a2c"],"draai":null,"muur":{"soort":"baksteen","kleur":["#86695a","#7d6152","#94765f"]},"muur2":[],"ramen":"breed","dakrand":"hout","overstek":0.5,"garage":["#5b4334","#f0eee7","#4a3a30"],"dak":{"soort":"pan"},"schoorsteen":"hoog","voortuin":"heg"}},
+  {"waar":{"buurt":["De Herven"],"type":["rij","hoek","tweekap","vrijstaand","boven-beneden"],"jaar":[2010,2024]},"stijl":{"kozijn":["#f0eee7","#ece6d6","#f0eee7","#38463f"],"deur":["#2e3a45","#2f4a3e","#6b2b28","#40444a","#f0eee7","#7d5433","#27406b","#8a3a2c"],"draai":null,"muur":{"soort":"baksteen","kleur":["#75483c","#6d4237","#8b7564","#5f534c"]},"muur2":[],"ramen":"roeden","dakrand":"wit","overstek":0.4,"garage":["#38463f","#f0eee7","#4a3a30"],"dak":{"soort":"pan"},"schoorsteen":"hoog","luifel":"deur","extra":["rollaag"],"voortuin":"heg"}},
+  {"waar":{"buurt":["De Herven"],"type":["garage","schuur","bijgebouw"]},"stijl":{"muur":{"soort":"baksteen","kleur":["#86695a","#7d6152","#94765f"]},"muur2":[],"dakrand":"hout","garage":["#5b4334","#f0eee7","#4a3a30"]}},
+  {"waar":{"straat":["Derde Herven","Eerste Herven","Eerste Hervendreef","Vierde Herven","Vijfde Herven","Zevende Herven"]},"stijl":{"muur":{"soort":"baksteen","kleur":["#847360","#7f6c59"]}}},
+  {"waar":{"buurt":["De Herven"],"straat":["Hervensebaan"]},"stijl":{"muur":{"soort":"baksteen","kleur":["#847360","#7f6c59"]}}},
+  {"waar":{"straat":["Tweede Hervendreef"]},"stijl":{"muur":{"soort":"baksteen","kleur":["#948576","#8e7f6f"]}}},
+  {"waar":{"straat":["Bernagiestraat"]},"stijl":{"muur":{"soort":"baksteen","kleur":["#d0cfcd","#cac7c5"]}}},
+  {"waar":{"straat":["Weidekruidlaan"],"jaar":[2021,2022]},"stijl":{"muur":{"soort":"baksteen","kleur":["#d0cfcd","#cac7c5"]}}},
+  {"waar":{"straat":["Honingklaverstraat"],"jaar":[2013,2014]},"stijl":{"muur":{"soort":"baksteen","kleur":["#d0cfcd","#cac7c5"]}}},
+  {"waar":{"straat":["Tweede Herven"]},"stijl":{"muur":{"soort":"baksteen","kleur":["#ab8b6f","#a68468"]}}},
+  {"waar":{"buurt":["De Herven"],"straat":["Herven"]},"stijl":{"muur":{"soort":"baksteen","kleur":["#ab8b6f","#a68468"]}}},
+  {"waar":{"straat":["Kalmoesstraat"]},"stijl":{"muur":{"soort":"baksteen","kleur":["#a9a3a0","#a49c98"]}}},
+  {"waar":{"straat":["Honingklaverstraat"],"jaar":[2015,2017]},"stijl":{"muur":{"soort":"baksteen","kleur":["#a9a3a0","#a49c98"]}}},
+  {"waar":{"straat":["Bijvoetstraat"]},"stijl":{"muur":{"soort":"baksteen","kleur":["#86827f","#817c77"]}}},
+  {"waar":{"straat":["Weidekruidlaan"],"jaar":[2014,2020]},"stijl":{"muur":{"soort":"baksteen","kleur":["#86827f","#817c77"]}}},
+  {"waar":{"straat":["Melissestraat"]},"stijl":{"muur":{"soort":"baksteen","kleur":["#beb8b0","#b9b1a8"]}}},
+  {"waar":{"straat":["Heermoesstraat","Malrovestraat"]},"stijl":{"muur":{"soort":"baksteen","kleur":["#969491","#918d89"]}}},
+  {"waar":{"straat":["Duizendbladstraat"]},"stijl":{"muur":{"soort":"baksteen","kleur":["#9b8c85","#96857d"]}}},
+  {"waar":{"straat":["Zesde Herven"]},"stijl":{"muur":{"soort":"baksteen","kleur":["#ac9988","#a69380"]}}},
+  {"waar":{"straat":["Heemststraat"]},"stijl":{"muur":{"soort":"baksteen","kleur":["#dec5b5","#d8bdad"]}}},
+  {"waar":{"buurt":["De Herven"],"straat":["Bruistensingel"]},"stijl":{"muur":{"soort":"baksteen","kleur":["#c1baac","#bcb3a4"]}}},
+  {"waar":{"straat":["Heermoesstraat"],"nummer":[8,38],"even":true},"stijl":{"muur":{"soort":"pleister","kleur":["#efebe1","#ece7db"]},"kozijn":["#4b5158","#f0eee7"],"dakrand":"wit"}},
+  {"waar":{"straat":["Melissestraat"]},"stijl":{"muur":{"soort":"baksteen","kleur":["#d9cdb9","#d2c5b0"]},"kozijn":["#4b5158","#f0eee7"]}},
+  {"waar":{"straat":["Honingklaverstraat"],"nummer":[15,17],"even":false},"stijl":{"muur":{"soort":"pleister","kleur":["#ece6da"]},"kozijn":["#4b5158"]}},
+  {"waar":{"straat":["Honingklaverstraat","Bernagiestraat","Bijvoetstraat","Malrovestraat"],"type":["tweekap","rij","hoek"]},"kans":0.6,"stijl":{"muur":{"soort":"baksteen","kleur":["#74463a","#6c4035"]}}},
+  {"waar":{"straat":["Bernagiestraat","Duizendbladstraat","Kalmoesstraat"]},"kans":0.45,"stijl":{"muur":{"soort":"pleister","kleur":["#ece8de","#e6e1d5"]},"kozijn":["#4b5158","#f0eee7"]}}
+ ]
+}

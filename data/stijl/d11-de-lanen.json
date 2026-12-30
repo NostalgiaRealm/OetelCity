@@ -1,0 +1,7 @@
+{ "naam": "De Lanen", "bronnen": ["rental pictures (rows of 2019: sand-coloured brick with grey frames and dormers; light grey-pink brick)","housing corporation picture (orange-red brick, white panels round the doors)","sales pictures of Lunersingel 62","colours seen; the division over the streets is a guess except Lunersingel"],
+  "regels": [
+    {"waar":{"buurt":["De Lanen"],"type":["huis","boven-beneden"]},"stijl":{"muur":{"soort":"baksteen","kleur":["#c3a17a","#8f4e3c","#bcae9f","#a2563f","#7c4a3a"]},"dak":{"soort":"pan-vlak","kleur":["#3f4043","#48494c"]},"kozijn":["#6d6c68","#f0efe9","#3d3e40"],"deur":["#5f5e5a","#3d3e40","#6f7a70"],"ramen":"staand","dakkapel":{"kleur":"#6f7072"},"dakrand":"donker","voortuin":"heg"}},
+    {"waar":{"buurt":["De Lanen"],"type":["rij","hoek"],"lagen":[2,2]},"kans":0.6,"stijl":{"begane":["raam-breed","deur"],"boven":["raam-frans","raam-klein"],"spiegel":false}},
+    {"waar":{"buurt":["De Lanen"],"straat":["Lunersingel"]},"kans":0.5,"stijl":{"muur":{"soort":"baksteen","kleur":["#7e4637","#874c3b"]},"kozijn":["#f2f1ec"],"deur":["#f0efe9"],"begane":["raam-frans","deur"],"boven":["raam-smal","raam-smal"]}},
+    {"waar":{"buurt":["De Lanen"],"straat":["Koornwaardlaan","Ulperstraat"]},"kans":0.5,"stijl":{"muur":{"soort":"baksteen","kleur":["#c4a37c","#c9ab86"]},"kozijn":["#6d6c68"],"luifel":"doorlopend"}}
+  ] }

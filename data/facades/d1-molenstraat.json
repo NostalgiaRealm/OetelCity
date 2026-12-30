@@ -1,0 +1,4 @@
+{
+ "0796100000207452": {"wall": "plaster", "col": "#e8e6de", "bays": 4, "floors": 2, "hs": [1.2, 1.0], "win": "sash", "top": "parapet", "gf": "house", "door": 1, "dcol": "#2a2a28", "note": "zw"},
+ "0796100000265416": {"wall": "plaster", "col": "#eceae2", "bays": 3, "floors": 2, "hs": [1.1, 1.0], "win": "sash", "top": "cornice", "gf": "house", "door": 0, "dcol": "#2a2a28", "note": "zw"}
+}

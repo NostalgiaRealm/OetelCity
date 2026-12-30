@@ -1,0 +1,28 @@
+{
+ "naam": "De Buitenpepers",
+ "bronnen": ["wall colours and pattern of the fronts: 8 cm aerial photos 2021-2026 (PDOK, CC-BY), where walls that lean into view are compared with all walls in the same light","type and materials per neighbourhood: municipal design policy of 2011, read only"],
+ "regels": [
+  {"waar":{"buurt":["De Buitenpepers"],"type":["rij","hoek","tweekap","vrijstaand","boven-beneden"],"jaar":[1965,1980]},"stijl":{"kozijn":["#f0eee7","#f0eee7","#5b4334","#ece6d6"],"deur":["#2e3a45","#2f4a3e","#6b2b28","#40444a","#f0eee7","#7d5433","#27406b","#8a3a2c"],"draai":null,"muur":{"soort":"baksteen","kleur":["#8d6f5c","#85685a","#94735c"]},"muur2":[{"soort":"paneel","kleur":["#e9e5da","#4d443d","#ded8ca"],"plek":["borstwering","tussen"]}],"ramen":"strook","extra":["penant"],"dakrand":"wit","garage":["#4a3a30","#5f6b70","#2f4a3e","#6b2b28"],"schoorsteen":false,"voortuin":"heg"}},
+  {"waar":{"buurt":["De Buitenpepers"],"type":["rij","hoek","boven-beneden"],"lagen":[3,4],"jaar":[1965,1980]},"stijl":{"begane":["berging","deur"],"boven":["strook"],"spiegel":true}},
+  {"waar":{"straat":["Zesde Buitenpepers"],"type":["rij","hoek","boven-beneden"],"lagen":[1,2]},"stijl":{"muur":{"soort":"baksteen","kleur":["#8b877f","#827e76"]},"muur2":[],"ramen":"breed"}},
+  {"waar":{"buurt":["De Buitenpepers"],"type":["garage","schuur","bijgebouw"]},"stijl":{"muur":{"soort":"baksteen","kleur":["#8d6f5c","#85685a","#94735c"]},"muur2":[],"dakrand":"wit","garage":["#4a3a30","#5f6b70","#2f4a3e","#6b2b28"]}},
+  {"waar":{"straat":["Derde Buitenpepers","Zevende Buitenpepers"]},"stijl":{"muur":{"soort":"baksteen","kleur":["#8a654f","#855e48"]}}},
+  {"waar":{"straat":["Buitenpepersdreef"]},"stijl":{"muur":{"soort":"baksteen","kleur":["#927360","#8d6d59"]}}},
+  {"waar":{"straat":["Tweede Buitenpepers","Vijfde Buitenpepers"]},"stijl":{"muur":{"soort":"baksteen","kleur":["#806455","#7b5d4e"]}}},
+  {"waar":{"straat":["Achtste Buitenpepers","Eerste Buitenpepers","Zesde Buitenpepers"]},"stijl":{"muur":{"soort":"baksteen","kleur":["#9d7966","#97725f"]}}},
+  {"waar":{"buurt":["De Buitenpepers"],"straat":["Rompertsebaan"],"jaar":[1975,1982]},"stijl":{"muur":{"soort":"baksteen","kleur":["#9d7966","#97725f"]}}},
+  {"waar":{"straat":["Wethouder Schuurmanslaan"],"jaar":[1999,2008]},"stijl":{"muur":{"soort":"baksteen","kleur":["#a58877","#9f8170"]}}},
+  {"waar":{"straat":["Frans Fransenstraat"]},"stijl":{"muur":{"soort":"baksteen","kleur":["#6c6153","#675b4d"]}}},
+  {"waar":{"straat":["Wethouder Schuurmanslaan"],"jaar":[1973,1980]},"stijl":{"muur":{"soort":"baksteen","kleur":["#6c6153","#675b4d"]}}},
+  {"waar":{"straat":["Walter Breedveldplein"]},"stijl":{"muur":{"soort":"baksteen","kleur":["#766e62","#71675b"]}}},
+  {"waar":{"straat":["Vierde Buitenpepers"]},"stijl":{"muur":{"soort":"baksteen","kleur":["#a97b61","#a37559"]}}},
+  {"waar":{"straat":["Wethouder Schuurmanslaan"],"jaar":[2009,2010]},"stijl":{"muur":{"soort":"baksteen","kleur":["#605854","#5c514e"]}}},
+  {"waar":{"straat":["Buitenpeperspad"]},"stijl":{"muur":{"soort":"baksteen","kleur":["#5e5b5a","#5a5453"]}}},
+  {"waar":{"buurt":["De Buitenpepers"],"straat":["Rompertsebaan"],"jaar":[1989,1989]},"stijl":{"muur":{"soort":"baksteen","kleur":["#5e5b5a","#5a5453"]}}},
+  {"waar":{"buurt":["De Buitenpepers"],"straat":["Herven"]},"stijl":{"muur":{"soort":"baksteen","kleur":["#766643","#71603c"]}}},
+  {"waar":{"straat":["Rompertsebaan"],"jaar":[1974,1989],"type":["rij","hoek","boven-beneden"]},"stijl":{"muur":{"soort":"baksteen","kleur":["#a67c64","#9d745d"]}}},
+  {"waar":{"pand":["0796100000223020","0796100000227429"]},"stijl":{"muur":{"soort":"baksteen","kleur":["#8a6b5a"]},"muur2":[{"soort":"paneel","kleur":["#ebe8df"],"plek":["borstwering"]}],"balkon":{"soort":"doorlopend","hek":"paneel","kleur":"#ebe8df","plek":"voor"},"dakrand":"wit"}},
+  {"waar":{"straat":["Wethouder Schuurmanslaan"],"jaar":[1996,2002],"type":["rij","hoek","tweekap","vrijstaand","boven-beneden"]},"stijl":{"muur":{"soort":"pleister","kleur":["#ebe6da","#e4ded0"]},"muur2":[{"soort":"hout","kleur":["#a8643c","#b87545"],"plek":["boven"]}],"kozijn":["#f0eee7","#4b5158"],"dakrand":"zink"}},
+  {"waar":{"straat":["Wethouder Schuurmanslaan"],"type":["portiek","galerij","appartementen","toren"],"jaar":[1978,1984]},"stijl":{"muur":{"soort":"baksteen","kleur":["#76604f","#6e5849"]},"muur2":[{"soort":"paneel","kleur":["#e6e2d7"],"plek":["borstwering"]}],"balkon":{"soort":"balkon","hek":"beton","kleur":"#dedacf","plek":"voor"},"dakrand":"wit"}}
+ ]
+}

@@ -1,0 +1,4 @@
+{
+ "0796100000208845": {"wall": "plaster", "col": "#c1c7ca", "trim": "#3c5570", "frame": "#3c5570", "bays": 1, "floors": 3, "hs": [1.4, 1.0, 0.9], "win": "t", "top": "parapet", "gf": "shop", "gcol": "#5a3a34", "note": "narrow timber front with blue frames"},
+ "0796100000218554": {"wall": "brick", "col": "#78473a", "trim": "#e6e0d4", "bays": 2, "floors": 3, "hs": [1.4, 1.0, 0.8], "win": "t", "top": "step", "gwin": [1], "gf": "shop", "gcol": "#2e2a2a"}
+}

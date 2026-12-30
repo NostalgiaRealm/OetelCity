@@ -1,0 +1,9 @@
+{ "naam": "D9 west of Bokhoven (tile -6,5) and small works along the Maas",
+  "bronnen": "Aerial photos 2026 (roofs, solar panels, white hall part, yard); register (year, floors). No street photographs of this place in open sources: wall materials are the usual ones for such buildings (invented).",
+  "regels": [
+    {"waar": {"pand": ["0797100000001178"]}, "stijl": {"muur": {"soort": "damwand", "kleur": ["#c3c7c6"]}, "muur2": {"soort": "beton", "kleur": ["#a9a79f"], "plek": "begane"}, "dak": {"soort": "metaal", "kleur": ["#46566a"]}, "deur": ["#4c5a66"], "garage": ["#4c5a66"], "dakrand": "#e4e6e4"}},
+    {"waar": {"straat": ["Bokhovenseweg"], "type": ["huis", "boerderij"]}, "stijl": {"muur": {"soort": "baksteen", "kleur": ["#86604d", "#7c5846"]}, "kozijn": ["#efeade"], "deur": ["#2f4a3c", "#5a3a28"], "extra": ["rollaag"], "schoorsteen": true, "voortuin": "heg"}},
+    {"waar": {"vlak": [[-6656, -5632], [-5632, -5632], [-5632, -4608], [-6656, -4608]], "type": ["stal", "schuur", "hal"]}, "stijl": {"muur": {"soort": "damwand", "kleur": ["#7d8a80", "#8f9490"]}, "dak": {"soort": "golfplaat", "kleur": ["#85847f", "#76756f"]}, "deur": ["#4c5a66"]}},
+    {"waar": {"pand": ["0796100000228890", "0796100000238825", "0796100000238826"]}, "stijl": {"muur": {"soort": "baksteen", "kleur": ["#a58a68"]}, "dak": {"soort": "grind", "kleur": ["#8d8b84"]}, "deur": ["#3f5a4c"], "garage": ["#3f5a4c"], "dakrand": "#e6e4da"}},
+    {"waar": {"pand": ["0263100000007998"]}, "stijl": {"muur": {"soort": "baksteen", "kleur": ["#8a5c48"]}, "dak": {"soort": "zink", "kleur": ["#8b8f90"]}, "deur": ["#3f5a4c"]}}
+  ] }

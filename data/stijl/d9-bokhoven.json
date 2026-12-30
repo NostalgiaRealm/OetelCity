@@ -1,0 +1,8 @@
+{ "naam": "Bokhoven", "bronnen": ["bossche-encyclopedie.nl and Commons: rebuilt after 1945 in brown brick with orange-red tiles; whitewashed older houses", "houses after 1965: not seen from the street, usual colours of the years"],
+  "regels": [
+    {"waar": {"buurt": ["Bokhoven"], "jaar": [1500, 1919]}, "stijl": {"muur": {"soort": "baksteen", "kleur": ["#86604e", "#8b7765", "#7b5145"]}, "kozijn": ["#ebe1c8", "#f0ede3"], "deur": ["#22382f", "#23272b"], "extra": ["rollaag", "luiken"], "ramen": "roeden", "schoorsteen": true}},
+    {"waar": {"buurt": ["Bokhoven"], "jaar": [1920, 1960], "type": ["huis", "boerderij"]}, "stijl": {"muur": {"soort": "baksteen", "kleur": ["#84705f", "#86624f", "#7d5a49"]}, "dak": {"soort": "pan", "kleur": ["#a9583d", "#9a5039", "#8a4d39"]}, "kozijn": ["#f0ede3"], "deur": ["#2f4a3c", "#22382f", "#5a2622"], "extra": ["rollaag"], "schoorsteen": true, "voortuin": "heg"}},
+    {"waar": {"buurt": ["Bokhoven"], "jaar": [1961, 1979], "type": ["huis"]}, "stijl": {"muur": {"soort": "baksteen", "kleur": ["#8a6350", "#7c5a48"]}, "kozijn": ["#efe9dc", "#54402f"], "deur": ["#6d4a2c", "#2f4a3c"], "voortuin": "heg"}},
+    {"waar": {"straat": ["Oppershof", "Sint Corneliusweg"]}, "stijl": {"muur": {"soort": "baksteen", "kleur": ["#85594a", "#936553", "#7a5042"]}, "kozijn": ["#efe9dc"], "deur": ["#6d4a2c", "#2f4a3c", "#7a2f28", "#26304a"], "extra": ["rollaag"], "voortuin": "heg"}},
+    {"waar": {"buurt": ["Bokhoven"], "type": ["stal", "schuur"]}, "kans": 0.45, "stijl": {"muur": {"soort": "hout", "kleur": ["#33343a", "#3d3a36"]}, "dak": {"soort": "golfplaat", "kleur": ["#7b7a76", "#6b6a68"]}}}
+  ] }

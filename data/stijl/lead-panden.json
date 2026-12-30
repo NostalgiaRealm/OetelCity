@@ -1,0 +1,4 @@
+{ "naam": "Single buildings that stood out on the last round", "bronnen": ["aerial photo of 2026 (steel sheet, pipes and conveyor belts of a plant by the harbour)", "the wall colours are assumed"],
+  "regels": [
+    { "waar": { "pand": ["0796100000239323"] }, "stijl": { "muur": { "soort": "damwand", "kleur": ["#8b8f8d", "#7d7a73"] }, "muur2": { "soort": "beton", "kleur": ["#a39d92"], "plek": "begane" }, "kozijn": ["#5a5f60"], "dak": { "soort": "bitumen", "kleur": ["#7f7a72"] }, "dakrand": "zink" } }
+  ] }

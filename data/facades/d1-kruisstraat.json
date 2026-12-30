@@ -1,0 +1,9 @@
+{
+ "0796100000239179": {"wall": "brick", "col": "#81503f", "trim": "#e0d5bd", "bays": 3, "floors": 3, "hs": [1.3, 1.0, 0.9], "win": "t", "head": "seg", "orn": ["surround", "balcony"], "top": "cornice", "gf": "shopold", "gcol": "#cdb98a"},
+ "0796100000247031": {"wall": "plaster", "col": "#efeee9", "bays": 3, "floors": 3, "hs": [1.3, 1.1, 0.8], "win": "t", "top": "cornice", "gf": "shopold", "gcol": "#7a4a2c", "door": 2, "dcol": "#23272a"},
+ "0796100000207450": {"wall": "plaster", "col": "#edece6", "bays": 3, "floors": 2, "hs": [1.3, 1.1], "win": "sash", "top": "parapet", "gf": "shop", "gcol": "#d8d4c8", "note": "zw"},
+ "0796100000256689": {"wall": "plaster", "col": "#eeeae0", "bays": 2, "floors": 3, "hs": [1.3, 1.0, 0.9], "win": "sash", "orn": ["bands"], "top": "cornice", "gf": "shopold", "gcol": "#e6dba8", "door": 0, "dcol": "#a3322c"},
+ "0796100000255316": {"wall": "plaster", "col": "#e3dfd3", "bays": 3, "floors": 3, "hs": [1.3, 1.1, 0.9], "win": "t", "top": "cornice", "gf": "shopold", "gcol": "#3a3c38", "note": "zw"},
+ "0796100000207212": {"wall": "brick", "col": "#77523f", "trim": "#e0d8c6", "bays": 5, "floors": 4, "hs": [1.2, 1.0, 1.0, 0.9], "win": "t", "head": "seg", "top": "cornice", "gf": "shop", "gcol": "#3c3a36", "note": "zw; corner house"},
+ "0796100000225689": {"wall": "brick", "col": "#6b4a3d", "trim": "#e6dfce", "bays": 5, "floors": 2, "hs": [1.2, 1.1], "win": "t", "orn": ["lintel"], "top": "cornice", "dormers": 2, "gf": "shop", "gcol": "#37342f", "note": "zw; corner house"}
+}

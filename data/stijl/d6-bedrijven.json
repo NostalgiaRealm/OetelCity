@@ -1,0 +1,15 @@
+{
+ "naam": "Offices and schools of Noord by building",
+ "bronnen": ["colours and pattern of the fronts: 8 cm aerial photos 2021-2026 (PDOK, CC-BY); street photos, only looked at"],
+ "regels": [
+  {"waar": {"pand": ["0796100000237353", "0796100000267150"]}, "stijl": {"muur": {"soort": "glas", "kleur": ["#46525a", "#3f4a52"]}, "muur2": [{"soort": "metaal", "kleur": ["#5a646a"], "plek": ["borstwering"]}], "kozijn": ["#3a4248"], "dakrand": "donker"}},
+  {"waar": {"pand": ["0796100000238944"]}, "stijl": {"muur": {"soort": "beton", "kleur": ["#dcd8cc"]}, "muur2": [{"soort": "baksteen", "kleur": ["#3f3c3a"], "plek": ["begane"]}], "kozijn": ["#4a5258"], "ramen": "staand", "dakrand": "beton"}},
+  {"waar": {"pand": ["0796100000203194"]}, "stijl": {"muur": {"soort": "sandwich", "kleur": ["#e8e7e1"]}, "muur2": [{"soort": "paneel", "kleur": ["#d9973a"], "plek": ["borstwering"]}], "kozijn": ["#5b5f9a"], "ramen": "strook", "dakrand": "wit"}},
+  {"waar": {"pand": ["0796100000243212"]}, "stijl": {"muur": {"soort": "pleister", "kleur": ["#e9e4d8"]}, "kozijn": ["#5a6064"], "dakrand": "zink"}},
+  {"waar": {"pand": ["0796100000219287"]}, "stijl": {"muur": {"soort": "baksteen", "kleur": ["#a4654f", "#9b5d48"]}, "kozijn": ["#e6e4dc"], "dakrand": "zink"}},
+  {"waar": {"pand": ["0796100000207637"]}, "stijl": {"muur": {"soort": "baksteen", "kleur": ["#b78a6c", "#ad8063"]}, "muur2": [], "kozijn": ["#f0eee7"], "balkon": {"soort": "balkon", "hek": "paneel", "kleur": "#efece4", "plek": "beide"}, "dakrand": "wit"}},
+  {"waar": {"pand": ["0796100000242819", "0796100000229304", "0796100000252888"]}, "stijl": {"muur": {"soort": "sandwich", "kleur": ["#dfe2e3", "#d9dddf"]}, "kozijn": ["#4a5258"], "ramen": "strook", "dakrand": "zink"}},
+  {"waar": {"pand": ["0796100001002874"]}, "stijl": {"muur": {"soort": "baksteen", "kleur": ["#ddd4c4", "#d6ccba"]}, "muur2": [], "kozijn": ["#a8463a"], "ramen": "staand", "dakrand": "#7a3a34"}},
+  {"waar": {"pand": ["0796100000233054"]}, "stijl": {"muur": {"soort": "baksteen", "kleur": ["#7b6858", "#746151"]}, "muur2": [{"soort": "paneel", "kleur": ["#ece8dd"], "plek": ["borstwering"]}], "kozijn": ["#eeebe2"], "ramen": "strook", "dakrand": "wit"}}
+ ]
+}

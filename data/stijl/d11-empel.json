@@ -1,0 +1,13 @@
+{ "naam": "Empel", "bronnen": ["pictures of Kom Empel (church, Brink, Achter den Brink)","public description of the building phases of Empel: village core light brown brick, first extension fresh orange-red brick, second one terracotta with black and flat or zinc roofs, third one wood with brick and much glass","colours of single streets are a guess"],
+  "regels": [
+    {"waar":{"buurt":["Kom Empel"],"jaar":[1945,1968],"type":["huis"]},"stijl":{"muur":{"soort":"baksteen","kleur":["#a4866c","#9a7c64","#ab8f74"]},"kozijn":["#f2f1ec"],"ramen":"breed"}},
+    {"waar":{"straat":["Achter den Brink"],"jaar":[2004,2006]},"stijl":{"muur":{"soort":"schroot","kleur":["#8a3230","#822f2e"]},"dak":{"soort":"pan-vlak","kleur":["#6a6c6e"]},"kozijn":["#f2f1ec"],"deur":["#f0efe9","#2f3334"],"ramen":"staand","dakrand":"wit","luifel":"doorlopend"}},
+    {"waar":{"pand":["0796100000260611"]},"stijl":{"muur":{"soort":"baksteen","kleur":["#b39c82"]},"kozijn":["#f2f1ec"],"dakrand":"wit"}},
+    {"waar":{"buurt":["Maasakker"],"jaar":[1994,2003],"type":["huis"]},"stijl":{"muur":{"soort":"baksteen","kleur":["#9d5a46","#a46552","#915142"],"voeg":"licht"},"kozijn":["#f2f1ec","#f2f1ec","#2f5a4a"],"deur":["#2f5a4a","#7a2420","#2c3f5a","#f0efe9"],"ramen":"breed"}},
+    {"waar":{"buurt":["Empel oost"],"jaar":[2000,2005],"type":["huis"]},"stijl":{"muur":{"soort":"baksteen","kleur":["#9c5741","#a5614a","#8e4f3d"]},"kozijn":["#3a3b3d","#f0efe9"],"deur":["#2e2f31","#7d4a34"],"ramen":"groot","dakrand":"zink"}},
+    {"waar":{"buurt":["Empel oost"],"jaar":[2000,2005],"type":["huis"]},"kans":0.5,"stijl":{"muur2":{"soort":"paneel","kleur":["#2f3032"],"plek":"tussen"}}},
+    {"waar":{"straat":["Hondsdraf","Berenklauw"],"jaar":[2000,2005],"dak":"schuin"},"kans":0.5,"stijl":{"dak":{"soort":"zink","kleur":["#7d8184"]}}},
+    {"waar":{"straat":["Schoffel","Gaffel","Dorsvlegel","Spade","Schrepel"]},"stijl":{"muur":{"soort":"baksteen","kleur":["#8b5b48","#b29a80","#6f594f"]},"muur2":{"soort":"schroot","kleur":["#8c6c4d","#6d5a49","#a58259"],"plek":"boven"},"kozijn":["#3c3d3f","#f0efe9"],"deur":["#3c3d3f","#8c6c4d"],"ramen":"groot","dakrand":"donker"}},
+    {"waar":{"straat":["Mammoet","Poolvos","Wisent","Sneeuwhaas","de Diepteweg"],"type":["hal"]},"stijl":{"muur":{"soort":"damwand","kleur":["#b9bec2","#c6cacc","#a9afb4"]},"muur2":{"soort":"beton","kleur":["#3c4043"],"plek":"plint"},"dakrand":"donker"}},
+    {"waar":{"buurt":["Brabantpoort","De Beemden"],"type":["hal"]},"stijl":{"muur":{"soort":"damwand","kleur":["#b7bcc0","#c4c8ca"]},"muur2":{"soort":"beton","kleur":["#3c4043"],"plek":"plint"},"dakrand":"donker"}}
+  ] }

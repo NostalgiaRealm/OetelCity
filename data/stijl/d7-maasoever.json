@@ -1,0 +1,29 @@
+{
+ "naam": "Maasoever",
+ "bronnen": ["wall colours: measured on the 8 cm aerial photos 2021-2026 (PDOK, CC-BY), where walls that lean into view are compared with all walls in the same light, and set right on 14 houses known from photographs","sales brochures of house agents, only looked at"],
+ "regels": [
+  {"waar":{"buurt":["Maasoever"],"type":["rij","hoek","tweekap","vrijstaand","boven-beneden"],"jaar":[1975,2002]},"stijl":{"kozijn":["#f0eee7","#f0eee7","#f0eee7","#ece6d6","#f0eee7","#4b5158"],"deur":["#2e3a45","#2f4a3e","#27406b","#6b2b28","#40444a","#f0eee7","#7d5433","#35383c"],"garage":["#f0eee7","#e4e1d8","#dcd8cc","#4b5158"],"dakrand":"wit","muur2":[],"draai":null,"dakkapel":{"voor":0.12,"achter":0.4,"kleur":"#f0eee7"},"voortuin":"heg"}},
+  {"waar":{"buurt":["Maasoever"],"type":["portiek","galerij","appartementen","toren"],"jaar":[1975,2002]},"stijl":{"kozijn":["#f0eee7"],"draai":null,"deur":["#35506e","#40444a","#f0eee7"],"dakrand":"wit"}},
+  {"waar":{"straat":["Braspenninglaan"],"jaar":[1994,1994]},"stijl":{"muur":{"soort":"baksteen","kleur":["#c69b7e","#c09476"]}}},
+  {"waar":{"straat":["Dukaatstraat","Goudpiasterstraat","Kromstaartlaan","Leeuwendaalderlaan","Patagonstraat","Schellingstraat","Schout van Vertaingstraat","Schout van der Dussensingel","Spaanse Matplein"]},"stijl":{"muur":{"soort":"baksteen","kleur":["#b49e8a","#af9783"]}}},
+  {"waar":{"straat":["Duitlaan"],"jaar":[1993,2004]},"stijl":{"muur":{"soort":"baksteen","kleur":["#b49e8a","#af9783"]}}},
+  {"waar":{"straat":["Florijnstraat"],"jaar":[1994,1995]},"stijl":{"muur":{"soort":"baksteen","kleur":["#b49e8a","#af9783"]}}},
+  {"waar":{"straat":["Schout van Haestrechtsingel","Schout van Keppelpad","Schout van Wijngaertlaan"]},"stijl":{"muur":{"soort":"baksteen","kleur":["#b98770","#b38069"]}}},
+  {"waar":{"straat":["Schout van Brechtstraat"]},"stijl":{"muur":{"soort":"baksteen","kleur":["#867b70","#817468"]}}},
+  {"waar":{"straat":["Duitlaan"],"jaar":[1991,1992]},"stijl":{"muur":{"soort":"baksteen","kleur":["#867b70","#817468"]}}},
+  {"waar":{"straat":["Braspenninglaan"],"jaar":[1995,2001]},"stijl":{"muur":{"soort":"baksteen","kleur":["#caae9d","#c5a695"]}}},
+  {"waar":{"straat":["Karolusguldenstraat"],"jaar":[1993,1997]},"stijl":{"muur":{"soort":"baksteen","kleur":["#baac9f","#b5a597"]}}},
+  {"waar":{"straat":["Schout van Lyndenstraat"]},"stijl":{"muur":{"soort":"baksteen","kleur":["#edb19b","#e7aa93"]}}},
+  {"waar":{"straat":["Kruisdaalderlaan","Maasboulevard","Vierlanderstraat"]},"stijl":{"muur":{"soort":"baksteen","kleur":["#c1a288","#bb9b81"]}}},
+  {"waar":{"straat":["Schout van Hanswijkplein"]},"stijl":{"muur":{"soort":"baksteen","kleur":["#7f6d60","#7a6659"]}}},
+  {"waar":{"straat":["Florijnstraat"],"jaar":[2003,2003]},"stijl":{"muur":{"soort":"baksteen","kleur":["#7f6d60","#7a6659"]}}},
+  {"waar":{"straat":["Dubloenlaan","Rozenbekerlaan","Schout van Raesfeltstraat"]},"stijl":{"muur":{"soort":"baksteen","kleur":["#a8948a","#a38d83"]}}},
+  {"waar":{"straat":["Karolusguldenstraat"],"jaar":[1990,1992]},"stijl":{"muur":{"soort":"baksteen","kleur":["#988a7c","#938375"]}}},
+  {"waar":{"straat":["Schout van Bergaignestraat","Schout van Hekerenstraat"]},"stijl":{"muur":{"soort":"baksteen","kleur":["#d3a993","#cda28b"]}}},
+  {"waar":{"straat":["Duitlaan"],"jaar":[2005,2006]},"stijl":{"muur":{"soort":"baksteen","kleur":["#d3a993","#cda28b"]}}},
+  {"waar":{"straat":["Schout van Gramsbergensingel"]},"stijl":{"muur":{"soort":"baksteen","kleur":["#d9b89f","#d3b197"]}}},
+  {"waar":{"straat":["Blikmuntstraat"]},"stijl":{"muur":{"soort":"baksteen","kleur":["#716862","#6c625b"]}}},
+  {"waar":{"straat":["Schout van Vertaingstraat"],"type":["rij","hoek"]},"stijl":{"muur":{"soort":"baksteen","kleur":["#c4806a","#bd7862"]},"muur2":[{"soort":"metaal","kleur":["#d5d9da"],"plek":["top"]},{"soort":"paneel","kleur":["#474c52"],"plek":["borstwering"]}],"kozijn":["#2f3a4c"],"deur":["#2c3b5c","#474c52"],"luifel":"doorlopend","dakrand":"#33455f","voortuin":"heg"}},
+  {"waar":{"straat":["Schout Bigotlaan"]},"stijl":{"muur":{"soort":"baksteen","kleur":["#b87a66","#b1725e"]},"kozijn":["#f0eee7"],"draai":["#5b6066"],"ramen":"strook","dakrand":"wit","overstek":0.6,"garage":["#5b6066"],"voortuin":"heg"}}
+ ]
+}

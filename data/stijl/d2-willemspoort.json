@@ -1,0 +1,6 @@
+{ "naam": "Willemspoort", "bronnen": ["KartaView and Panoramax street pictures 2023-2025", "Wikimedia Commons 2015-2018", "pictures by the architects"],
+  "regels": [
+    {"waar": {"buurt": ["Willemspoort"], "jaar": [2015, 2022], "type": ["toren", "appartementen"]}, "stijl": {"muur": {"soort": "baksteen", "kleur": ["#bb9068", "#b78b62"]}, "muur2": {"soort": "beton", "kleur": ["#e6dfd0"], "plek": "tussen"}, "kozijn": ["#4b4038"], "ramen": "groot", "extra": ["betonband"], "balkon": {"soort": "balkon", "hek": "glas", "kleur": "#ebe7dc"}, "dakrand": "steen"}},
+    {"waar": {"pand": ["0796100001007725"]}, "stijl": {"muur": {"soort": "baksteen", "kleur": ["#a35a3d"]}, "muur2": {"soort": "baksteen", "kleur": ["#bb9068"], "plek": "tussen"}, "kozijn": ["#4b3a33"], "ramen": "groot", "balkon": {"soort": "balkon", "hek": "glas", "kleur": "#e6dfd0"}, "dakrand": "steen"}},
+    {"waar": {"pand": ["0796100001040739"]}, "stijl": {"muur": {"soort": "grindbeton", "kleur": ["#5c5850"]}, "muur2": {"soort": "metaal", "kleur": ["#a9adae"], "plek": "tussen"}, "dakrand": "zink"}}
+  ] }

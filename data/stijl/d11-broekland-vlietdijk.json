@@ -1,0 +1,6 @@
+{ "naam": "Broekland, Vlietdijk, De Groote Vliet", "bronnen": ["sales pictures of the flats Klooster Baptist at the Vlietdijk (2008) and of Groote Wielenlaan 314 and 315","aerial pictures; the lake front is a guess from its type and age"],
+  "regels": [
+    {"waar":{"straat":["Mosasingel","Aquasingel"],"type":["huis","flat"]},"stijl":{"muur":{"soort":"baksteen","kleur":["#8c4d3c","#7f4537","#96563f"]},"kozijn":["#f2f1ec"],"ramen":"staand","dakrand":"wit","extra":[]}},
+    {"waar":{"pand":["0796100000202105","0796100000261221"]},"stijl":{"muur":{"soort":"baksteen","kleur":["#77493b"]},"muur2":{"soort":"paneel","kleur":["#d3b257"],"plek":"achter"},"kozijn":["#3d3c3b"],"ramen":"frans","balkon":{"soort":"galerij","hek":"spijlen","kleur":"#8d9092","plek":"achter"},"dakrand":"donker"}},
+    {"waar":{"pand":["0796100000271020"]},"stijl":{"muur":{"soort":"paneel","kleur":["#e7e2d3"]},"kozijn":["#56595b"],"ramen":"groot","balkon":{"soort":"loggia","hek":"glas","kleur":"#c9d2d4","plek":"voor"},"dakrand":"wit"}}
+  ] }

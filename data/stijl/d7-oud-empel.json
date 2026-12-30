@@ -1,0 +1,11 @@
+{
+ "naam": "Oud Empel",
+ "bronnen": ["wall colours: measured on the 8 cm aerial photos 2021-2026 (PDOK, CC-BY), where walls that lean into view are compared with all walls in the same light, and set right on 14 houses known from photographs"],
+ "regels": [
+  {"waar":{"buurt":["Oud Empel"],"type":["rij","hoek","tweekap","vrijstaand","boven-beneden"]},"stijl":{"kozijn":["#f0eee7","#f0eee7","#ece6d6"],"deur":["#2f4a3e","#24463a","#26344c","#f0eee7"],"dakrand":"wit","schoorsteen":true,"voortuin":"heg"}},
+  {"waar":{"buurt":["Oud Empel"],"straat":["Empelsedijk"]},"stijl":{"muur":{"soort":"baksteen","kleur":["#988882","#93817a"]}}},
+  {"waar":{"straat":["Wasweg"]},"stijl":{"muur":{"soort":"baksteen","kleur":["#ffc1a6","#f9b99f"]}}},
+  {"waar":{"buurt":["Oud Empel"],"straat":["Empelse Schans"]},"stijl":{"muur":{"soort":"baksteen","kleur":["#bf9887","#b9917f"]}}},
+  {"waar":{"straat":["Achterpad"]},"stijl":{"muur":{"soort":"baksteen","kleur":["#968b8b","#918484"]}}}
+ ]
+}

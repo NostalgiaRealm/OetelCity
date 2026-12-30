@@ -1,0 +1,17 @@
+{
+ "0796100000219887": {"wall": "plaster", "col": "#e6e0d0", "bays": 3, "floors": 3, "hs": [1.3, 1.0, 0.8], "win": "t", "top": "cornice", "gf": "shop", "gcol": "#2a2a2c"},
+ "0796100000216793": {"wall": "plaster", "col": "#e7e4da", "bays": 3, "floors": 3, "hs": [1.4, 1.0, 0.8], "win": "sash", "top": "cornice", "gf": "shop", "gcol": "#5c5a58"},
+ "0796100000216794": {"wall": "plaster", "col": "#e7e4da", "bays": 2, "floors": 3, "hs": [1.4, 1.0, 0.8], "win": "sash", "top": "cornice", "gf": "shop", "gcol": "#5c5a58"},
+ "0796100000269052": {"wall": "plaster", "col": "#eeede7", "bays": 4, "floors": 3, "hs": [1.3, 1.0, 0.8], "win": "t", "orn": ["surround", "brackets"], "top": "cornice", "gf": "shop", "gcol": "#2a3a6a", "note": "corner building"},
+ "0796100000216442": {"wall": "plaster", "col": "#ecebe6", "bays": 3, "floors": 3, "hs": [1.3, 1.1, 0.7], "win": "t", "ww": 0.5, "wh": 0.85, "top": "cornice", "gf": "shop", "gcol": "#1f1f20"},
+ "0796100000236473": {"wall": "plaster", "col": "#eae4d2", "bays": 2, "floors": 3, "hs": [1.3, 1.0, 0.8], "win": "t", "top": "cornice", "gf": "shop", "gcol": "#e6ddc0"},
+ "0796100000207675": {"wall": "plaster", "col": "#ddd8cb", "bays": 1, "floors": 3, "hs": [1.2, 1.1, 0.7], "win": "t", "head": "seg", "ww": 0.62, "wh": 0.7, "orn": ["surround"], "top": "cornice", "gf": "shopold", "gcol": "#2c2a28", "note": "zw"},
+ "0796100000239110": {"wall": "plaster", "col": "#f0efeb", "bays": 2, "floors": 3, "hs": [1.3, 1.0, 0.9], "win": "t", "top": "cornice", "gf": "shop", "gcol": "#2c2a2a"},
+ "0796100000269174": {"wall": "brick", "col": "#755340", "trim": "#e0d4b8", "bays": 4, "floors": 3, "hs": [1.3, 1.1, 1.0], "win": "t", "orn": ["lintel"], "top": "cornice", "gf": "shop", "gcol": "#3a2e28", "note": "corner building; the real side front has a small step gable"},
+ "0796100000209603": {"wall": "stripes", "col": "#824636", "trim": "#ece4d2", "bays": 2, "floors": 3, "hs": [1.3, 1.2, 1.1], "win": "t", "head": "seg", "orn": ["bands", "surround"], "top": "step", "gwin": [2, 1], "gf": "shop", "gcol": "#2a2a2c", "note": "wooden bay windows over two storeys, 1895"},
+ "0796100000209587": {"parts": [{"wall": "plaster", "col": "#eae4d2", "bays": 2, "floors": 3, "hs": [1.3, 1.0, 0.8], "win": "t", "top": "cornice", "gf": "shop", "gcol": "#2a2b2d", "w": 5.0}, {"wall": "plaster", "col": "#eeede9", "bays": 2, "floors": 3, "hs": [1.3, 1.0, 0.8], "win": "t", "head": "seg", "orn": ["surround", "balcony", "brackets"], "top": "cornice", "dormers": 1, "gf": "shop", "gcol": "#2a2b2d", "w": 5.4}]},
+ "0796100000229263": {"wall": "plaster", "col": "#efece1", "bays": 6, "floors": 3, "hs": [1.4, 1.2, 0.6], "win": "t", "orn": ["bands", "brackets"], "top": "cornice", "gf": "shop", "gcol": "#23262c"},
+ "0796100000248996": {"wall": "brick", "col": "#844636", "trim": "#ece6d6", "bays": 2, "floors": 3, "hs": [1.2, 1.0, 0.9], "win": "t", "orn": ["shutters"], "shut": "#2c2c2a", "top": "bell", "gwin": [1], "gf": "shopold", "gcol": "#2a2a28"},
+ "0796100000280620": {"wall": "plaster", "col": "#f1f0ec", "bays": 3, "floors": 3, "hs": [1.3, 1.0, 0.6], "win": "t", "top": "cornice", "gf": "shop", "gcol": "#3a3d42"},
+ "0796100000227705": {"wall": "plaster", "col": "#f1efe8", "bays": 2, "floors": 3, "hs": [1.2, 1.0, 0.8], "win": "t", "top": "cornice", "gf": "shopold", "gcol": "#2a2c2a"}
+}

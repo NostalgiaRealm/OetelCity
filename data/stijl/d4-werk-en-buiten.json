@@ -1,0 +1,14 @@
+{ "naam": "Bedrijventerrein Zuid, Pettelaarpark, Kloosterstraat, Het Bossche Broek",
+  "bronnen": ["Street photos of Tesselschadestraat and Jacob Catsstraat (Bossche Encyclopedie), aerial photo 2022-2026; Kloosterstraat only from the air"],
+  "regels": [
+    {"waar": {"buurt": ["Bedrijventerrein Zuid"], "type": ["hal"]}, "stijl": {"muur": {"soort": "metaal", "kleur": ["#b6babb", "#9aa0a3", "#d5d5d0"]}, "muur2": {"soort": "baksteen", "kleur": ["#8a6a58", "#a08c78"], "plek": "begane"}, "dakrand": "donker", "ramen": "strook"}},
+    {"waar": {"buurt": ["Bedrijventerrein Zuid"], "type": ["kantoor", "winkel"]}, "stijl": {"muur": {"soort": "baksteen", "kleur": ["#8d6f5e", "#a08c78"]}, "kozijn": ["#efeee8", "#4a3a31"], "ramen": "strook", "dakrand": "wit"}},
+    {"waar": {"straat": ["Jacob Catsstraat"], "nummer": [1, 7], "even": false}, "stijl": {"muur": {"soort": "baksteen", "kleur": ["#8d6f5e"]}, "muur2": {"soort": "paneel", "kleur": ["#9b3a30"], "plek": "borstwering"}, "ramen": "strook", "kozijn": ["#3c4043"], "dakrand": "donker"}},
+    {"waar": {"straat": ["Tesselschadestraat"], "nummer": [8, 16], "even": true}, "stijl": {"muur": {"soort": "baksteen", "kleur": ["#7f5241", "#784b3b"]}, "kozijn": ["#4a3a31"], "ramen": "roeden"}},
+    {"waar": {"straat": ["Tesselschadestraat"], "nummer": [5, 5], "even": false}, "stijl": {"muur": {"soort": "baksteen", "kleur": ["#a37a66"]}, "kozijn": ["#efeee8"], "dakrand": "wit", "overstek": 0.5}},
+    {"waar": {"straat": ["Tesselschadestraat"], "nummer": [18, 20], "even": true}, "stijl": {"muur": {"soort": "paneel", "kleur": ["#dcdcd8"]}, "muur2": {"soort": "baksteen", "kleur": ["#5a5552"], "plek": "begane"}, "ramen": "strook", "kozijn": ["#efeee8"]}},
+    {"waar": {"straat": ["Tesselschadestraat"], "nummer": [28, 30], "even": true}, "stijl": {"muur": {"soort": "baksteen", "kleur": ["#8c7a68"]}, "kozijn": ["#4a3a31"], "dakrand": "donker"}},
+    {"waar": {"type": ["garage", "schuur", "bijgebouw"], "straat": ["Pettelaarpark", "Brabantlaan"]}, "stijl": {"muur": {"soort": "metaal", "kleur": ["#8b9194", "#767c80"]}, "garage": ["#3c4043"], "dakrand": "donker"}},
+    {"waar": {"buurt": ["Kloosterstraat"]}, "stijl": {"muur": {"soort": "metaal", "kleur": ["#b6babb", "#8d9498"]}, "muur2": {"soort": "baksteen", "kleur": ["#8a6a58"], "plek": "begane"}, "dakrand": "donker", "ramen": "strook", "garage": ["#e9e8e2", "#3c4043"]}},
+    {"waar": {"buurt": ["Het Bossche Broek"], "type": ["schuur", "bijgebouw", "hal"]}, "stijl": {"muur": {"soort": "hout", "kleur": ["#3f3833", "#5d5247"]}, "dakrand": "donker"}}
+  ] }

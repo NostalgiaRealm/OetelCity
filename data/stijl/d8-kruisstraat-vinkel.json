@@ -1,0 +1,8 @@
+{ "naam": "Kruisstraat, Het Vinkel, Binckhorst and Rosmalense Polder", "bronnen": ["front pictures of 196 houses with address in sale adverts of two local estate agents (looked at only)","aerial photos 2025 and 2026","bossche-encyclopedie.nl"],
+  "regels": [
+    {"waar":{"buurt":["Kruisstraat","Binckhorst","Het Vinkel","Rosmalense Polder"],"jaar":[1945,1969]},"stijl":{"muur":{"soort":"baksteen","kleur":["#8f5e4b","#96644f","#86543f"]},"dak":{"soort":"pan","kleur":["#6b4a3d","#5a4a42","#4f4b48"]},"kozijn":["#f1f0ea"],"ramen":"breed","extra":["rollaag"],"schoorsteen":true,"voortuin":"heg"}},
+    {"waar":{"buurt":["Kruisstraat","Binckhorst","Rosmalense Polder"],"jaar":[1880,1944]},"stijl":{"muur":{"soort":"baksteen","kleur":["#7b5647","#86594a","#8d6150"]},"dak":{"soort":"pan","kleur":["#5b5856","#6a4c40"]},"kozijn":["#f1f0ea"],"draai":["#2f4a3c","#f1f0ea"],"extra":["rollaag","luiken"],"schoorsteen":true,"voortuin":"heg"}},
+    {"waar":{"buurt":["Kruisstraat","Binckhorst","Het Vinkel"],"jaar":[1970,1999]},"stijl":{"muur":{"soort":"baksteen","kleur":["#a07d69","#96705c","#a98c78"]},"dak":{"soort":"pan","kleur":["#4d4440","#4a4b4d","#544a44"]},"kozijn":["#f1f0ea","#5a4334"],"ramen":"breed","voortuin":"heg"}},
+    {"waar":{"pand":["0796100000231004","0796100000250113","0796100000257947"]},"stijl":{"muur":{"soort":"baksteen","kleur":["#7f5b4b"]},"dak":{"soort":"riet","kleur":["#8a7860"]},"kozijn":["#f1f0ea"],"draai":["#f1f0ea"],"ramen":"roeden","extra":["luiken"],"schoorsteen":true}},
+    {"waar":{"pand":["0796100000260031"]},"stijl":{"muur":{"soort":"pleister","kleur":["#eceae2"]},"dak":{"soort":"riet","kleur":["#8a7860"]},"kozijn":["#e8d58c"],"ramen":"roeden","extra":["luiken"],"schoorsteen":true}}
+  ] }

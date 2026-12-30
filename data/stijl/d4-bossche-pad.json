@@ -1,0 +1,8 @@
+{ "naam": "De Bossche Pad",
+  "bronnen": ["Street photos of De Bossche Pad 49-74 (Wikimedia Commons); the houses of 2012-2015 round the Eikendonkplein: no photo found, estimated after the old street"],
+  "regels": [
+    {"waar": {"buurt": ["De Bossche Pad"], "jaar": [2010, 2016], "type": ["rij", "hoek", "tweekap"]}, "stijl": {"muur": {"soort": "baksteen", "kleur": ["#5f463c", "#6a4d41"], "voeg": "donker"}, "kozijn": ["#efeee8"], "draai": ["#efeee8", "#24463a"], "ramen": "klep", "luifel": "deur", "dakrand": "wit", "overstek": 0.6, "extra": ["rollaag"], "begane": ["deur", "raam-breed"], "boven": ["raam", "raam-breed"], "spiegel": true, "voortuin": "heg", "schoorsteen": true, "deur": ["#24463a", "#a3261f", "#2c2c2d"]}},
+    {"waar": {"buurt": ["De Bossche Pad"], "jaar": [2014, 2026], "type": ["boven-beneden", "appartementen"]}, "stijl": {"muur": {"soort": "baksteen", "kleur": ["#6a4f43", "#7a5b4c"]}, "kozijn": ["#efeee8", "#3c4043"], "ramen": "frans", "balkon": {"soort": "loggia", "hek": "spijlen", "kleur": "#3c4043", "plek": "voor"}, "dakrand": "wit"}},
+    {"waar": {"buurt": ["De Bossche Pad"], "jaar": [1978, 1985], "type": ["rij", "hoek"]}, "stijl": {"muur": {"soort": "baksteen", "kleur": ["#8b6a5a"]}, "muur2": {"soort": "hout", "kleur": ["#6a513f"], "plek": "borstwering"}, "kozijn": ["#4a3a31", "#efeee8"], "dakrand": "donker", "ramen": "breed"}},
+    {"waar": {"buurt": ["De Bossche Pad"], "jaar": [1900, 1940]}, "stijl": {"muur": {"soort": "baksteen", "kleur": ["#7f4f3f"]}, "kozijn": ["#efeee8"], "draai": ["#24463a"], "ramen": "schuif", "extra": ["rollaag"]}}
+  ] }

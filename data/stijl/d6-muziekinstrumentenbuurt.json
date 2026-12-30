@@ -1,0 +1,22 @@
+{
+ "naam": "De Muziekinstrumentenbuurt",
+ "bronnen": ["wall colours and pattern of the fronts: 8 cm aerial photos 2021-2026 (PDOK, CC-BY), where walls that lean into view are compared with all walls in the same light","type and materials per neighbourhood: municipal design policy of 2011, read only"],
+ "regels": [
+  {"waar":{"buurt":["De Muziekinstrumentenbuurt"],"type":["rij","hoek","tweekap","vrijstaand","boven-beneden"],"jaar":[1965,1980]},"stijl":{"kozijn":["#f0eee7","#f0eee7","#ece6d6","#f0eee7","#4b5158"],"deur":["#2e3a45","#2f4a3e","#6b2b28","#40444a","#f0eee7","#7d5433","#27406b","#8a3a2c"],"draai":null,"muur":{"soort":"baksteen","kleur":["#c3aa8b","#bba282"]},"muur2":[{"soort":"paneel","kleur":["#e8e4d9","#d9d3c5"],"plek":["borstwering"]}],"ramen":"breed","dakrand":"wit","boeihoogte":0.5,"garage":["#5f6b70","#f0eee7","#7d5a41"],"schoorsteen":false,"voortuin":"heg"}},
+  {"waar":{"straat":["Saxofoon","Trombone","Klarinet","Fagot"],"dak":"schuin","jaar":[1965,1980]},"stijl":{"muur2":[{"soort":"paneel","kleur":["#dedfdb","#e6e4dc"],"plek":["tussen","borstwering"]}],"begane":["deur","raam-smal","raam-breed"],"boven":["raam","raam-breed"],"dak":{"soort":"pan"},"extra":["penant"],"luifel":"deur"}},
+  {"waar":{"straat":["Tamboerijn","Trompet"],"lagen":[3,3]},"stijl":{"begane":["garage","deur"],"boven":["strook"],"extra":["penant"]}},
+  {"waar":{"buurt":["De Muziekinstrumentenbuurt"],"type":["garage","schuur","bijgebouw"]},"stijl":{"muur":{"soort":"baksteen","kleur":["#c3aa8b","#bba282"]},"muur2":[],"dakrand":"wit","garage":["#5f6b70","#f0eee7","#7d5a41"]}},
+  {"waar":{"straat":["Fagot","Klarinet","Trompet","Tuba"]},"stijl":{"muur":{"soort":"baksteen","kleur":["#9c918d","#978a85"]}}},
+  {"waar":{"straat":["De Baken"],"jaar":[1977,1978]},"stijl":{"muur":{"soort":"baksteen","kleur":["#7e6659","#796052"]}}},
+  {"waar":{"straat":["Saxofoon"]},"stijl":{"muur":{"soort":"baksteen","kleur":["#b9b2ac","#b4aba4"]}}},
+  {"waar":{"straat":["Trombone"],"jaar":[1972,1972]},"stijl":{"muur":{"soort":"baksteen","kleur":["#b9b2ac","#b4aba4"]}}},
+  {"waar":{"straat":["Tamboerijn"]},"stijl":{"muur":{"soort":"baksteen","kleur":["#e1b195","#dbaa8d"]}}},
+  {"waar":{"straat":["De Baken"],"jaar":[1975,1975]},"stijl":{"muur":{"soort":"baksteen","kleur":["#9b7867","#96725f"]}}},
+  {"waar":{"straat":["Trombone"],"jaar":[1982,1982]},"stijl":{"muur":{"soort":"baksteen","kleur":["#9b7867","#96725f"]}}},
+  {"waar":{"straat":["Mandoline","Piano","Piccolo"]},"stijl":{"muur":{"soort":"baksteen","kleur":["#d4c2ac","#cebba4"]}}},
+  {"waar":{"buurt":["De Muziekinstrumentenbuurt"],"straat":["Het Wielsem"]},"stijl":{"muur":{"soort":"baksteen","kleur":["#d4c2ac","#cebba4"]}}},
+  {"waar":{"straat":["Cello","Harp"]},"stijl":{"muur":{"soort":"baksteen","kleur":["#ccb39e","#c7ab96"]}}},
+  {"waar":{"straat":["De Baken"],"jaar":[1974,1974]},"stijl":{"muur":{"soort":"baksteen","kleur":["#b6977e","#b09077"]}}},
+  {"waar":{"straat":["De Baken"],"type":["vrijstaand","tweekap"]},"stijl":{"muur":{"soort":"baksteen","kleur":["#a5765c","#9c6e55","#b48a6c"]},"muur2":[],"kozijn":["#f0eee7","#5b4334","#ece6d6"],"dak":{"soort":"pan"},"ramen":"breed","schoorsteen":true,"garage":["#5b4334","#f0eee7"],"voortuin":"heg"}}
+ ]
+}

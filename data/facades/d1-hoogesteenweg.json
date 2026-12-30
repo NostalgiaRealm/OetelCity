@@ -1,0 +1,6 @@
+{
+ "0796100000259468": {"wall": "plaster", "col": "#ecd48c", "bays": 3, "floors": 4, "hs": [1.3, 1.0, 1.1, 0.8], "win": "t", "top": "cornice", "gf": "shop", "gcol": "#4a3a2a", "note": "yellow front"},
+ "0796100000227028": {"wall": "plaster", "col": "#efeee9", "bays": 2, "floors": 4, "hs": [1.3, 1.0, 1.0, 0.9], "win": "t", "head": "seg", "top": "cornice", "gf": "shop", "gcol": "#1e2020"},
+ "0796100000208530": {"wall": "brick", "col": "#7a5848", "trim": "#e6dfd0", "bays": 3, "floors": 3, "hs": [1.3, 1.0, 0.9], "win": "t", "top": "cornice", "gf": "shopold", "gcol": "#3c2c24"},
+ "0796100000256764": {"wall": "plaster", "col": "#f0efeb", "bays": 2, "floors": 2, "hs": [1.3, 1.0], "win": "t", "orn": ["bands"], "top": "parapet", "gf": "shop", "gcol": "#3a3c3c"}
+}

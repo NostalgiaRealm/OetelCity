@@ -1,0 +1,31 @@
+{
+ "naam": "Maasstroom",
+ "bronnen": ["wall colours: measured on the 8 cm aerial photos 2021-2026 (PDOK, CC-BY), where walls that lean into view are compared with all walls in the same light, and set right on 14 houses known from photographs","sales brochures of house agents, only looked at"],
+ "regels": [
+  {"waar":{"buurt":["Maasstroom"],"type":["rij","hoek","tweekap","vrijstaand","boven-beneden"],"jaar":[1975,2002]},"stijl":{"kozijn":["#f0eee7","#f0eee7","#f0eee7","#ece6d6","#f0eee7","#4b5158"],"deur":["#2e3a45","#2f4a3e","#27406b","#6b2b28","#40444a","#f0eee7","#7d5433","#35383c"],"garage":["#f0eee7","#e4e1d8","#dcd8cc","#4b5158"],"dakrand":"wit","muur2":[],"draai":null,"dakkapel":{"voor":0.12,"achter":0.4,"kleur":"#f0eee7"},"voortuin":"tegels"}},
+  {"waar":{"buurt":["Maasstroom"],"type":["portiek","galerij","appartementen","toren"],"jaar":[1975,2002]},"stijl":{"kozijn":["#f0eee7"],"draai":null,"deur":["#35506e","#40444a","#f0eee7"],"dakrand":"wit"}},
+  {"waar":{"straat":["Combinatiepolder","Gaasterland"]},"stijl":{"muur":{"soort":"baksteen","kleur":["#b59484","#b08d7d"]}}},
+  {"waar":{"buurt":["Maasstroom"],"straat":["Landstrekenlaan"]},"stijl":{"muur":{"soort":"baksteen","kleur":["#b59484","#b08d7d"]}}},
+  {"waar":{"straat":["Blokpolder","Harmoniepolder","Schieland","Weidepolder"]},"stijl":{"muur":{"soort":"baksteen","kleur":["#ae8673","#a87f6b"]}}},
+  {"waar":{"buurt":["Maasstroom"],"straat":["Fleringen"]},"stijl":{"muur":{"soort":"baksteen","kleur":["#ae8673","#a87f6b"]}}},
+  {"waar":{"straat":["Lemsterland"],"jaar":[1982,1982]},"stijl":{"muur":{"soort":"baksteen","kleur":["#ae8673","#a87f6b"]}}},
+  {"waar":{"straat":["Salland"],"jaar":[1981,1982]},"stijl":{"muur":{"soort":"baksteen","kleur":["#ae8673","#a87f6b"]}}},
+  {"waar":{"straat":["Haskerland"]},"stijl":{"muur":{"soort":"baksteen","kleur":["#d3a994","#cda28c"]}}},
+  {"waar":{"buurt":["Maasstroom"],"straat":["Eemland"]},"stijl":{"muur":{"soort":"baksteen","kleur":["#d3a994","#cda28c"]}}},
+  {"waar":{"straat":["Eendrachtspolder","Goedenaardspolder"]},"stijl":{"muur":{"soort":"baksteen","kleur":["#7d6a63","#78635c"]}}},
+  {"waar":{"straat":["Gooiland"],"jaar":[1983,1983]},"stijl":{"muur":{"soort":"baksteen","kleur":["#7d6a63","#78635c"]}}},
+  {"waar":{"straat":["Bollenveld","Kennemerland","Polderwaard"]},"stijl":{"muur":{"soort":"baksteen","kleur":["#8e776b","#887064"]}}},
+  {"waar":{"buurt":["Maasstroom"],"straat":["Sluisweg"],"jaar":[1988,2002]},"stijl":{"muur":{"soort":"baksteen","kleur":["#90847b","#8b7d74"]}}},
+  {"waar":{"buurt":["Maasstroom"],"straat":["Hengmeng"]},"stijl":{"muur":{"soort":"baksteen","kleur":["#a9745d","#a36d56"]}}},
+  {"waar":{"buurt":["Maasstroom"],"straat":["Sluisweg"],"jaar":[1950,1951]},"stijl":{"muur":{"soort":"baksteen","kleur":["#a9745d","#a36d56"]}}},
+  {"waar":{"straat":["Binnenpolder","Delfland","Jufvrouwenpolder","Prikpolder"]},"stijl":{"muur":{"soort":"baksteen","kleur":["#906e60","#8a6759"]}}},
+  {"waar":{"buurt":["Maasstroom"],"straat":["Sluisweg"],"jaar":[1983,1983]},"stijl":{"muur":{"soort":"baksteen","kleur":["#906e60","#8a6759"]}}},
+  {"waar":{"straat":["Gooiland"],"jaar":[1981,1982]},"stijl":{"muur":{"soort":"baksteen","kleur":["#a28374","#9d7c6d"]}}},
+  {"waar":{"straat":["Hooipolder"]},"stijl":{"muur":{"soort":"baksteen","kleur":["#73614b","#6e5b44"]}}},
+  {"waar":{"straat":["Lemsterland"],"jaar":[1983,1983]},"stijl":{"muur":{"soort":"baksteen","kleur":["#816459","#7c5e52"]}}},
+  {"waar":{"buurt":["Maasstroom"],"straat":["Huigepolder"]},"stijl":{"muur":{"soort":"baksteen","kleur":["#816459","#7c5e52"]}}},
+  {"waar":{"straat":["Salland"],"jaar":[1983,1983]},"stijl":{"muur":{"soort":"baksteen","kleur":["#ac988f","#a79188"]}}},
+  {"waar":{"straat":["Blokpolder","Combinatiepolder","Eendrachtspolder","Harmoniepolder","Polderwaard"],"type":["rij","hoek"]},"stijl":{"kozijn":["#f0eee7"],"deur":["#33403f","#3a4048","#2f3a45","#4b5158"],"begane":["raam-breed","deur"],"boven":["raam","raam-smal"],"spiegel":true,"luifel":"doorlopend","muur2":[{"soort":"paneel","kleur":["#f0eee7"],"plek":["tussen"]}],"voortuin":"tegels"}},
+  {"waar":{"straat":["Blokpolder"]},"stijl":{"muur":{"soort":"baksteen","kleur":["#b18b7c","#aa8475"]}}}
+ ]
+}

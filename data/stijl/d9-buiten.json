@@ -1,0 +1,7 @@
+{ "naam": "Business park De Vutter, Henriettewaard and the dikes", "bronnen": ["Commons photographs of De Bloemendaal and De Beemd (February 2021)", "aerial 2026", "halls: usual colours of 1975-1990, not seen one by one"],
+  "regels": [
+    {"waar": {"buurt": ["De Vutter"], "type": ["hal", "kantoor"]}, "stijl": {"muur": {"soort": "damwand", "kleur": ["#b9bcbc", "#a8adb0", "#d3d2cc", "#6d7880"]}, "muur2": {"soort": "baksteen", "kleur": ["#7c5a48", "#8f6a55"], "plek": "plint"}, "kozijn": ["#efece4", "#3b4a5a"], "dakrand": "donker"}},
+    {"waar": {"buurt": ["De Vutter"], "type": ["hal"]}, "kans": 0.35, "stijl": {"muur": {"soort": "baksteen", "kleur": ["#80604e", "#8c6a55"]}, "kozijn": ["#efece4", "#4b3a2e"], "dakrand": "donker"}},
+    {"waar": {"buurt": ["De Vutter"], "type": ["huis"]}, "stijl": {"muur": {"soort": "baksteen", "kleur": ["#7c5a48", "#8a6650"]}, "kozijn": ["#efe9dc", "#54402f"], "deur": ["#6d4a2c", "#2f4a3c"], "voortuin": "heg"}},
+    {"waar": {"buurt": ["Henriettewaard"], "jaar": [1850, 1968], "type": ["huis", "boerderij"]}, "stijl": {"muur": {"soort": "baksteen", "kleur": ["#83594a", "#8b6450"]}, "dak": {"soort": "pan", "kleur": ["#8a4d39", "#5a4a44"]}, "kozijn": ["#f0ede3"], "deur": ["#22382f", "#23272b"], "extra": ["rollaag"], "schoorsteen": true, "voortuin": "heg"}}
+  ] }

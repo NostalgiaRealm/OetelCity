@@ -1,0 +1,26 @@
+{
+ "naam": "De Reit",
+ "bronnen": ["wall colours and pattern of the fronts: 8 cm aerial photos 2021-2026 (PDOK, CC-BY), where walls that lean into view are compared with all walls in the same light","type and materials per neighbourhood: municipal design policy of 2011, read only"],
+ "regels": [
+  {"waar":{"buurt":["De Reit"],"type":["rij","hoek","tweekap","vrijstaand","boven-beneden"],"jaar":[1975,1984]},"stijl":{"kozijn":["#f0eee7","#f0eee7","#5b4334","#ece6d6"],"deur":["#2e3a45","#2f4a3e","#6b2b28","#40444a","#f0eee7","#7d5433","#27406b","#8a3a2c"],"draai":null,"muur":{"soort":"baksteen","kleur":["#84604f","#7b5848","#8d6755"]},"muur2":[{"soort":"schroot","kleur":["#5b4334","#ece8dd","#4c4a46"],"plek":["topgevel","borstwering"]}],"ramen":"breed","dakrand":"wit","overstek":0.3,"garage":["#5b4334","#f0eee7","#4a3a30","#2f4a3e"],"dak":{"soort":"pan"},"dakkapel":{"voor":0.15,"achter":0.4,"kleur":"#f0eee7"},"schoorsteen":true,"voortuin":"heg"}},
+  {"waar":{"buurt":["De Reit"],"type":["rij","hoek","boven-beneden"],"jaar":[1975,1984]},"stijl":{"begane":["berging","deur","keukenraam"],"boven":["raam","raam"],"extra":["neggekant"],"luifel":"afdak","spiegel":true}},
+  {"waar":{"buurt":["De Reit"],"type":["garage","schuur","bijgebouw"]},"stijl":{"muur":{"soort":"baksteen","kleur":["#84604f","#7b5848","#8d6755"]},"muur2":[],"dakrand":"wit","garage":["#5b4334","#f0eee7","#4a3a30","#2f4a3e"]}},
+  {"waar":{"straat":["Derde Reit","Negende Reit","Zevende Reit"]},"stijl":{"muur":{"soort":"baksteen","kleur":["#a07668","#9b7061"]}}},
+  {"waar":{"straat":["Eerste Reitse Dreef"]},"stijl":{"muur":{"soort":"baksteen","kleur":["#ae8e80","#a88779"]}}},
+  {"waar":{"straat":["Achtste Reit","Tweede Reitse Dreef"]},"stijl":{"muur":{"soort":"baksteen","kleur":["#806862","#7b615b"]}}},
+  {"waar":{"straat":["Eerste Reit"],"jaar":[1977,1978]},"stijl":{"muur":{"soort":"baksteen","kleur":["#806862","#7b615b"]}}},
+  {"waar":{"straat":["Zesde Reit"]},"stijl":{"muur":{"soort":"baksteen","kleur":["#b57e70","#af7769"]}}},
+  {"waar":{"straat":["de Diepte"]},"stijl":{"muur":{"soort":"baksteen","kleur":["#dbbcab","#d5b5a3"]}}},
+  {"waar":{"buurt":["De Reit"],"straat":["Ploossche Hof"],"jaar":[1984,2006]},"stijl":{"muur":{"soort":"baksteen","kleur":["#dbbcab","#d5b5a3"]}}},
+  {"waar":{"straat":["Vijfde Reit"]},"stijl":{"muur":{"soort":"baksteen","kleur":["#bea49e","#b89d96"]}}},
+  {"waar":{"straat":["Tweede Reit"]},"stijl":{"muur":{"soort":"baksteen","kleur":["#997971","#94726a"]}}},
+  {"waar":{"buurt":["De Reit"],"straat":["Bruistensingel"]},"stijl":{"muur":{"soort":"baksteen","kleur":["#988d87","#93867f"]}}},
+  {"waar":{"straat":["Manis Krijgsmanhof"]},"stijl":{"muur":{"soort":"baksteen","kleur":["#e2cabd","#dcc3b6"]}}},
+  {"waar":{"straat":["Eerste Reit"],"jaar":[2002,2002]},"stijl":{"muur":{"soort":"baksteen","kleur":["#d7cccb","#d2c5c3"]}}},
+  {"waar":{"straat":["Vierde Reit"]},"stijl":{"muur":{"soort":"baksteen","kleur":["#95655f","#8f5e58"]}}},
+  {"waar":{"buurt":["De Reit"],"straat":["Ploossche Hof"],"jaar":[1977,1977]},"stijl":{"muur":{"soort":"baksteen","kleur":["#95655f","#8f5e58"]}}},
+  {"waar":{"straat":["Achtste Reit","Negende Reit"],"lagen":[3,3]},"stijl":{"dak":{"soort":"pan"}}},
+  {"waar":{"buurt":["De Reit"],"jaar":[2002,2004]},"stijl":{"muur":{"soort":"pleister","kleur":["#ece8de"]},"muur2":[],"kozijn":["#4b5158"],"dakrand":"zink"}},
+  {"waar":{"pand":["0796100000239164"]},"stijl":{"muur":{"soort":"baksteen","kleur":["#9c5f4c","#94584a"]},"muur2":[{"soort":"pleister","kleur":["#e6e0d3"],"plek":["top"]}],"kozijn":["#4b5158"],"balkon":{"soort":"balkon","hek":"glas","kleur":"#a9b3b6","plek":"beide"},"dakrand":"zink"}}
+ ]
+}

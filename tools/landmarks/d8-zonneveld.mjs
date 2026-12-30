@@ -1,0 +1,14 @@
+// Solar field beside the Autotron: 15 long tables of panels. Measured on the aerial photo of 2026: place, direction (20.6 degrees north of east), pitch (12.7 m) and depth of the tables (10.4 m), both ends.
+// Estimated: the height (0.8 m at the south side, 2.8 m at the north side), from the length of the shadow; the laser data is older than the field.
+import { L, staaf } from './d8-kit.mjs';
+const A = 20.6 * Math.PI / 180, U = [Math.cos(A), Math.sin(A)], V = [Math.sin(A), -Math.cos(A)], O = [7606, 2184], P = (u, d) => [O[0] + U[0] * u + V[0] * d, O[1] + U[1] * u + V[1] * d]; // u along the rows to the east, d to the south; y = north
+const RIJ = [-.2, 12.5, 25.2, 38, 50.8, 63.7, 76.4, 90.6, 103.3, 116.1, 129, 141.9, 154.6, 167.4, 180.2], links = (d) => d < 5 ? 0 : -25 + .15 * (d - 9.8), rechts = (d) => 268 + .222 * d, DIEP = 10.4, ZN = 2.8, ZZ = .8;
+const veld = (u0, u1, r0, r1) => (M, api) => {
+  for (let r = r0; r < r1; r++) { const d = RIJ[r], a = Math.max(u0, links(d + 5)), b = Math.min(u1, rechts(d + 5)); if (b - a < 4) continue; const n = Math.max(1, Math.round((b - a) / (api.far ? 60 : 28)));
+    for (let k = 0; k < n; k++) { const a0 = a + (b - a) * k / n, a1 = a + (b - a) * (k + 1) / n, q = [P(a0, d + DIEP), P(a1, d + DIEP), P(a1, d), P(a0, d)], h = q.map((p) => api.H(...p)), z = [h[0] + ZZ, h[1] + ZZ, h[2] + ZN, h[3] + ZN], c = Math.round((a1 - a0) / 1.1);
+      M.poly(q.map((p, i) => [...p, z[i]]), [[0, 0], [c, 0], [c, 6], [0, 6]], L.ZONPANEEL, [46, 54, 70], {}); if (api.far) continue;
+      M.poly([3, 2, 1, 0].map((i) => [...q[i], z[i] - .05]), [[0, 0], [c, 0], [c, 6], [0, 6]], L.PLAIN, [120, 124, 128], { shade: .6 }); for (const [i, j] of [[0, 1], [2, 3], [1, 2], [3, 0]]) if (i !== 1 && i !== 3 || i === 1 && k === n - 1 && b < u1 - .01 || i === 3 && k === 0 && a > u0 + .01) M.poly([[...q[i], z[i] - .12], [...q[j], z[j] - .12], [...q[j], z[j]], [...q[i], z[i]]], [[0, 0], [1, 0], [1, 1], [0, 1]], L.PLAIN, [150, 154, 156], { shade: .85 });
+      for (const [f, zz] of [[.14, ZN - .3], [.82, ZZ + .3]]) for (const t of [.15, .5, .85]) { const p = P(a0 + (a1 - a0) * t, d + DIEP * f), g = api.H(...p); staaf(M, [...p, g - .2], [...p, g + zz], .06, [150, 154, 156], { n: 3 }); } } }
+};
+const deel = []; for (const [i, [u0, u1]] of [[-30, 90], [90, 200], [200, 320]].entries()) for (const [j, [r0, r1]] of [[0, 7], [7, 15]].entries()) deel.push({ id: `d8-zonneveld-${i}${j}`, naam: 'Zonneveld', soort: 'gebouw', at: P((Math.max(u0, -25) + Math.min(u1, 311)) / 2, (RIJ[r0] + RIJ[r1 - 1] + DIEP) / 2), far: 'both', geenGroen: [[P(Math.max(u0 - 22, links(RIJ[r0] + 5) - 10 - (r0 && 12)), RIJ[r0] - 5), P(Math.min(u1, rechts(RIJ[r0] + 5) + 4), RIJ[r0] - 5), P(Math.min(u1, rechts(RIJ[r1 - 1] + 5) + 4), RIJ[r1 - 1] + DIEP + 4), P(Math.max(u0 - 22, links(RIJ[r1 - 1] + 5) - 22), RIJ[r1 - 1] + DIEP + 4)]], build: veld(u0, u1, r0, r1) }); // no trees: those in the laser data stood there before the field
+export default deel;

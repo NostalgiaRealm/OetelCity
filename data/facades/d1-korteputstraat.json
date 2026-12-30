@@ -1,0 +1,6 @@
+{
+ "0796100000260701": {"wall": "brick", "col": "#7a5444", "trim": "#ddd6c6", "bays": 2, "floors": 2, "hs": [1.4, 0.8], "win": "t", "head": "round", "top": "cornice", "gf": "arch", "gcol": "#3a3a34", "note": "zw"},
+ "0796100000232782": {"wall": "brick", "col": "#6f4e40", "trim": "#e2dccc", "bays": 3, "floors": 3, "hs": [1.2, 1.1, 0.9], "win": "t", "top": "cornice", "gf": "shopold", "gcol": "#e0d9c4", "note": "zw"},
+ "0796100000213235": {"wall": "brick", "col": "#7c5747", "trim": "#e0d9c8", "bays": 3, "floors": 2, "hs": [1.2, 1.0], "win": "sash", "orn": ["shutters"], "shut": "#34453c", "top": "step", "gwin": [1], "gf": "house", "door": 1, "dcol": "#2e3a34", "note": "zw"},
+ "0796100000268875": {"wall": "brick", "col": "#6e4c3f", "trim": "#e2dccc", "bays": 2, "floors": 3, "hs": [1.2, 1.1, 0.9], "win": "t", "top": "cornice", "gf": "shopold", "gcol": "#2e3a36", "note": "zw"}
+}

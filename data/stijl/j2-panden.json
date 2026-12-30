@@ -1,0 +1,9 @@
+{ "naam": "New buildings of part J2", "bronnen": ["aerial photo of 2026 (roofs, and the walls that the lean of the photo shows)", "the windows are assumed"],
+  "regels": [
+    { "waar": { "pand": ["0796100001047336"] }, "stijl": { "muur": { "soort": "paneel", "kleur": ["#e4e2dc"] }, "kozijn": ["#3a3c3e"], "ramen": "strook", "dakrand": "wit", "travee": 5.3 } },
+    { "waar": { "pand": ["0796100001046981"] }, "stijl": { "muur": { "soort": "sandwich", "kleur": ["#a8a49a"] }, "muur2": { "soort": "schroot", "kleur": ["#6b5646"], "plek": "kantoor" }, "kozijn": ["#33363a"], "dak": { "soort": "bitumen", "kleur": ["#dcdcd8"] }, "dakrand": "zink" } },
+    { "waar": { "pand": ["0796100000857048"] }, "stijl": { "muur": { "soort": "sandwich", "kleur": ["#e2e2de"] }, "kozijn": ["#33363a"], "dak": { "soort": "bitumen", "kleur": ["#e8e8e6"] }, "dakrand": "wit" } },
+    { "waar": { "pand": ["0796100001055554"] }, "stijl": { "muur": { "soort": "sandwich", "kleur": ["#55585c"] }, "muur2": { "soort": "paneel", "kleur": ["#8e8a84"], "plek": "kantoor" }, "kozijn": ["#2e3134"], "dak": { "soort": "bitumen", "kleur": ["#57534f"] }, "dakrand": "donker" } },
+    { "waar": { "pand": ["0263100000022526"] }, "stijl": { "muur": { "soort": "baksteen", "kleur": ["#8d6353"], "voeg": "licht" }, "kozijn": ["#4a4c4e"], "dak": { "soort": "grind", "kleur": ["#c3b59f"] }, "dakrand": "beton", "ramen": "breed", "balkon": { "soort": "loggia", "hek": "spijlen", "kleur": "#55585a", "plek": "voor" }, "extra": ["rollaag"] } },
+    { "waar": { "pand": ["0865100000121142", "0865100000121143", "0865100000121141"] }, "stijl": { "muur": { "soort": "baksteen", "kleur": ["#7f4c3d"], "voeg": "licht" }, "kozijn": ["#3c3e40"], "dak": { "soort": "bitumen", "kleur": ["#5c5a58"] }, "dakrand": "steen", "ramen": "staand", "balkon": { "soort": "loggia", "hek": "spijlen", "kleur": "#3c3e40", "plek": "beide" }, "extra": ["rollaag"] } }
+  ] }

@@ -1,0 +1,6 @@
+{ "naam": "Centrum De Groote Wielen and De Stek", "bronnen": ["pictures of the developer of Het Frontier and De Vesting","pictures of the wooden houses of De Stek (first phase, 2024)"],
+  "regels": [
+    {"waar":{"buurt":["Centrum De Groote Wielen"],"type":["huis","flat","boven-beneden","winkel"]},"stijl":{"muur":{"soort":"baksteen","kleur":["#a35b43","#97503c"]},"dak":{"soort":"bitumen"},"kozijn":["#3b3c3e"],"deur":["#3b3c3e","#6c5340"],"ramen":"frans","dakrand":"donker","extra":["siermetselwerk"],"voortuin":"muurtje"}},
+    {"waar":{"buurt":["De Stek"]},"stijl":{"muur":{"soort":"schroot","kleur":["#2f3236","#a7845c","#34383c","#b08c62"]},"dak":{"soort":"metaal","kleur":["#43474b","#55595c"]},"kozijn":["#3a3d41","#e9e8e2"],"deur":["#2c2f33","#34383c"],"ramen":"vierkant","begane":["raam-frans","deur"],"dakrand":"zink","luifel":"geen","schoorsteen":false,"voortuin":"gras"}},
+    {"waar":{"buurt":["De Stek"]},"kans":0.5,"stijl":{"muur":{"soort":"schroot","kleur":["#2f3236"]},"muur2":{"soort":"hout","kleur":["#ab875d","#b7946a"],"plek":"boven"}}}
+  ] }

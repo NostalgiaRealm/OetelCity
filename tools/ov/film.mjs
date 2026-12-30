@@ -1,0 +1,22 @@
+// Films buses and trains: one sheet of pictures, some seconds apart, at a moment of the timetable. Uses a browser slot; shows the tiles you baked (tools/stad/kijk.mjs --bak), or a city of stad.mjs with --stad=<version>.
+//   node tools/ov/film.mjs --tijd=2027-01-11T08:14:20 [--stap=4] [--n=9] [--tempo=1] [--kwaliteit=medium] [--maat=640x360] [--blad=name] [--js=expression] "x,z>x2,z2,h[,pitch]" [more views: n pictures each]
+//   "@4,1;x,z;angle,distance,height"   follows the first (1) vehicle of line 4 near x,z; angle in degrees from its heading (180 = from behind)
+//   --js is evaluated in the page after every picture (w = the vehicle that is followed, ov, engine) and printed
+import path from 'node:path';
+import fs from 'node:fs';
+import { slot } from '../stad/slot.mjs';
+import { build, serve, sheet, KIJK } from '../stad/site.mjs';
+const a = process.argv.slice(2), opt = (k, d) => a.find((v) => v.startsWith(`--${k}=`))?.slice(k.length + 3) ?? d, views = a.filter((v) => !v.startsWith('--')), [vw, vh] = opt('maat', '640x360').split('x').map(Number), n = +opt('n', 9), stap = +opt('stap', 4), pics = [], seen = new Set();
+const back = await slot('kijk'); build(); const srv = await serve(), { launch } = await import('../lib/browser.mjs'), b = await launch(); fs.mkdirSync(KIJK, { recursive: true });
+try {
+  await Promise.all(views.map(async (v, k) => {
+    const p = await b.newPage({ viewport: { width: vw, height: vh } }), F = v[0] === '@' ? v.slice(1).split(';') : null; p.on('pageerror', (e) => { if (!seen.has(e.message)) { seen.add(e.message); console.log('PAGE ERROR', e.message, (e.stack ?? '').split('\n')[1] ?? ''); } }); p.on('console', (m) => { const t = m.text().slice(0, 300); if (['error', 'warning'].includes(m.type()) && !/GL Driver|GPU stall|favicon|namen.ocb/.test(t) && !seen.has(t)) { seen.add(t); console.log(m.type(), t); } });
+    let x, z, h = 1.7, yaw = 0, pitch = -4, follow = null; if (F) { const [line, nr = 1] = F[0].split(','); [x, z] = F[1].split(',').map(Number); const [hoek = 215, ver = 16, op = 4] = (F[2] ?? '').split(',').filter(Boolean).map(Number); follow = { line, nr: +nr, hoek, ver, op }; } else { const [A, B] = v.split('>'); [x, z] = A.split(',').map(Number); const q = B.split(',').map(Number); h = q[2] ?? 1.7; pitch = q[3] ?? -4; yaw = Math.atan2(x - q[0], z - q[1]) * 180 / Math.PI; }
+    await p.goto(`${srv.url}?fly&debug${opt('stad') ? `&stad=${opt('stad')}` : ''}&quality=${opt('kwaliteit', 'medium')}&scale=fixed&tijd=${opt('tijd', '2027-01-11T08:15')}&view=${x},${h},${z},${yaw},${pitch}`); await p.waitForFunction(() => window.engine?.frames > 5 && engine.world.settled() && engine.world.ov?.D, null, { timeout: 90000 });
+    await p.evaluate(([t, tempo, f, x, z]) => { const ov = engine.world.ov; ov.klok.zet(t); if (tempo !== 1) ov.klok.tempo = tempo; if (!f) return; const cam = engine.modules.find((m) => m.name === 'flycam'); engine.world.setFocus(x, z);
+      cam.update = () => { let w = window.w; if (!w || w.weg) w = window.w = [...ov.wagens.values()].filter((q) => q.rec.line === f.line && q.model).sort((p, q) => Math.hypot(p.mx - x, p.mz - z) - Math.hypot(q.mx - x, q.mz - z))[f.nr - 1]; if (!w) return; const g = w.h + f.hoek * Math.PI / 180, c = engine.camera, k = f.ver + (w.trein ? 0 : 0); const tx = w.trein ? w.x : w.mx, tz = w.trein ? w.z : w.mz; c.position.set(tx + Math.sin(g) * k, w.y + f.op, tz - Math.cos(g) * k); c.lookAt(tx, w.y + 1.4, tz); engine.world.setFocus(tx, tz); }; }, [opt('tijd', '2027-01-11T08:15'), +opt('tempo', 1), follow, x, z]);
+    await p.waitForTimeout(+opt('wacht', 2) * 1000);
+    for (let i = 0; i < n; i++) { const f = path.join(KIJK, `film-${process.pid}-${k}-${i}.png`), t = await p.evaluate(() => engine.world.ov.klok.tijd() + ':' + String(Math.floor(engine.world.ov.klok.delen().sec)).padStart(2, '0')); await p.screenshot({ path: f }); pics.push({ file: f, label: `${t}  ${v.slice(0, 40)}`, o: k * 1000 + i }); if (opt('js')) console.log(t, JSON.stringify(await p.evaluate((c) => new Function('w', 'ov', 'engine', `return (${c})`)(window.w, engine.world.ov, engine), opt('js')))); if (i < n - 1) await p.waitForTimeout(stap * 1000); }
+  }));
+} catch (e) { console.log('FAILED', e.message.split('\n')[0]); }
+await b.close(); srv.close(); back(); if (pics.length) { pics.sort((p, q) => p.o - q.o); const f = path.join(KIJK, `${opt('blad', 'film')}.jpg`); await sheet(pics, f, vw, vh); console.log('sheet', f); for (const p of pics) fs.rmSync(p.file, { force: true }); } process.exit(0);

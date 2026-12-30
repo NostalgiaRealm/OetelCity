@@ -1,0 +1,31 @@
+// Four villas of 1930 in the Baselaarsstraat (numbers 4, 6, 8 and 10; listed as one national monument, 522441): a tall flat brick front under a far overhanging lean-to roof, with a low sloping wing on both sides.
+// Measured: outline, roof slope and wings (3D model). From the photos of the monument on Wikimedia Commons: every opening of the front, the steel windows with their white blind boxes, the balcony,
+// the wooden front door, the arched gate in the right wing, the white roof edge, the small ceramic piece above the balcony. Invented: the backs.
+import { L, shell, slab, los, hypot, max, min } from './d7-kit.mjs';
+const STEEN = [124, 88, 78], WIT = [234, 232, 224], STAAL = [58, 102, 104], RUIT = [112, 146, 166], N0 = [[0, 0], [0, 0], [0, 0], [0, 0]], E = [[.3, .3], [.7, .3], [.7, .7], [.3, .7]];
+const q = (M, pl, u0, u1, z0, z1, d, c, la = L.PLAIN, uv = N0) => los(M, [pl.P(u0, z0, d), pl.P(u1, z0, d), pl.P(u1, z1, d), pl.P(u0, z1, d)], uv, la, c);
+/** Steel window: glass, a thin frame, bars at these fractions, and the white box of the roller blind above it. */
+const raam = (M, u, z, w, h, kol, rij, rol = true) => ({ u, z, w, h, d: .13, p: L.PLAIN, pc: [36, 48, 54], sill: [62, 64, 64], over(pl) {
+  const a = u - w / 2, b = u + w / 2, t = .03, d = -.09; q(M, pl, a, b, z, z + h, -.12, RUIT, L.WIN_ONE, E); for (const [x0, x1, y0, y1] of [[a, a + .07, z, z + h], [b - .07, b, z, z + h], [a, b, z, z + .07], [a, b, z + h - .07, z + h], ...kol.map((f) => [a + w * f - t, a + w * f + t, z, z + h]), ...rij.map((f) => [a, b, z + h * f - t, z + h * f + t])]) q(M, pl, x0, x1, y0, y1, d, STAAL);
+  if (rol) slab(M, pl, a - .1, b + .1, z + h + .01, z + h + .2, .15, WIT); } });
+const deur = (M, u, z) => ({ u, z, w: 1.05, h: 2.15, d: .2, p: L.PLAIN, pc: [174, 108, 54], over(pl) { q(M, pl, u - .36, u + .36, z + 1.25, z + 1.85, -.18, [52, 44, 36]); for (const f of [-.18, 0, .18]) q(M, pl, u + f - .02, u + f + .02, z + 1.25, z + 1.85, -.17, [174, 108, 54]); q(M, pl, u - .36, u + .36, z + 1.53, z + 1.57, -.17, [174, 108, 54]); q(M, pl, u + .4, u + .45, z + .95, z + 1.15, -.15, [210, 206, 196]); slab(M, pl, u - .8, u + .8, z - .16, z, .6, [150, 146, 140]); } });
+function build(M, api) {
+  const b = api.b, g = b.ground, dak = b.f22.filter((f) => f.roof).reduce((s, f) => max(...f.rings[0].map((p) => p[2])) > max(...s.rings[0].map((p) => p[2])) ? f : s), R = dak.rings[0], top = max(...R.map((p) => p[2]));
+  let t = null; R.forEach((a, i) => { const c = R[(i + 1) % R.length], l = hypot(c[0] - a[0], c[1] - a[1]); if (min(a[2], c[2]) > top - .4 && l > (t?.l ?? 3)) t = { l, x: (c[0] - a[0]) / l, y: (c[1] - a[1]) / l }; }); if (!t) return;
+  const n0 = [t.y, -t.x], U = R.map((p) => p[0] * t.x + p[1] * t.y), V = R.map((p) => p[0] * n0[0] + p[1] * n0[1]), u0 = min(...U), u1 = max(...U), v0 = min(...V), v1 = max(...V), laag = min(...R.map((p) => p[2])), helling = (top - laag) / (v1 - v0);
+  shell(M, api, { walls: () => [L.BRICK, STEEN], roofs: (n, f, h) => h > g + 8 ? null : [L.FLATROOF, [146, 143, 138]], holes: (i) => {
+    const l = hypot(i.n[0], i.n[1]), kant = (i.n[0] * n0[0] + i.n[1] * n0[1]) / l, o = u0 - (i.A[0] * t.x + i.A[1] * t.y), B = u1 - u0; if (i.W < 9) return kant < .97 || i.W < 2 ? [] : o > 1 ? [raam(M, i.W - 1.55, g + .65, 1.45, 1.6, [.5], [.5])] : o < -B + 1 ? [{ u: 1.05, z: g + .05, w: .85, h: 1.85, k: 'seg', r: .3, d: .15, p: L.BOARDS, pc: [168, 160, 146] }] : []; // the wings: a window on the left, the garden gate on the right
+    if (kant > .97) return [raam(M, o + 1.8, g + .65, 2.7, 1.75, [.24, .76], [.7]), raam(M, o + 5.85, g + .65, 2.7, 1.75, [.24, .76], [.7]), deur(M, o + 9.2, g + .12), raam(M, o + 12.2, g + .65, 1.65, 1.6, [.33, .67], [.5]),
+      raam(M, o + 1.95, g + 4.2, 1.85, 1.45, [.25, .75], [.33, .67]), raam(M, o + 5.85, g + 4.2, 1.85, 1.45, [.25, .75], [.33, .67]), raam(M, o + 9.3, g + 3.42, 1.9, 2.25, [.3, .7], [.45, .75]), raam(M, o + 12.25, g + 4.2, .8, 1.4, [.5], [.33, .67], false),
+      ...[1.5, 3.65, 5.8, 7.95, 10.1, 12.25].map((u) => raam(M, o + u, g + 7.45, .78, .8, [.5], [.5], false))];
+    if (kant < -.97) { const m = i.W, r = [.18, .5, .82]; return [...r.map((f, k) => raam(M, m * f, g + (k === 1 ? .15 : .7), k === 1 ? 1.8 : 1.9, k === 1 ? 2.3 : 1.7, [.5], [.7], false)), ...r.map((f) => raam(M, m * f, g + 4.1, 1.5, 1.4, [.33, .67], [.5], false))]; } return []; } });
+  // lean-to roof: a slab that sticks out .95 m in front and .45 m at the sides, white edge, dark boards below
+  const P = (u, v, dz = 0) => [u * t.x + v * n0[0], u * t.y + v * n0[1], top + (v - v1) * helling + .12 + dz], rand = [P(u0 - .45, v1 + .95), P(u1 + .45, v1 + .95), P(u1 + .45, v0 - .2), P(u0 - .45, v0 - .2)], onder = rand.map((p) => [p[0], p[1], p[2] - .24]);
+  M.poly(rand, rand.map((p) => [p[0] / 3, p[1] / 3]), L.FLATROOF, [92, 92, 94], {}); M.poly([...onder].reverse(), N0, L.PLAIN, [104, 98, 90], { shade: .7 }); rand.forEach((a, i) => { const j = (i + 1) % 4; M.poly([onder[i], onder[j], rand[j], a], N0, L.PLAIN, WIT, {}); });
+  const voor = { P: (u, z, d = 0) => [(u0 + u) * t.x + (v1 + d) * n0[0], (u0 + u) * t.y + (v1 + d) * n0[1], z], n: n0 }; if (api.far) return;
+  for (let u = .1; u < u1 - u0; u += .78) slab(M, voor, u, u + .07, top - .02, top + .1, .9, [78, 74, 70], L.PLAIN, { ends: false }); // rafters under the edge
+  slab(M, voor, 8.2, 10.45, g + 3.18, g + 3.36, .72, WIT); slab(M, voor, 9.17, 9.43, g + 6.15, g + 6.75, .12, [206, 196, 170]);
+  const hek = (a, c) => { const l = hypot(c[0] - a[0], c[1] - a[1]), k = max(2, Math.round(l / .13)), at = (s) => [a[0] + (c[0] - a[0]) * s, a[1] + (c[1] - a[1]) * s], v = (s, e, z0, z1) => { const [A, C] = [at(s), at(e)]; M.poly([[...A, z0], [...C, z0], [...C, z1], [...A, z1]], N0, L.PLAIN, STAAL, { two: true }); }; v(0, 1, g + 3.42, g + 3.46); v(0, 1, g + 4.26, g + 4.32); for (let i = 0; i <= k; i++) v(max(0, i / k - .012 / l), min(1, i / k + .012 / l), g + 3.36, g + 4.3); };
+  const H = (u, d) => voor.P(u, 0, d).slice(0, 2); hek(H(8.24, 0), H(8.24, .68)); hek(H(8.24, .68), H(10.41, .68)); hek(H(10.41, .68), H(10.41, 0));
+}
+export default [['4', '0796100000263889'], ['6', '0796100000243973'], ['8', '0796100000254000'], ['10', '0796100000243974']].map(([nr, bag]) => ({ id: `c2-baselaar-${nr}`, naam: `Baselaarsstraat ${nr}`, soort: 'gebouw', bag, far: 'both', build }));

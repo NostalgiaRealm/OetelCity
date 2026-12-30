@@ -1,0 +1,18 @@
+{
+ "naam": "De Italiaanse Buurt",
+ "bronnen": ["wall colours: measured on the 8 cm aerial photos 2021-2026 (PDOK, CC-BY), where walls that lean into view are compared with all walls in the same light, and set right on 14 houses known from photographs","sales brochures of house agents, only looked at"],
+ "regels": [
+  {"waar":{"buurt":["De Italiaanse Buurt"],"type":["rij","hoek","tweekap","vrijstaand","boven-beneden"],"jaar":[1975,2002]},"stijl":{"kozijn":["#f0eee7","#f0eee7","#4b5158","#f0eee7","#26344c"],"deur":["#2e3a45","#2f4a3e","#27406b","#6b2b28","#40444a","#f0eee7","#7d5433","#35383c"],"garage":["#353b46","#f0eee7","#4b5158"],"dakrand":"wit","muur2":[],"draai":null,"dakkapel":{"voor":0.12,"achter":0.4,"kleur":"#f0eee7"},"voortuin":"heg"}},
+  {"waar":{"buurt":["De Italiaanse Buurt"],"type":["portiek","galerij","appartementen","toren"],"jaar":[1975,2002]},"stijl":{"kozijn":["#f0eee7"],"draai":null,"deur":["#35506e","#40444a","#f0eee7"],"dakrand":"wit"}},
+  {"waar":{"straat":["Bolognakade","Genualaan","Livornolaan","Pisastraat","Turijnstraat","Venetiëkade"]},"stijl":{"muur":{"soort":"baksteen","kleur":["#cabcb1","#c5b5aa"]}}},
+  {"waar":{"straat":["Padualaan"],"jaar":[1989,1990]},"stijl":{"muur":{"soort":"baksteen","kleur":["#cabcb1","#c5b5aa"]}}},
+  {"waar":{"straat":["Veronaplein"]},"stijl":{"muur":{"soort":"baksteen","kleur":["#b9aca2","#b4a59a"]}}},
+  {"waar":{"straat":["Romelaan"],"jaar":[1987,1990]},"stijl":{"muur":{"soort":"baksteen","kleur":["#b9aca2","#b4a59a"]}}},
+  {"waar":{"straat":["Florencestraat"],"jaar":[1991,1991]},"stijl":{"muur":{"soort":"baksteen","kleur":["#b9aca2","#b4a59a"]}}},
+  {"waar":{"straat":["Romelaan"],"jaar":[1993,1993]},"stijl":{"muur":{"soort":"baksteen","kleur":["#9c9488","#978d81"]}}},
+  {"waar":{"straat":["Padualaan"],"jaar":[1991,1992]},"stijl":{"muur":{"soort":"baksteen","kleur":["#9c9488","#978d81"]}}},
+  {"waar":{"straat":["Florencestraat"],"jaar":[1993,1993]},"stijl":{"muur":{"soort":"baksteen","kleur":["#756d63","#71665c"]}}},
+  {"waar":{"straat":["Milaanstraat"]},"stijl":{"muur":{"soort":"baksteen","kleur":["#857c70","#807669"]}}},
+  {"waar":{"straat":["Genualaan"],"type":["tweekap","rij","hoek","vrijstaand"]},"stijl":{"garage":["#353b46","#3b404a","#f0eee7"],"dakkapel":{"voor":0.6,"achter":0.4,"kleur":"#c9ccd0"},"dakrand":"wit"}}
+ ]
+}

@@ -1,0 +1,21 @@
+{
+ "0796100000208918": {"wall": "brick", "col": "#84523f", "trim": "#e8e2d4", "bays": 3, "floors": 3, "hs": [1.2, 1.1, 0.8], "win": "t", "orn": ["lintel"], "top": "cornice", "gf": "shop", "gcol": "#8b8f92"},
+ "0796100000229726": {"wall": "brick", "col": "#5f4338", "trim": "#e6e0d0", "bays": 3, "floors": 4, "hs": [1.2, 1.1, 1.0, 0.7], "win": "sash", "top": "cornice", "gf": "shopold", "gcol": "#3a3630", "note": "zw"},
+ "0796100000210083": {"wall": "brick", "col": "#865840", "trim": "#d8c9a0", "bays": 3, "floors": 2, "hs": [1.25, 1.0], "win": "sash", "ww": 0.62, "orn": ["lintel"], "top": "parapet", "gf": "arch", "gcol": "#cdb98a", "note": "tiled arch over the whole shop front, 1912"},
+ "0796100000249080": {"wall": "stripes", "col": "#86584a", "trim": "#e0d6c0", "bays": 5, "floors": 5, "hs": [1.3, 1.1, 1.0, 0.9, 0.8], "win": "t", "orn": ["lintel", "bands", "balcony"], "top": "neck", "gwin": [3, 1], "gf": "shop", "gcol": "#3a3834", "note": "zw"},
+ "0796100000239190": {"wall": "stripes", "col": "#865a44", "trim": "#dccfb0", "bays": 3, "floors": 5, "hs": [1.3, 1.1, 1.0, 0.9, 0.8], "win": "t", "orn": ["lintel", "bands", "balcony"], "top": "point", "gwin": [2, 1], "gf": "shop", "gcol": "#3b3a36", "note": "corner building with oriel tower, about 1900"},
+ "0796100000219614": {"wall": "plaster", "col": "#f0efea", "bays": 2, "floors": 3, "hs": [1.2, 1.2, 0.8], "win": "t", "head": "seg", "orn": ["surround"], "top": "cornice", "gf": "shop", "gcol": "#6b7076"},
+ "0796100000209768": {"wall": "brick", "col": "#744536", "trim": "#ece8de", "bays": 2, "floors": 3, "hs": [1.2, 1.1, 0.8], "win": "t", "head": "seg", "orn": ["lintel"], "top": "cornice", "gf": "shop", "gcol": "#1d1d1f"},
+ "0796100000259531": {"wall": "plaster", "col": "#8f877c", "trim": "#e4e0d6", "bays": 2, "floors": 3, "win": "band", "top": "cornice", "gf": "shop", "gcol": "#d9b448"},
+ "0796100000249081": {"wall": "plaster", "col": "#c6cbd0", "trim": "#f0f0ec", "bays": 2, "floors": 3, "win": "one", "ww": 0.8, "top": "cornice", "gf": "shop", "gcol": "#2b2724"},
+ "0796100000279083": {"wall": "plaster", "col": "#e9e5da", "bays": 3, "floors": 3, "hs": [1.3, 1.0, 0.8], "win": "t", "head": "seg", "orn": ["surround"], "top": "cornice", "gf": "shop", "gcol": "#d9d3c4"},
+ "0796100000267849": {"wall": "brick", "col": "#745040", "trim": "#c9c9c0", "bays": 2, "floors": 3, "hs": [1.2, 1.1, 0.8], "win": "t", "head": "seg", "orn": ["surround", "ped", "brackets"], "top": "cornice", "gf": "shopold", "gcol": "#6a4a38"},
+ "0796100000209771": {"wall": "plaster", "col": "#ebeae5", "bays": 3, "floors": 3, "hs": [1.2, 1.0, 0.8], "win": "t", "orn": ["lintel"], "top": "cornice", "gf": "shop", "gcol": "#2a2c2e"},
+ "0796100000244118": {"wall": "plaster", "col": "#eeede9", "bays": 2, "floors": 4, "hs": [1.3, 1.1, 1.0, 0.8], "win": "t", "head": "seg", "orn": ["surround", "bands"], "top": "cornice", "gf": "shop", "gcol": "#26282a"},
+ "0796100000227965": {"wall": "plaster", "col": "#b4b8ac", "trim": "#e8e6dc", "bays": 3, "floors": 4, "hs": [1.2, 1.0, 0.9, 0.8], "win": "sash", "orn": ["lintel"], "top": "cornice", "gf": "shop", "gcol": "#8fb0c8"},
+ "0796100000219697": {"wall": "brick", "col": "#6a4638", "trim": "#e9e5d8", "bays": 2, "floors": 3, "hs": [1.2, 1.1, 0.8], "win": "t", "orn": ["surround"], "top": "cornice", "gf": "shop", "gcol": "#8a5a34", "note": "wooden bay window on the first floor"},
+ "0796100000229123": {"wall": "plaster", "col": "#d6d9dc", "bays": 2, "floors": 3, "hs": [1.5, 1.0, 0.7], "win": "t", "orn": ["surround"], "top": "cornice", "gf": "shopold", "gcol": "#e6e6e2"},
+ "0796100000221372": {"wall": "brick", "col": "#74503f", "trim": "#d8d0bc", "bays": 1, "floors": 3, "hs": [1.2, 1.2, 0.5], "win": "lead", "ww": 0.5, "wh": 0.75, "top": "parapet", "gf": "shopold", "gcol": "#2b2b2b", "note": "zw; bay window over two storeys, about 1930"},
+ "0796100000270610": {"wall": "plaster", "col": "#ddd3bd", "bays": 4, "floors": 3, "hs": [1.3, 1.0, 0.7], "win": "t", "head": "seg", "orn": ["surround"], "top": "cornice", "gf": "shop", "gcol": "#e0d8c4"},
+ "0796100000224418": {"wall": "brick", "col": "#683e34", "trim": "#e6e0d0", "bays": 2, "floors": 3, "hs": [1.2, 1.1, 0.9], "win": "t", "head": "seg", "orn": ["lintel", "brackets"], "top": "cornice", "gf": "shop", "gcol": "#5a4632"}
+}

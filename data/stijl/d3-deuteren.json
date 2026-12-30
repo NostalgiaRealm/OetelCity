@@ -1,0 +1,897 @@
+{
+ "naam": "Deuteren by D3",
+ "bronnen": [
+  "Municipal design policy document 2011 (text on the building period of each neighbourhood)",
+  "aerial photos 2026 (roofs, eaves, plan)",
+  "register of buildings (year, type, width)",
+  "bossche-encyclopedie.nl (farms, former cafe, railway guard house: photos 2005-2015)"
+ ],
+ "regels": [
+  {
+   "waar": {
+    "buurt": [
+     "Deuteren"
+    ],
+    "type": [
+     "rij",
+     "hoek",
+     "tweekap",
+     "boven-beneden"
+    ],
+    "jaar": [
+     1945,
+     1956
+    ]
+   },
+   "stijl": {
+    "muur": {
+     "soort": "baksteen",
+     "kleur": [
+      "#a5654c",
+      "#9c5d46"
+     ]
+    },
+    "kozijn": [
+     "#f0ede3",
+     "#ece8da"
+    ],
+    "deur": [
+     "#24463a",
+     "#7a2424",
+     "#22355a",
+     "#5a3c28"
+    ],
+    "ramen": "roeden",
+    "begane": [
+     "deur",
+     "raam"
+    ],
+    "boven": [
+     "raam",
+     "raam-smal"
+    ],
+    "achter": [
+     "achterdeur",
+     "keukenraam",
+     "raam"
+    ],
+    "extra": [
+     "rollaag",
+     "latei"
+    ],
+    "luifel": "deur",
+    "dakrand": "wit",
+    "schoorsteen": true,
+    "voortuin": "haag"
+   }
+  },
+  {
+   "waar": {
+    "straat": [
+     "Breekampstraat",
+     "Hoekkampstraat",
+     "Stadskampstraat"
+    ],
+    "jaar": [
+     1945,
+     1951
+    ]
+   },
+   "stijl": {
+    "muur": {
+     "soort": "baksteen",
+     "kleur": [
+      "#a8684e",
+      "#b07056"
+     ]
+    },
+    "kozijn": [
+     "#f0ede3",
+     "#ece8da"
+    ],
+    "deur": [
+     "#24463a",
+     "#7a2424",
+     "#22355a"
+    ],
+    "ramen": "roeden",
+    "begane": [
+     "deur",
+     "raam"
+    ],
+    "boven": [
+     "raam",
+     "raam"
+    ],
+    "extra": [
+     "rollaag",
+     "boog"
+    ],
+    "luifel": "geen",
+    "dakrand": "wit",
+    "schoorsteen": true,
+    "voortuin": "haag"
+   }
+  },
+  {
+   "waar": {
+    "straat": [
+     "Oeterselaan",
+     "Haverdonklaan"
+    ],
+    "jaar": [
+     1950,
+     1956
+    ]
+   },
+   "stijl": {
+    "muur": {
+     "soort": "baksteen",
+     "kleur": [
+      "#98604b",
+      "#8f5844"
+     ]
+    },
+    "kozijn": [
+     "#f0ede3",
+     "#ece8da"
+    ],
+    "ramen": "klep",
+    "begane": [
+     "deur",
+     "raam-klein",
+     "raam-breed"
+    ],
+    "boven": [
+     "raam-breed",
+     "raam-smal"
+    ],
+    "extra": [
+     "latei",
+     "rollaag"
+    ],
+    "luifel": "deur",
+    "dakrand": "wit",
+    "schoorsteen": true,
+    "voortuin": "haag"
+   }
+  },
+  {
+   "waar": {
+    "straat": [
+     "Gassedonklaan"
+    ],
+    "jaar": [
+     1950,
+     1956
+    ]
+   },
+   "stijl": {
+    "muur": {
+     "soort": "baksteen",
+     "kleur": [
+      "#a5654c"
+     ]
+    },
+    "kozijn": [
+     "#f0ede3",
+     "#ece8da"
+    ],
+    "ramen": "klep",
+    "begane": [
+     "deur",
+     "berging",
+     "raam"
+    ],
+    "boven": [
+     "raam-breed",
+     "raam-smal"
+    ],
+    "extra": [
+     "latei",
+     "betonband"
+    ],
+    "luifel": "deur",
+    "dakrand": "wit",
+    "schoorsteen": true
+   }
+  },
+  {
+   "waar": {
+    "buurt": [
+     "Deuteren"
+    ],
+    "type": [
+     "rij",
+     "hoek",
+     "tweekap",
+     "vrijstaand"
+    ],
+    "jaar": [
+     2010,
+     2030
+    ]
+   },
+   "stijl": {
+    "muur": {
+     "soort": "baksteen",
+     "kleur": [
+      "#b4714f",
+      "#a9674a",
+      "#8a5a48"
+     ]
+    },
+    "kozijn": [
+     "#4a4d50",
+     "#ece8dd"
+    ],
+    "deur": [
+     "#4a4d50",
+     "#24463a"
+    ],
+    "ramen": "staand",
+    "begane": [
+     "deur",
+     "raam-breed"
+    ],
+    "boven": [
+     "raam-hoog",
+     "raam-hoog"
+    ],
+    "extra": [
+     "rollaag",
+     "speklagen"
+    ],
+    "luifel": "deur",
+    "dakrand": "wit"
+   }
+  },
+  {
+   "waar": {
+    "straat": [
+     "Berkendonklaan"
+    ],
+    "jaar": [
+     2010,
+     2030
+    ]
+   },
+   "stijl": {
+    "muur": {
+     "soort": "baksteen",
+     "kleur": [
+      "#a86047",
+      "#b06a4e"
+     ]
+    },
+    "kozijn": [
+     "#ece8dd"
+    ],
+    "deur": [
+     "#24463a",
+     "#4a4d50"
+    ],
+    "ramen": "roeden",
+    "begane": [
+     "erker",
+     "deur"
+    ],
+    "boven": [
+     "raam-hoog",
+     "raam"
+    ],
+    "extra": [
+     "rollaag",
+     "spekband"
+    ],
+    "dakrand": "wit"
+   }
+  },
+  {
+   "waar": {
+    "straat": [
+     "Dertien Loten",
+     "Heerendonklaan",
+     "Schaapsveldje"
+    ],
+    "jaar": [
+     1994,
+     2003
+    ]
+   },
+   "stijl": {
+    "muur": {
+     "soort": "baksteen",
+     "kleur": [
+      "#b0664a",
+      "#c2ac8c"
+     ]
+    },
+    "muur2": {
+     "soort": "pleister",
+     "kleur": [
+      "#ece6d8"
+     ],
+     "plek": "top"
+    },
+    "kozijn": [
+     "#e8ebea",
+     "#3f6b7a"
+    ],
+    "ramen": "groot",
+    "begane": [
+     "deur",
+     "raam-breed"
+    ],
+    "boven": [
+     "raam-breed",
+     "raam"
+    ],
+    "balkon": {
+     "soort": "frans",
+     "hek": "spijlen",
+     "kleur": "#3f6b7a",
+     "plek": "voor"
+    },
+    "dakrand": "zink"
+   }
+  },
+  {
+   "waar": {
+    "straat": [
+     "Oude Vlijmenseweg",
+     "Vlijmenseweg",
+     "Deutersestraat"
+    ],
+    "type": [
+     "huis"
+    ],
+    "jaar": [
+     1900,
+     1944
+    ]
+   },
+   "stijl": {
+    "muur": {
+     "soort": "baksteen",
+     "kleur": [
+      "#8a5240",
+      "#7c4a3b",
+      "#94594a"
+     ]
+    },
+    "kozijn": [
+     "#f0ede3",
+     "#e6dcc0"
+    ],
+    "deur": [
+     "#24463a",
+     "#5a3c28",
+     "#7a2424"
+    ],
+    "ramen": "glasinlood",
+    "begane": [
+     "erker",
+     "deur"
+    ],
+    "boven": [
+     "raam-breed",
+     "raam-smal"
+    ],
+    "extra": [
+     "rollaag",
+     "glasinlood",
+     "spekband"
+    ],
+    "overstek": 0.7,
+    "dakrand": "wit",
+    "luifel": "geen",
+    "schoorsteen": true,
+    "voortuin": "haag"
+   }
+  },
+  {
+   "waar": {
+    "straat": [
+     "Oude Vlijmenseweg"
+    ],
+    "jaar": [
+     1930,
+     1940
+    ],
+    "dak": "plat"
+   },
+   "stijl": {
+    "muur": {
+     "soort": "baksteen",
+     "kleur": [
+      "#8a5240"
+     ]
+    },
+    "kozijn": [
+     "#f0ede3"
+    ],
+    "ramen": "klep",
+    "begane": [
+     "deur",
+     "erker"
+    ],
+    "boven": [
+     "raam-breed",
+     "raam"
+    ],
+    "extra": [
+     "rollaag",
+     "spekband"
+    ],
+    "dakrand": "wit",
+    "luifel": "deur"
+   }
+  },
+  {
+   "waar": {
+    "straat": [
+     "Oude Vlijmenseweg",
+     "Vlijmenseweg"
+    ],
+    "type": [
+     "winkel"
+    ],
+    "jaar": [
+     1960,
+     1975
+    ]
+   },
+   "stijl": {
+    "muur": {
+     "soort": "baksteen",
+     "kleur": [
+      "#9b7d63"
+     ]
+    },
+    "muur2": {
+     "soort": "paneel",
+     "kleur": [
+      "#e3ded0"
+     ],
+     "plek": "borstwering"
+    },
+    "kozijn": [
+     "#ece8dd"
+    ],
+    "begane": [
+     "winkel",
+     "winkel",
+     "entree"
+    ],
+    "boven": [
+     "raam-breed",
+     "balkondeur"
+    ],
+    "balkon": {
+     "soort": "doorlopend",
+     "hek": "paneel",
+     "kleur": "#e3ded0",
+     "plek": "achter"
+    },
+    "luifel": "doorlopend",
+    "dakrand": "wit"
+   }
+  },
+  {
+   "waar": {
+    "buurt": [
+     "Deuteren"
+    ],
+    "type": [
+     "appartementen",
+     "portiek",
+     "galerij",
+     "toren"
+    ],
+    "jaar": [
+     1950,
+     1985
+    ]
+   },
+   "stijl": {
+    "muur": {
+     "soort": "baksteen",
+     "kleur": [
+      "#a2674f",
+      "#8f6a54"
+     ]
+    },
+    "muur2": {
+     "soort": "paneel",
+     "kleur": [
+      "#e6e1d3"
+     ],
+     "plek": "borstwering"
+    },
+    "kozijn": [
+     "#ece8dd"
+    ],
+    "ramen": "breed",
+    "begane": [
+     "entree",
+     "berging",
+     "raam"
+    ],
+    "boven": [
+     "raam-breed",
+     "balkondeur"
+    ],
+    "balkon": {
+     "soort": "balkon",
+     "hek": "spijlen",
+     "kleur": "#ece8dd",
+     "plek": "voor"
+    },
+    "dakrand": "wit"
+   }
+  },
+  {
+   "waar": {
+    "buurt": [
+     "Deuteren"
+    ],
+    "type": [
+     "appartementen",
+     "portiek",
+     "galerij",
+     "toren"
+    ],
+    "jaar": [
+     1994,
+     2030
+    ]
+   },
+   "stijl": {
+    "muur": {
+     "soort": "baksteen",
+     "kleur": [
+      "#a95f45",
+      "#b8694c"
+     ]
+    },
+    "muur2": {
+     "soort": "pleister",
+     "kleur": [
+      "#ece6d8"
+     ],
+     "plek": "hoog"
+    },
+    "kozijn": [
+     "#4a4d50"
+    ],
+    "ramen": "groot",
+    "begane": [
+     "entree",
+     "raam-breed"
+    ],
+    "boven": [
+     "raam-frans",
+     "raam-breed"
+    ],
+    "balkon": {
+     "soort": "balkon",
+     "hek": "glas",
+     "kleur": "#cfd6d6",
+     "plek": "beide"
+    },
+    "dakrand": "zink"
+   }
+  },
+  {
+   "waar": {
+    "pand": [
+     "0796100000209374"
+    ]
+   },
+   "stijl": {
+    "muur": {
+     "soort": "pleister",
+     "kleur": [
+      "#eee8d6"
+     ]
+    },
+    "dak": {
+     "soort": "pan",
+     "kleur": [
+      "#b5613f"
+     ]
+    },
+    "kozijn": [
+     "#f3f1ea"
+    ],
+    "deur": [
+     "#2f4a3a"
+    ],
+    "ramen": "roeden",
+    "begane": [
+     "raam",
+     "deur",
+     "raam",
+     "raam"
+    ],
+    "boven": [
+     "raam-klein"
+    ],
+    "extra": [
+     "luiken"
+    ],
+    "schoorsteen": true,
+    "overstek": 0.3,
+    "voortuin": "haag"
+   }
+  },
+  {
+   "waar": {
+    "pand": [
+     "0796100000272124",
+     "0796100000272124"
+    ]
+   },
+   "stijl": {
+    "muur": {
+     "soort": "baksteen",
+     "kleur": [
+      "#8d5b47"
+     ]
+    },
+    "dak": {
+     "soort": "riet",
+     "kleur": [
+      "#6f6552"
+     ]
+    },
+    "kozijn": [
+     "#f3f1ea"
+    ],
+    "deur": [
+     "#2f4a3a"
+    ],
+    "ramen": "roeden",
+    "begane": [
+     "raam",
+     "deur",
+     "raam",
+     "raam"
+    ],
+    "extra": [
+     "luiken"
+    ],
+    "schoorsteen": true,
+    "voortuin": "haag"
+   }
+  },
+  {
+   "waar": {
+    "pand": [
+     "0796100000223314"
+    ]
+   },
+   "stijl": {
+    "muur": {
+     "soort": "pleister",
+     "kleur": [
+      "#b9b6ad"
+     ]
+    },
+    "dak": {
+     "soort": "pan",
+     "kleur": [
+      "#4a4a4c"
+     ]
+    },
+    "kozijn": [
+     "#f3f1ea"
+    ],
+    "deur": [
+     "#2f3a34"
+    ],
+    "ramen": "roeden",
+    "begane": [
+     "raam",
+     "raam",
+     "deur",
+     "raam",
+     "raam"
+    ],
+    "extra": [
+     "luiken"
+    ],
+    "dakkapel": {
+     "voor": 1,
+     "achter": 0
+    },
+    "schoorsteen": true
+   }
+  },
+  {
+   "waar": {
+    "pand": [
+     "0796100000207568"
+    ]
+   },
+   "stijl": {
+    "muur": {
+     "soort": "pleister",
+     "kleur": [
+      "#f0ece0"
+     ]
+    },
+    "dak": {
+     "soort": "pan",
+     "kleur": [
+      "#b9603c"
+     ]
+    },
+    "kozijn": [
+     "#f3f1ea"
+    ],
+    "deur": [
+     "#5a3c28"
+    ],
+    "ramen": "staand",
+    "begane": [
+     "raam-breed",
+     "deur",
+     "raam-breed"
+    ],
+    "luifel": "afdak",
+    "schoorsteen": true
+   }
+  },
+  {
+   "waar": {
+    "pand": [
+     "0796100000254602"
+    ]
+   },
+   "stijl": {
+    "muur": {
+     "soort": "baksteen",
+     "kleur": [
+      "#a96e5c"
+     ]
+    },
+    "dak": {
+     "soort": "pan",
+     "kleur": [
+      "#4b4a4a"
+     ]
+    },
+    "kozijn": [
+     "#2f5f8f"
+    ],
+    "deur": [
+     "#2f5f8f"
+    ],
+    "ramen": "roeden",
+    "begane": [
+     "raam",
+     "deur",
+     "raam"
+    ],
+    "boven": [
+     "raam",
+     "raam"
+    ],
+    "extra": [
+     "spekband",
+     "latei",
+     "boog"
+    ],
+    "schoorsteen": true
+   }
+  },
+  {
+   "waar": {
+    "pand": [
+     "0796100000267267",
+     "0796100000236077",
+     "0796100000265824",
+     "0796100000216431"
+    ]
+   },
+   "stijl": {
+    "muur": {
+     "soort": "baksteen",
+     "kleur": [
+      "#a7654b"
+     ]
+    },
+    "muur2": {
+     "soort": "paneel",
+     "kleur": [
+      "#e6e1d3"
+     ],
+     "plek": "borstwering"
+    },
+    "kozijn": [
+     "#ece8dd"
+    ],
+    "ramen": "groot",
+    "begane": [
+     "entree",
+     "raam-breed"
+    ],
+    "boven": [
+     "raam-breed",
+     "raam-frans"
+    ],
+    "balkon": {
+     "soort": "balkon",
+     "hek": "glas",
+     "kleur": "#cfd6d6",
+     "plek": "beide"
+    },
+    "dakrand": "wit"
+   }
+  },
+  {
+   "waar": {
+    "pand": [
+     "0796100000247741"
+    ]
+   },
+   "stijl": {
+    "muur": {
+     "soort": "baksteen",
+     "kleur": [
+      "#b89a78"
+     ]
+    },
+    "kozijn": [
+     "#6b4a36"
+    ],
+    "ramen": "staand",
+    "begane": [
+     "entree",
+     "raam-hoog",
+     "raam-hoog"
+    ],
+    "dakrand": "wit",
+    "overstek": 0.6
+   }
+  },
+  {
+   "waar": {
+    "pand": [
+     "0796100000247852"
+    ]
+   },
+   "stijl": {
+    "muur": {
+     "soort": "baksteen",
+     "kleur": [
+      "#a87a58"
+     ]
+    },
+    "muur2": {
+     "soort": "paneel",
+     "kleur": [
+      "#7d93a0",
+      "#d9d4c4"
+     ],
+     "plek": "borstwering"
+    },
+    "kozijn": [
+     "#ece8dd"
+    ],
+    "ramen": "breed",
+    "begane": [
+     "raam-breed",
+     "raam-breed",
+     "entree"
+    ],
+    "boven": [
+     "strook"
+    ],
+    "dakrand": "wit"
+   }
+  }
+ ]
+}

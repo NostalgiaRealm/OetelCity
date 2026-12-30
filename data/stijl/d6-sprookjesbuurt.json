@@ -1,0 +1,21 @@
+{
+ "naam": "De Sprookjesbuurt",
+ "bronnen": ["wall colours and pattern of the fronts: 8 cm aerial photos 2021-2026 (PDOK, CC-BY), where walls that lean into view are compared with all walls in the same light","type and materials per neighbourhood: municipal design policy of 2011, read only"],
+ "regels": [
+  {"waar":{"buurt":["De Sprookjesbuurt"],"type":["rij","hoek","tweekap","vrijstaand","boven-beneden"],"jaar":[1965,1980]},"stijl":{"kozijn":["#f0eee7","#f0eee7","#ece6d6","#f0eee7","#4b5158"],"deur":["#2e3a45","#2f4a3e","#6b2b28","#40444a","#f0eee7","#7d5433","#27406b","#8a3a2c"],"draai":null,"muur":{"soort":"baksteen","kleur":["#b8a088","#b0987f"]},"muur2":[{"soort":"paneel","kleur":["#e8e4d9","#dfdacd"],"plek":["borstwering"]}],"ramen":"breed","dakrand":"wit","boeihoogte":0.5,"garage":["#5f6b70","#f0eee7","#4c6157"],"schoorsteen":false,"voortuin":"heg"}},
+  {"waar":{"buurt":["De Sprookjesbuurt"],"type":["rij","hoek","boven-beneden"],"lagen":[3,3],"jaar":[1965,1980]},"stijl":{"muur":{"soort":"baksteen","kleur":["#d2bfa9","#cab69f"]},"begane":["garage","deur"],"boven":["raam-breed","raam-breed"],"spiegel":true}},
+  {"waar":{"straat":["De Reiskameraad","De Rozenelf","De Sterrendaalders","De Tondeldoos"],"type":["rij","hoek","boven-beneden"]},"stijl":{"muur2":[{"soort":"paneel","kleur":["#dfe0dc","#e6e4dc"],"plek":["tussen","borstwering"]}],"begane":["deur","raam-smal","raam-breed"],"boven":["raam","raam-breed"],"dak":{"soort":"pan"},"luifel":"deur","extra":["penant"]}},
+  {"waar":{"buurt":["De Sprookjesbuurt"],"type":["garage","schuur","bijgebouw"]},"stijl":{"muur":{"soort":"baksteen","kleur":["#b8a088","#b0987f"]},"muur2":[],"dakrand":"wit","garage":["#5f6b70","#f0eee7","#4c6157"]}},
+  {"waar":{"straat":["De Ganzenhoedster","De Korenaar","De Trommelslager"]},"stijl":{"muur":{"soort":"baksteen","kleur":["#c0ac96","#baa58e"]}}},
+  {"waar":{"straat":["Het Klokkediep"]},"stijl":{"muur":{"soort":"baksteen","kleur":["#c1a695","#bc9f8d"]}}},
+  {"waar":{"buurt":["De Sprookjesbuurt"],"straat":["Het Wielsem"]},"stijl":{"muur":{"soort":"baksteen","kleur":["#c1a695","#bc9f8d"]}}},
+  {"waar":{"straat":["De Reiskameraad","De Rozenelf","De Sterrendaalders"]},"stijl":{"muur":{"soort":"baksteen","kleur":["#cebeb3","#c8b7ac"]}}},
+  {"waar":{"straat":["De Gelaarsde Kat","De Tondeldoos","Het Spinnewiel"]},"stijl":{"muur":{"soort":"baksteen","kleur":["#bcafa5","#b7a89e"]}}},
+  {"waar":{"straat":["De Kabouters"]},"stijl":{"muur":{"soort":"baksteen","kleur":["#7f705d","#7a6956"]}}},
+  {"waar":{"straat":["De Bijenkoningin","De Bokkelaren","De Goudkinderen"]},"stijl":{"muur":{"soort":"baksteen","kleur":["#ab9681","#a58f79"]}}},
+  {"waar":{"straat":["De Waternimf"]},"stijl":{"muur":{"soort":"baksteen","kleur":["#8f7561","#8a6e5a"]}}},
+  {"waar":{"buurt":["De Sprookjesbuurt"],"straat":["Klokkenlaan"]},"stijl":{"muur":{"soort":"baksteen","kleur":["#8d887e","#888177"]}}},
+  {"waar":{"pand":["0796100000222833","0796100000242413","0796100000242414","0796100000212998","0796100000222834","0796100000233249"]},"stijl":{"muur":{"soort":"baksteen","kleur":["#8d8a86","#84817d"]},"muur2":[{"soort":"paneel","kleur":["#e8e7e2"],"plek":["borstwering","kopgevel"]}],"kozijn":["#e9e8e3"],"balkon":{"soort":"doorlopend","hek":"paneel","kleur":"#d5dadb","plek":"beide"},"dakrand":"wit","boeihoogte":0.6}},
+  {"waar":{"straat":["De Gelaarsde Kat"],"jaar":[1990,1998]},"stijl":{"muur":{"soort":"pleister","kleur":["#e8e5dc","#e2dfd6"]},"kozijn":["#5a6d7c"],"dak":{"soort":"metaal","kleur":["#7f878a"]}}}
+ ]
+}

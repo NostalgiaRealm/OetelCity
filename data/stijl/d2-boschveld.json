@@ -1,0 +1,5 @@
+{ "naam": "Boschveld", "bronnen": ["KartaView and Panoramax street pictures 2023-2025", "Wikimedia Commons 2015-2018", "pictures by the architects"],
+  "regels": [
+    {"waar": {"buurt": ["Boschveld"], "straat": ["Christiaan Huygensweg", "Parallelweg", "Samuel Morsestraat", "Leeghwaterlaan"], "type": ["portiek"], "jaar": [1950, 1960]}, "stijl": {"muur": {"soort": "baksteen", "kleur": ["#6b4a3c", "#70503f"]}, "kozijn": ["#efede6"], "draai": ["#efede6"], "ramen": "breed", "dakrand": "wit"}},
+    {"waar": {"buurt": ["Paleiskwartier"], "type": ["portiek"], "jaar": [1950, 1960]}, "stijl": {"muur": {"soort": "baksteen", "kleur": ["#6b4a3c", "#70503f"]}, "kozijn": ["#efede6"], "ramen": "breed", "dakrand": "wit"}}
+  ] }

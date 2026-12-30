@@ -1,0 +1,12 @@
+{ "naam": "Orthenpoort",
+  "bronnen": ["Street photos of the Bossche Encyclopedie (about 1930-2010), read as pictures only", "Aerial photo 2026 (PDOK) for roofs"],
+  "regels": [
+    {"waar": {"buurt": ["Orthenpoort"], "jaar": [1930, 1953], "type": ["rij", "hoek", "tweekap", "vrijstaand", "boven-beneden"]}, "stijl": {"muur": {"soort": "baksteen", "kleur": ["#865847", "#7e503f", "#8f604d"]}, "kozijn": ["#f1efe8"], "draai": ["#f1efe8"], "deur": ["#2f4638", "#5b3a27", "#7a1f1f", "#2c3f63"], "ramen": "staand", "begane": ["deur", "raam-breed"], "boven": ["raam", "raam"], "achter": ["achterdeur", "keukenraam"], "achterboven": ["raam", "raam"], "zij": "blind", "dakrand": "wit", "overstek": 0.3, "spiegel": true, "schoorsteen": true}},
+    {"waar": {"straat": ["Akeleistraat"], "jaar": [1930, 1953]}, "stijl": {"muur": {"soort": "baksteen", "kleur": ["#6b463b", "#724c40"]}, "extra": ["rollaag"]}},
+    {"waar": {"straat": ["Ereprijsstraat"], "jaar": [1943, 1953]}, "stijl": {"muur": {"soort": "baksteen", "kleur": ["#96685a"]}, "dakrand": "steen"}},
+    {"waar": {"straat": ["Orthenseweg"], "jaar": [1930, 1953]}, "stijl": {"muur": {"soort": "baksteen", "kleur": ["#8a5a49"]}, "ramen": "glasinlood", "extra": ["erker", "rollaag", "glasinlood"], "overstek": 0.5, "voortuin": "muurtje"}},
+    {"waar": {"buurt": ["Orthenpoort"], "type": ["hal"], "jaar": [1960, 2005]}, "stijl": {"muur": {"soort": "damwand", "kleur": ["#b9bdbd", "#8f979a", "#d5d6d2"]}, "muur2": {"soort": "baksteen", "kleur": ["#7a5a4c"], "plek": "plint"}, "kozijn": ["#4a5258"], "dakrand": "zink"}},
+    {"waar": {"straat": ["Vogelplein", "Werfpad", "Ridderspoorstraat"], "jaar": [1880, 1955]}, "stijl": {"muur": {"soort": "baksteen", "kleur": ["#6f473c", "#7a5042"]}, "kozijn": ["#f1efe8"], "ramen": "roeden", "extra": ["rollaag", "penant"]}},
+    {"waar": {"pand": ["0796100000209444"]}, "stijl": {"begane": ["blind"]}},
+    {"waar": {"straat": ["Vogelstraat"], "type": ["kantoor"], "jaar": [1990, 2005]}, "stijl": {"muur": {"soort": "paneel", "kleur": ["#c6c9c8"]}, "ramen": "strook", "kozijn": ["#4a5258"], "dakrand": "zink"}}
+  ] }

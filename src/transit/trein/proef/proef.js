@@ -1,0 +1,19 @@
+// Test page of the trains (not part of the game): one train on a piece of track with a platform. The script kijk.mjs drives it: window.shot({...}) draws one picture.
+import * as THREE from 'three';
+import { env, skyMaterial } from '../../../world/materials.js';
+import { TYPES, maakVoertuig } from '../trein.js';
+const renderer = new THREE.WebGLRenderer({ antialias: true, preserveDrawingBuffer: true, powerPreference: 'high-performance' }); document.body.append(renderer.domElement); renderer.setPixelRatio(1);
+const scene = new THREE.Scene(), camera = new THREE.PerspectiveCamera(40, 1, .15, 1600), size = () => { renderer.setSize(innerWidth, innerHeight); camera.aspect = innerWidth / innerHeight; camera.updateProjectionMatrix(); }; addEventListener('resize', size); size();
+const n = new Uint8Array(256 * 256 * 4); let s = 1; for (let i = 0; i < n.length; i++) { s = s * 16807 % 2147483647; n[i] = s & 255; } // smooth noise is not needed here
+env.uNoise.value = new THREE.DataTexture(n.fill(100), 256, 256); env.uNoise.value.needsUpdate = true; env.uNoise.value.wrapS = env.uNoise.value.wrapT = THREE.RepeatWrapping; env.uFogR.value.set(160, 1100);
+const sky = new THREE.Mesh(new THREE.SphereGeometry(900, 24, 12), skyMaterial()); sky.frustumCulled = false; scene.add(sky);
+scene.add(new THREE.HemisphereLight(0xc6dcff, 0x8a7a66, 1.9)); const sun = new THREE.DirectionalLight(0xfff0d2, 2.6); sun.position.copy(env.uSun.value).multiplyScalar(100); scene.add(sun);
+const box = (w, h, d, x, y, z, c) => { const m = new THREE.Mesh(new THREE.BoxGeometry(w, h, d), new THREE.MeshLambertMaterial({ color: c })); m.position.set(x, y, z); scene.add(m); return m; };
+box(300, .1, 500, 0, -.75, 0, 0x7c8a5a); box(6, .5, 500, 0, -.46, 0, 0x8a8076); for (const x of [-.75, .75]) box(.07, .17, 500, x, -.085, 0, 0x6d5a4c); for (let z = -200; z < 200; z += .6) box(2.5, .1, .26, 0, -.2, z, 0xa8a49c);
+const perron = new THREE.Group(); { const p = box(8, .9, 420, 5.67, .31, 0, 0x9b9b98), q = box(.35, .02, 420, 2.4, .77, 0, 0xe8e8e2); perron.add(p, q); scene.add(perron); }
+let t, key; const P = { straight: (s, o) => o.set(0, 0, -s), curve: (s, o) => { const r = 300, a = s / r; return o.set(r - Math.cos(a) * r, 0, -Math.sin(a) * r); } };
+window.TYPES = TYPES; window.THREE = THREE; window.stats = () => ({ calls: renderer.info.render.calls, triangles: renderer.info.render.triangles, geometries: renderer.info.memory.geometries });
+window.ready = () => !t?.busy?.();
+/** type, eye [x, y, z], look [x, y, z] (z = metres behind the A end, x = right hand side when you look towards the A end), fov, platform, track, state */
+window.shot = (o) => { const k = [o.type].flat().join('+') + (o.quality ?? 'high') + (o.seed ?? 3); if (k !== key) { t?.dispose(); key = k; t = maakVoertuig([o.type].flat(), { quality: o.quality ?? 'high', seed: o.seed ?? 3 }); for (const c of t.cars) scene.add(c.group); window.train = t; }
+  t.zet({ destination: 'Maastricht', series: 'IC27', doors: 0, side: 'both', night: 0, richting: 1, panto: 1, inside: 1, speed: 0, ...o.state }); t.plaats(P[o.track ?? 'straight'], 0); perron.visible = !!o.platform; camera.fov = o.fov ?? 40; camera.position.set(...o.eye); camera.up.set(0, 1, 0); if (o.top) camera.up.set(1, 0, 0); camera.lookAt(...o.look); if (o.zit !== undefined) { const q = t.seats[o.zit], g = t.cars[q.body].group; g.updateMatrixWorld(true); camera.position.copy(g.localToWorld(new THREE.Vector3(q.x, q.y, q.z))); camera.up.set(0, 1, 0); const a = q.look - (o.state.links ?? 0) * .9; camera.lookAt(g.localToWorld(new THREE.Vector3(q.x + Math.sin(a), q.y - .06, q.z - Math.cos(a)))); } camera.updateProjectionMatrix(); sky.visible = !o.plain; scene.background = new THREE.Color(o.plain ?? '#c4d6e4'); scene.updateMatrixWorld(true); renderer.render(scene, camera); return window.stats(); };

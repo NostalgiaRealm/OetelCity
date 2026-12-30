@@ -1,0 +1,488 @@
+{
+ "naam": "De Rietvelden, Ertveld and Veemarktkwartier by D3",
+ "bronnen": [
+  "Dashcam pictures 2017-2025 along Rietveldenweg and Veemarktkade",
+  "bossche-encyclopedie.nl (food factory, farms and convent in Orthen)",
+  "Municipal design policy document 2011",
+  "register of buildings"
+ ],
+ "regels": [
+  {
+   "waar": {
+    "buurt": [
+     "De Rietvelden oost",
+     "De Rietvelden west",
+     "Ertveld"
+    ],
+    "type": [
+     "hal"
+    ],
+    "jaar": [
+     1950,
+     1979
+    ]
+   },
+   "stijl": {
+    "muur": {
+     "soort": "baksteen",
+     "kleur": [
+      "#8a6552",
+      "#9b7a61",
+      "#7a5c4c"
+     ]
+    },
+    "muur2": {
+     "soort": "damwand",
+     "kleur": [
+      "#b9bdbd",
+      "#c9ccca",
+      "#a4a9ab"
+     ],
+     "plek": "boven"
+    },
+    "kozijn": [
+     "#e2e0d8",
+     "#5b6a72"
+    ],
+    "dakrand": "wit"
+   }
+  },
+  {
+   "waar": {
+    "buurt": [
+     "De Rietvelden oost",
+     "De Rietvelden west",
+     "Ertveld"
+    ],
+    "type": [
+     "hal"
+    ],
+    "jaar": [
+     1980,
+     2004
+    ]
+   },
+   "stijl": {
+    "muur": {
+     "soort": "damwand",
+     "kleur": [
+      "#b9bdbd",
+      "#c9ccca",
+      "#a4a9ab",
+      "#dcdcd6",
+      "#6f8796"
+     ]
+    },
+    "muur2": {
+     "soort": "baksteen",
+     "kleur": [
+      "#7a5c4c",
+      "#5f5550"
+     ],
+     "plek": "plint"
+    },
+    "kozijn": [
+     "#4a4d50",
+     "#3f6b7a"
+    ],
+    "dakrand": "zink"
+   }
+  },
+  {
+   "waar": {
+    "buurt": [
+     "De Rietvelden oost",
+     "De Rietvelden west",
+     "Ertveld"
+    ],
+    "type": [
+     "hal"
+    ],
+    "jaar": [
+     2005,
+     2030
+    ]
+   },
+   "stijl": {
+    "muur": {
+     "soort": "sandwich",
+     "kleur": [
+      "#5b6064",
+      "#787d80",
+      "#c9ccca"
+     ]
+    },
+    "muur2": {
+     "soort": "sandwich",
+     "kleur": [
+      "#33373a",
+      "#8f1f1f",
+      "#2f5f7f"
+     ],
+     "plek": "kantoor"
+    },
+    "kozijn": [
+     "#33373a"
+    ],
+    "dakrand": "zink"
+   }
+  },
+  {
+   "waar": {
+    "pand": [
+     "0796100000247207"
+    ]
+   },
+   "stijl": {
+    "muur": {
+     "soort": "damwand",
+     "kleur": [
+      "#56786a"
+     ]
+    },
+    "muur2": {
+     "soort": "damwand",
+     "kleur": [
+      "#a9c9ba"
+     ],
+     "plek": "top"
+    },
+    "kozijn": [
+     "#4a4d50"
+    ],
+    "ramen": "strook",
+    "dakrand": "zink"
+   }
+  },
+  {
+   "waar": {
+    "pand": [
+     "0796100000250256"
+    ]
+   },
+   "stijl": {
+    "muur": {
+     "soort": "damwand",
+     "kleur": [
+      "#e4e5df"
+     ]
+    },
+    "muur2": {
+     "soort": "glas",
+     "kleur": [
+      "#8fa3a6"
+     ],
+     "plek": "trap"
+    },
+    "kozijn": [
+     "#4a4d50"
+    ],
+    "ramen": "strook",
+    "dakrand": "zink"
+   }
+  },
+  {
+   "waar": {
+    "pand": [
+     "0796100000210796",
+     "0796100000277110"
+    ]
+   },
+   "stijl": {
+    "muur": {
+     "soort": "baksteen",
+     "kleur": [
+      "#8a6552"
+     ]
+    },
+    "muur2": {
+     "soort": "damwand",
+     "kleur": [
+      "#d9dad4"
+     ],
+     "plek": "boven"
+    },
+    "kozijn": [
+     "#e2e0d8"
+    ],
+    "ramen": "strook",
+    "dakrand": "wit"
+   }
+  },
+  {
+   "waar": {
+    "pand": [
+     "0796100000217241",
+     "0796100000217702",
+     "0796100000210025"
+    ]
+   },
+   "stijl": {
+    "muur": {
+     "soort": "baksteen",
+     "kleur": [
+      "#7f6151"
+     ]
+    },
+    "muur2": {
+     "soort": "damwand",
+     "kleur": [
+      "#c9ccc6"
+     ],
+     "plek": "boven"
+    },
+    "kozijn": [
+     "#e2e0d8"
+    ],
+    "ramen": "strook",
+    "dakrand": "wit"
+   }
+  },
+  {
+   "waar": {
+    "pand": [
+     "0796100000270365"
+    ]
+   },
+   "stijl": {
+    "muur": {
+     "soort": "baksteen",
+     "kleur": [
+      "#c2a06c",
+      "#bd9a66"
+     ]
+    },
+    "muur2": {
+     "soort": "beton",
+     "kleur": [
+      "#cfc9ba"
+     ],
+     "plek": "tussen"
+    },
+    "kozijn": [
+     "#e9e6dc"
+    ],
+    "deur": [
+     "#3a4a40"
+    ],
+    "ramen": "strook",
+    "begane": [
+     "strook",
+     "strook",
+     "entree",
+     "strook"
+    ],
+    "boven": [
+     "strook"
+    ],
+    "extra": [
+     "betonband"
+    ],
+    "dakrand": "wit",
+    "overstek": 0.5
+   }
+  },
+  {
+   "waar": {
+    "pand": [
+     "0796100000270366"
+    ]
+   },
+   "stijl": {
+    "muur": {
+     "soort": "baksteen",
+     "kleur": [
+      "#b98f60",
+      "#b38657"
+     ]
+    },
+    "muur2": {
+     "soort": "beton",
+     "kleur": [
+      "#cfc9ba"
+     ],
+     "plek": "tussen"
+    },
+    "kozijn": [
+     "#e9e6dc"
+    ],
+    "deur": [
+     "#3a4a40"
+    ],
+    "ramen": "strook",
+    "begane": [
+     "strook",
+     "strook",
+     "entree",
+     "strook"
+    ],
+    "boven": [
+     "strook"
+    ],
+    "extra": [
+     "betonband"
+    ],
+    "dakrand": "wit",
+    "overstek": 0.6
+   }
+  },
+  {
+   "waar": {
+    "pand": [
+     "0796100000211088"
+    ]
+   },
+   "stijl": {
+    "muur": {
+     "soort": "beton",
+     "kleur": [
+      "#c9c4b6"
+     ]
+    },
+    "muur2": {
+     "soort": "glas",
+     "kleur": [
+      "#93a6ad"
+     ],
+     "plek": "borstwering"
+    },
+    "kozijn": [
+     "#e9e6dc"
+    ],
+    "ramen": "groot",
+    "begane": [
+     "entree",
+     "raam-breed",
+     "raam-breed"
+    ],
+    "boven": [
+     "raam-breed"
+    ],
+    "dakrand": "wit",
+    "overstek": 0.6
+   }
+  },
+  {
+   "waar": {
+    "pand": [
+     "0796100001024028",
+     "0796100001024029",
+     "0796100001024030",
+     "0796100001024031",
+     "0796100001024032",
+     "0796100001024033",
+     "0796100000229445",
+     "0796100000278490",
+     "0796100000239324"
+    ]
+   },
+   "stijl": {
+    "muur": {
+     "soort": "damwand",
+     "kleur": [
+      "#d9dbd9",
+      "#cfd2d1"
+     ]
+    },
+    "begane": [
+     "blind"
+    ],
+    "boven": [
+     "blind"
+    ],
+    "dakrand": "zink"
+   }
+  },
+  {
+   "waar": {
+    "pand": [
+     "0796100000279793"
+    ]
+   },
+   "stijl": {
+    "muur": {
+     "soort": "damwand",
+     "kleur": [
+      "#d3d6d6"
+     ]
+    },
+    "muur2": {
+     "soort": "damwand",
+     "kleur": [
+      "#9aa3a6"
+     ],
+     "plek": "hoog"
+    },
+    "dakrand": "zink"
+   }
+  },
+  {
+   "waar": {
+    "pand": [
+     "0796100000217271"
+    ]
+   },
+   "stijl": {
+    "muur": {
+     "soort": "damwand",
+     "kleur": [
+      "#cdd1d1"
+     ]
+    },
+    "muur2": {
+     "soort": "damwand",
+     "kleur": [
+      "#7f8d92"
+     ],
+     "plek": "hoog"
+    },
+    "dakrand": "zink"
+   }
+  },
+  {
+   "waar": {
+    "pand": [
+     "0796100000223719",
+     "0796100000242482",
+     "0796100000228944"
+    ]
+   },
+   "stijl": {
+    "muur": {
+     "soort": "pleister",
+     "kleur": [
+      "#ecebe4"
+     ]
+    },
+    "dak": {
+     "soort": "lei",
+     "kleur": [
+      "#4a4d52"
+     ]
+    },
+    "kozijn": [
+     "#e6e3d8"
+    ],
+    "deur": [
+     "#3a4a40"
+    ],
+    "ramen": "roeden",
+    "begane": [
+     "raam-hoog",
+     "raam-hoog",
+     "deur",
+     "raam-hoog"
+    ],
+    "boven": [
+     "raam-hoog",
+     "raam-hoog"
+    ],
+    "extra": [
+     "boog",
+     "siermetselwerk"
+    ],
+    "schoorsteen": true
+   }
+  }
+ ]
+}

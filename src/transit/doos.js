@@ -1,0 +1,21 @@
+// A plain bus of boxes with the right length, wheelbase and colours: stands in until src/transit/bus/bus.js is there, and where a model fails. Same agreement as in index.js.
+import * as THREE from 'three';
+
+const MAAT = { ietram12: [12.16, 2.8, 5.96], lf122: [12.2, 2.72, 6.35], lf181: [18.1, 2.72, 6.35, 12.25, 7.95], volvo7900e: [12, 2.7, 6], u12: [12.17, 2.74, 6], u13: [12.97, 2.74, 6.8], u15: [14.95, 2.74, 7.15], le122: [12.2, 2.72, 6.35], le122rr: [12.2, 2.72, 6.35], le135rr: [13.5, 2.72, 7.25], sprinter: [5.93, 1, 3.665], crafter: [5.99, 1, 3.64] }; // length, nose to front axle, wheelbase, (articulated: front axle to third axle, to the hinge)
+let mat = null; const vormen = new Map(), teksten = new Map();
+function vorm(L, wielen, klein, kleur) {
+  const k = `${L}|${wielen}|${klein}|${kleur}`; if (vormen.has(k)) return vormen.get(k); const g = [], w = klein ? 1 : 1.275, h = klein ? 2.6 : 3.1, C = new THREE.Color(), doos = (x0, x1, y0, y1, z0, z1, c) => { const b = new THREE.BoxGeometry(x1 - x0, y1 - y0, z1 - z0).toNonIndexed(); b.translate((x0 + x1) / 2, (y0 + y1) / 2, (z0 + z1) / 2); const n = b.attributes.position.count, a = new Float32Array(n * 3); C.set(c); for (let i = 0; i < n; i++) C.toArray(a, i * 3); b.setAttribute('color', new THREE.BufferAttribute(a, 3)); g.push(b); };
+  doos(-w, w, .32, 1.05, -L / 2, L / 2, kleur); doos(-w + .02, w - .02, 1.05, h - .7, -L / 2 + .04, L / 2 - .04, '#1c242b'); doos(-w, w, h - .7, h, -L / 2, L / 2, '#e8e8e6'); for (const z of wielen) for (const s of [-1, 1]) doos(s * w - .16, s * w + .02 * s + .14, 0, .95, z - .48, z + .48, '#15171a');
+  const n = g.reduce((s, b) => s + b.attributes.position.count, 0), o = new THREE.BufferGeometry(); for (const a of ['position', 'normal', 'color']) { const d = new Float32Array(n * 3); let i = 0; for (const b of g) { d.set(b.attributes[a].array, i); i += b.attributes[a].array.length; } o.setAttribute(a, new THREE.BufferAttribute(d, 3)); } vormen.set(k, o); return o;
+}
+function bord(t) { let m = teksten.get(t); if (m) return m; const c = document.createElement('canvas'); c.width = 512; c.height = 64; const x = c.getContext('2d'); x.fillStyle = '#0a0a0a'; x.fillRect(0, 0, 512, 64); x.fillStyle = '#ffb52e'; x.font = 'bold 46px sans-serif'; x.textBaseline = 'middle'; x.fillText(t, 10, 34, 492); m = new THREE.MeshBasicMaterial({ map: new THREE.CanvasTexture(c) }); m.map.colorSpace = THREE.SRGBColorSpace; teksten.set(t, m); return m; }
+
+export function maakVoertuig(type, o = {}) {
+  const [L, voor, B, A3, S] = MAAT[type] ?? MAAT.u12, klein = L < 8, kleur = { stad: '#e3101b', stadgo: '#e3101b', transfer: '#1ba7e0', rrreis: '#00a0a8', streek: '#5b2d8e', buurt: '#f1f1ef' }[o.formula] ?? '#e3101b', w = klein ? 1 : 1.275; mat ??= new THREE.MeshLambertMaterial({ vertexColors: true }); const zwart = new THREE.MeshBasicMaterial({ color: '#050506' });
+  const bodies = [], doors = [], gaten = [], deel = (l, wielen, extra) => { const obj = new THREE.Group(); obj.add(new THREE.Mesh(vorm(l, wielen, klein, kleur), mat)); bodies.push({ obj, length: l, nose: 0, ...extra }); return obj; }, L1 = S ? voor + S - .3 : L, za = -L1 / 2 + voor; deel(L1, [za, za + B], { axles: [za, za + B] });
+  if (S) { const L2 = L - L1 - .6, h = -L2 / 2 - .3; deel(L2, [h + A3 - S], { nose: L1 + .6, axles: [h, h + A3 - S], hinge: za + S }); }
+  const deur = (body, z, width) => { const b = bodies[body].obj, m = new THREE.Mesh(new THREE.PlaneGeometry(1, 2.05), zwart); m.rotation.y = Math.PI / 2; m.position.set(w + .012, 1.35, z); m.scale.x = .001; b.add(m); gaten.push([m, width]); doors.push({ body, x: w, z, width, side: 'rechts' }); };
+  if (klein) deur(0, -.4, 1.1); else { deur(0, -L1 / 2 + 1.35, 1.2); deur(0, za + B * .5, 1.3); if (S) deur(1, 0, 1.3); else if (/ietram|lf122|volvo/.test(type)) deur(0, za + B + 1.6, 1.2); }
+  const film = new THREE.Mesh(new THREE.PlaneGeometry(w * 1.7, .3), zwart); film.rotation.y = Math.PI; film.position.set(0, (klein ? 2.6 : 3.1) - .28, -L1 / 2 - .012); bodies[0].obj.add(film);
+  return { length: L, width: w * 2, height: 3.1, bodies, doors, seats: [], set(s) { for (const [m, b] of gaten) m.scale.x = Math.max(.001, s.door * b); }, label(t) { film.material = bord(`${t.line}  ${t.destination}`); }, dispose() { zwart.dispose(); } };
+}

@@ -1,0 +1,30 @@
+{
+ "naam": "De Donk",
+ "bronnen": ["wall colours and pattern of the fronts: 8 cm aerial photos 2021-2026 (PDOK, CC-BY), where walls that lean into view are compared with all walls in the same light","type and materials per neighbourhood: municipal design policy of 2011, read only"],
+ "regels": [
+  {"waar":{"buurt":["De Donk"],"type":["rij","hoek","tweekap","vrijstaand","boven-beneden"],"jaar":[1970,1982]},"stijl":{"kozijn":["#f0eee7","#f0eee7","#ece6d6","#5b4334"],"deur":["#2e3a45","#2f4a3e","#6b2b28","#40444a","#f0eee7","#7d5433","#27406b","#8a3a2c"],"draai":null,"muur":{"soort":"baksteen","kleur":["#8a6a58","#9b7c66","#83644f"]},"muur2":[{"soort":"schroot","kleur":["#ece8dd","#5b4334"],"plek":["borstwering"]}],"ramen":"breed","dakrand":"wit","overstek":0.3,"garage":["#5b4334","#f0eee7","#2f4a3e","#26344c"],"dak":{"soort":"pan"},"dakkapel":{"voor":0.1,"achter":0.4,"kleur":"#f0eee7"},"schoorsteen":true,"voortuin":"heg"}},
+  {"waar":{"buurt":["De Donk"],"type":["rij","hoek","boven-beneden"],"jaar":[1970,1982],"dak":"schuin"},"stijl":{"begane":["berging","deur","raam-breed"],"boven":["raam","raam-breed"],"spiegel":true}},
+  {"waar":{"buurt":["De Donk"],"type":["rij","hoek","tweekap","vrijstaand","boven-beneden"],"jaar":[2005,2012]},"stijl":{"kozijn":["#4b5158","#f0eee7"],"deur":["#2e3a45","#2f4a3e","#6b2b28","#40444a","#f0eee7","#7d5433","#27406b","#8a3a2c"],"draai":null,"muur":{"soort":"pleister","kleur":["#e9e4d9","#e2dccf"]},"muur2":[{"soort":"baksteen","kleur":["#6e5447"],"plek":["begane"]}],"dakrand":"donker","dak":{"soort":"pan"},"schoorsteen":false}},
+  {"waar":{"buurt":["De Donk"],"type":["garage","schuur","bijgebouw"]},"stijl":{"muur":{"soort":"baksteen","kleur":["#8a6a58","#9b7c66","#83644f"]},"muur2":[],"dakrand":"wit","garage":["#5b4334","#f0eee7","#2f4a3e","#26344c"]}},
+  {"waar":{"straat":["Negende Donk","Zevende Donk"]},"stijl":{"muur":{"soort":"baksteen","kleur":["#b09a8c","#ab9385"]}}},
+  {"waar":{"straat":["Eerste Donk"],"jaar":[1975,1975]},"stijl":{"muur":{"soort":"baksteen","kleur":["#b09a8c","#ab9385"]}}},
+  {"waar":{"straat":["Donkse Dreef"],"jaar":[1975,2005]},"stijl":{"muur":{"soort":"baksteen","kleur":["#b6a69b","#b19f94"]}}},
+  {"waar":{"buurt":["De Donk"],"straat":["Ploossche Hof"]},"stijl":{"muur":{"soort":"baksteen","kleur":["#9d8373","#987c6c"]}}},
+  {"waar":{"straat":["Donkse Dreef"],"jaar":[2011,2011]},"stijl":{"muur":{"soort":"baksteen","kleur":["#a38f82","#9d887b"]}}},
+  {"waar":{"straat":["Donkse Dreef"],"jaar":[2009,2009],"type":["tweekap"]},"stijl":{"muur":{"soort":"baksteen","kleur":["#a88770","#a28069"]}}},
+  {"waar":{"straat":["Eerste Donk"],"jaar":[2009,2010]},"stijl":{"muur":{"soort":"baksteen","kleur":["#c59a7f","#bf9377"]}}},
+  {"waar":{"straat":["Zesde Donk"],"jaar":[1975,1975]},"stijl":{"muur":{"soort":"baksteen","kleur":["#958b88","#908481"]}}},
+  {"waar":{"straat":["Vijfde Donk"]},"stijl":{"muur":{"soort":"baksteen","kleur":["#9c9695","#978f8d"]}}},
+  {"waar":{"straat":["Achtste Donk"]},"stijl":{"muur":{"soort":"baksteen","kleur":["#86786d","#817166"]}}},
+  {"waar":{"straat":["Derde Donk"]},"stijl":{"muur":{"soort":"baksteen","kleur":["#bfac9f","#baa597"]}}},
+  {"waar":{"straat":["Donkse Dreef"],"jaar":[2009,2009],"type":["rij"]},"stijl":{"muur":{"soort":"baksteen","kleur":["#deccbb","#d8c4b3"]}}},
+  {"waar":{"straat":["Zesde Donk"],"jaar":[2009,2009]},"stijl":{"muur":{"soort":"baksteen","kleur":["#8f7066","#8a695e"]}}},
+  {"waar":{"straat":["Tweede Donk"]},"stijl":{"muur":{"soort":"baksteen","kleur":["#8d6f5b","#886954"]}}},
+  {"waar":{"straat":["Vierde Donk"],"jaar":[1975,1975]},"stijl":{"muur":{"soort":"baksteen","kleur":["#8b7a73","#86736c"]}}},
+  {"waar":{"straat":["Vierde Donk"],"jaar":[2009,2009]},"stijl":{"muur":{"soort":"baksteen","kleur":["#9c7865","#96715e"]}}},
+  {"waar":{"straat":["Eerste Donk"],"jaar":[2008,2008]},"stijl":{"muur":{"soort":"baksteen","kleur":["#9c7865","#96715e"]}}},
+  {"waar":{"straat":["Negende Donk"]},"stijl":{"muur":{"soort":"baksteen","kleur":["#cfb488","#c7ab7e"]},"kozijn":["#f0eee7","#7a4a34"],"dak":{"soort":"pan"}}},
+  {"waar":{"straat":["Vijfde Donk","Zesde Donk"],"type":["boven-beneden"],"jaar":[1970,1982]},"stijl":{"muur":{"soort":"pleister","kleur":["#e8dfcc","#e2d8c3"]},"muur2":[{"soort":"baksteen","kleur":["#a8705c"],"plek":["trap"]}],"ramen":"vierkant","kozijn":["#5b4334","#f0eee7"]}},
+  {"waar":{"straat":["Derde Donk"],"lagen":[3,3]},"stijl":{"muur2":[{"soort":"paneel","kleur":["#f0ede4"],"plek":["borstwering","tussen"]}],"ramen":"strook"}}
+ ]
+}

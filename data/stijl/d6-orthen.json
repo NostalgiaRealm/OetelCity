@@ -1,0 +1,31 @@
+{
+ "naam": "Orthen",
+ "bronnen": ["wall colours and pattern of the fronts: 8 cm aerial photos 2021-2026 (PDOK, CC-BY), where walls that lean into view are compared with all walls in the same light","type and materials per neighbourhood: municipal design policy of 2011, read only","street histories and photographs: encyclopedia of the city, only looked at"],
+ "regels": [
+  {"waar":{"buurt":["Orthen"],"type":["rij","hoek","tweekap","vrijstaand","boven-beneden"],"jaar":[1955,1964]},"stijl":{"kozijn":["#f0eee7","#f0eee7","#ece6d6"],"deur":["#2e3a45","#2f4a3e","#6b2b28","#40444a","#f0eee7","#7d5433","#27406b","#8a3a2c"],"draai":null,"muur":{"soort":"baksteen","kleur":["#94705c","#8b6955","#9d7862"]},"muur2":[],"ramen":"breed","dak":{"soort":"pan"},"dakrand":"wit","schoorsteen":true,"extra":["kopramen"],"voortuin":"heg"}},
+  {"waar":{"buurt":["Orthen"],"type":["rij","hoek","tweekap","vrijstaand","boven-beneden"],"jaar":[1965,1976]},"stijl":{"kozijn":["#f0eee7","#ece6d6","#5b4334"],"deur":["#2e3a45","#2f4a3e","#6b2b28","#40444a","#f0eee7","#7d5433","#27406b","#8a3a2c"],"draai":null,"muur":{"soort":"baksteen","kleur":["#8b7464","#93705d"]},"ramen":"breed","dakrand":"wit","schoorsteen":true,"voortuin":"heg"}},
+  {"waar":{"buurt":["Orthen"],"type":["rij","hoek","tweekap","vrijstaand","boven-beneden"],"jaar":[1925,1953]},"stijl":{"kozijn":["#ece6d6","#f0eee7"],"deur":["#24463a","#5a2a24","#2e3a45"],"draai":["#2f5d46","#f0eee7"],"muur":{"soort":"baksteen","kleur":["#80503f","#784a3b"]},"muur2":[],"ramen":"klep","dak":{"soort":"pan"},"dakrand":"zink","overstek":0.45,"schoorsteen":"hoog","luifel":"deur","extra":["rollaag"],"voortuin":"heg"}},
+  {"waar":{"buurt":["Orthen"],"type":["garage","schuur","bijgebouw"]},"stijl":{"muur":{"soort":"baksteen","kleur":["#94705c","#8b6955","#9d7862"]},"muur2":[],"dakrand":"wit"}},
+  {"waar":{"straat":["Klokwetering","Noorderweg","Van der Griendtstraat"]},"stijl":{"muur":{"soort":"baksteen","kleur":["#867468","#816e61"]}}},
+  {"waar":{"straat":["Pastoor Schoutenstraat"]},"stijl":{"muur":{"soort":"baksteen","kleur":["#897a6f","#847368"]}}},
+  {"waar":{"buurt":["Orthen"],"straat":["Orthen"]},"stijl":{"muur":{"soort":"baksteen","kleur":["#897a6f","#847368"]}}},
+  {"waar":{"straat":["Orduynenstraat","Van der Eygenweg"]},"stijl":{"muur":{"soort":"baksteen","kleur":["#978375","#927d6d"]}}},
+  {"waar":{"straat":["Schaarmeesterstraat"]},"stijl":{"muur":{"soort":"baksteen","kleur":["#9a897d","#958275"]}}},
+  {"waar":{"straat":["Laagakkerstraat","Schaarhuisstraat","Schanswetering","Weteringpad"]},"stijl":{"muur":{"soort":"baksteen","kleur":["#a78a76","#a2836f"]}}},
+  {"waar":{"buurt":["Orthen"],"straat":["Herven"]},"stijl":{"muur":{"soort":"baksteen","kleur":["#a78a76","#a2836f"]}}},
+  {"waar":{"straat":["Ketsheuvel","Orthense Hoven","Schaarhuispad"]},"stijl":{"muur":{"soort":"baksteen","kleur":["#a9907f","#a48978"]}}},
+  {"waar":{"straat":["Slagenweg"]},"stijl":{"muur":{"soort":"baksteen","kleur":["#8c6853","#87614c"]}}},
+  {"waar":{"straat":["Pastoor Schutjesstraat"],"jaar":[1933,1967]},"stijl":{"muur":{"soort":"baksteen","kleur":["#8c6853","#87614c"]}}},
+  {"waar":{"straat":["Fort Orthenlaan","Schanspad"]},"stijl":{"muur":{"soort":"baksteen","kleur":["#c2a38b","#bc9c84"]}}},
+  {"waar":{"straat":["Pastoor Schutjesstraat"],"jaar":[1972,1972]},"stijl":{"muur":{"soort":"baksteen","kleur":["#c2a38b","#bc9c84"]}}},
+  {"waar":{"straat":["St. Rochusstraat"]},"stijl":{"muur":{"soort":"baksteen","kleur":["#a97f68","#a37861"]}}},
+  {"waar":{"straat":["Klokwetering"],"jaar":[1958,1966]},"stijl":{"muur":{"soort":"baksteen","kleur":["#c8a08c","#c09884"]},"muur2":[{"soort":"paneel","kleur":["#f0ede4","#e4dfd3"],"plek":["borstwering"]}],"ramen":"strook","extra":["penant"]}},
+  {"waar":{"straat":["Schaarmeesterstraat"],"type":["rij","hoek","boven-beneden"]},"stijl":{"muur":{"soort":"baksteen","kleur":["#e3d8c3","#ddd1bb"]},"muur2":[],"kozijn":["#4b5158"],"dakrand":"donker","ramen":"staand"}},
+  {"waar":{"pand":["0796100000248851","0796100000249357"]},"stijl":{"muur":{"soort":"baksteen","kleur":["#ddd0b8","#d6c8ae"]},"muur2":[],"kozijn":["#4b5158"],"balkon":{"soort":"doorlopend","hek":"spijlen","kleur":"#4b5158","plek":"beide"},"dakrand":"donker"}},
+  {"waar":{"straat":["Pastoor Schoutenstraat"],"type":["rij","hoek","tweekap"],"dak":"schuin"},"stijl":{"muur":{"soort":"baksteen","kleur":["#8f6957","#87614f"]},"dak":{"soort":"pan"}}},
+  {"waar":{"straat":["St. Rochusstraat"],"jaar":[1935,1956]},"stijl":{"muur":{"soort":"baksteen","kleur":["#94624f","#8b5a48"]}}},
+  {"waar":{"straat":["Orthen"],"jaar":[1930,1940]},"stijl":{"muur":{"soort":"baksteen","kleur":["#5f463c","#584037"]},"dak":{"soort":"pan"}}},
+  {"waar":{"pand":["0796100000262884","0796100000262885","0796100000203783","0796100000262886"]},"stijl":{"muur":{"soort":"baksteen","kleur":["#7b5444"]},"kozijn":["#f0eee7"],"ramen":"roeden","extra":["luiken"],"draai":null,"begane":["deur","raam"],"deur":["#2c3b34"],"dak":{"soort":"pan"},"schoorsteen":"hoog"}},
+  {"waar":{"pand":["0796100000262540"]},"stijl":{"muur":{"soort":"baksteen","kleur":["#e4dccb"]},"kozijn":["#f0eee7"],"dakrand":"zink","balkon":{"soort":"balkon","hek":"spijlen","kleur":"#c9cdce","plek":"voor"}}}
+ ]
+}

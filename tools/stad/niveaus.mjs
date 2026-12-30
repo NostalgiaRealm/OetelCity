@@ -1,0 +1,29 @@
+// Walks the path network of baked tiles with the code of the game itself: over every bridge, through every underpass, and along every boat route. No browser, a few seconds per tile.
+//   node tools/stad/niveaus.mjs [--map=.werk/bak] [--n=12] [--alles] [tx,ty ...]      without tiles: every tile in the folder
+// It reports: a step of more than 0.4 m on the way (trede), a fall to a lower level (val), an end on another level than the network says (niveau), a railing or quay wall across the way (muur) and for boats: no
+// water, a wall, less than 1.6 m of free height, or a jump in the water level. Only within 25 m of a place with more than one level, unless --alles.
+import fs from 'node:fs'; import path from 'node:path'; import zlib from 'node:zlib';
+import { decode } from '../../src/world/codec.js'; import { WorldQuery, WALL, NET } from '../../src/world/query.js'; import { pack } from '../../src/world/net.js'; import { TILE, tileKey, chunkI, chunkJ } from '../../src/world/heights.js';
+const opt = Object.fromEntries(process.argv.slice(2).filter((a) => a.startsWith('--')).map((a) => a.slice(2).split('='))), map = path.resolve(opt.map ?? '.werk/bak'), max = +(opt.n ?? 12), all = 'alles' in opt;
+const want = process.argv.slice(2).filter((a) => !a.startsWith('--')), dir = (t) => path.join(map, t.replace(',', '_')), T = want.length ? want : fs.readdirSync(map).filter((f) => /^-?\d+_-?\d+$/.test(f) && fs.existsSync(path.join(map, f, 'core.ocb'))).map((f) => f.replace('_', ','));
+const rd = (f) => decode(new Uint8Array(zlib.gunzipSync(fs.readFileSync(f)))), t0 = Date.now(); let total = 0;
+for (const t of T) {
+  const [tx, ty] = t.split(',').map(Number), d = dir(t), x0 = tx * TILE, z0 = -ty * TILE, q = new WorldQuery(), core = rd(path.join(d, 'core.ocb')), places = rd(path.join(d, 'places.ocb')).meta, id = tileKey(tx, ty);
+  q.setTile({ id, tx, ty, x: x0, z: z0, hgt: Float32Array.from(core.streams.hgt, (v) => v / 256), street: core.streams.street, level: core.streams.level, streets: core.meta.streets, levels: core.meta.levels, places: null, net: pack(places.net, x0, z0, places.boat) }, true);
+  for (let j = 0; j < 8; j++) for (let i = 0; i < 8; i++) { const f = path.join(d, 'c', `${i}_${j}.ocb`); if (!fs.existsSync(f)) continue; const c = rd(f); c.meta.i = chunkI(x0 - TILE / 2 + 64) + i; c.meta.j = chunkJ(z0 + TILE / 2 - 64) + j; for (const p of c.meta.props) { p[1] += x0; p[2] += z0; } for (const p of c.meta.pois) { p.x += x0; p.z += z0; } q.addChunk(c); }
+  const found = [], note = (kind, x, z, size, name) => { const e = found.find((f) => f.kind === kind && Math.hypot(f.x - x, f.z - z) < 9); if (e) { e.n++; if (size > e.size) Object.assign(e, { x, z, size }); } else found.push({ kind, x, z, size, name, n: 1 }); };
+  const many = (x, z) => { for (let b = -20; b <= 20; b += 10) for (let a = -20; a <= 20; a += 10) { const c = q._chunk(x + a, z + b); if (!c?.decks) continue; const h = q.groundHeight(x + a, z + b, Infinity); if (h - q._tin(x + a, z + b) > 1.8 || h - q.groundHeight(x + a, z + b, -99) > 1.8) return true; } return false; };
+  let metres = 0, n = 0; for (const e of q.net.edges(7)) for (const back of [false, true]) {
+    const P = back ? [...e.pts].reverse() : e.pts, A = back ? e.b : e.a, B = back ? e.a : e.b, car = !!(e.flags & NET.CAR), steps = !!(e.flags & NET.STEPS); let [x, z] = P[0]; if (!q.isLoaded(x, z)) continue; let y = A.y === A.y ? q.groundHeight(x, z, A.y + .3) : q.groundHeight(x, z), lost = false; n++;
+    for (let i = 1; i < P.length && !lost; i++) { const dx = P[i][0] - P[i - 1][0], dz = P[i][1] - P[i - 1][1], l = Math.hypot(dx, dz), m = Math.max(1, Math.ceil(l / .5)); for (let k = 1; k <= m; k++) {
+      const X = P[i - 1][0] + dx * k / m, Z = P[i - 1][1] + dz * k / m; if (!q.isLoaded(X, Z)) { lost = true; break; } const h = q.groundHeight(X, Z, y), s = h - y; metres += l / m;
+      if (Math.abs(s) > (steps ? .6 : .4) && (all || many(X, Z))) note(s < -1.2 ? 'val' : 'trede', X, Z, Math.abs(s), e.name);
+      if (l > .01 && (all || many(X, Z))) { const w = car && e.width > 2.4 ? .8 : 0, ux = -dz / l * w, uz = dx / l * w; for (const o of w ? [0, 1, -1] : [0]) if (q.raycast(x + ux * o, z + uz * o, X + ux * o, Z + uz * o, WALL.QUAY | WALL.FENCE, y + 1, h + 1) < 1) note(o ? 'muur naast' : 'muur', X, Z, 1, e.name); }
+      x = X; z = Z; y = h; } }
+    if (!lost && B.y === B.y && Math.abs(y - B.y) > 1) note('niveau', x, z, Math.abs(y - B.y), e.name); }
+  let sail = 0; for (const e of q.net.edges(NET.BOAT)) { let last = null; for (let i = 1; i < e.pts.length; i++) { const [ax, az] = e.pts[i - 1], [bx, bz] = e.pts[i], l = Math.hypot(bx - ax, bz - az), m = Math.max(1, Math.ceil(l)); for (let k = 0; k < m; k++) { const x = ax + (bx - ax) * k / m, z = az + (bz - az) * k / m; if (!q.isLoaded(x, z)) { last = null; continue; } sail += l / m;
+    if (!q.isBoatWater(x, z)) { note('boot: geen water', x, z, 1, e.name); last = null; continue; } const w = q.waterLevel(x, z), h = q.headroom(x, z); if (h < 1.6) note('boot: laag', x, z, 1.6 - h, e.name); if (last && Math.abs(w - last[2]) > .3) note('boot: sprong', x, z, Math.abs(w - last[2]), e.name); if (last && q.raycast(last[0], last[1], x, z, WALL.BANK) < 1) note('boot: muur', x, z, 1, e.name); last = [x, z, w]; } } }
+  const k = {}; for (const f of found) k[f.kind] = (k[f.kind] ?? 0) + 1; total += found.length; console.log(`${t}: ${n} ways, ${(metres / 2000).toFixed(1)} km there and back, ${(sail / 1000).toFixed(1)} km of water: ${found.length ? Object.entries(k).map((a) => a.join(' ')).join(', ') : 'clean'}`);
+  for (const f of found.sort((a, b) => b.size * b.n - a.size * a.n).slice(0, max)) console.log(`   ${f.kind} ${f.size.toFixed(2)} at ${f.x.toFixed(1)},${f.z.toFixed(1)} (${f.n}) ${f.name ?? ''}`);
+}
+console.log(`${T.length} tiles, ${total} places, ${((Date.now() - t0) / 1000).toFixed(1)} s`);
